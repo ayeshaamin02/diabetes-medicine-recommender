@@ -1,0 +1,4 @@
+model,accuracy,precision_weighted,recall_weighted,f1_weighted
+Gradient Boosting Classifier,1.0,1.0,1.0,1.0
+Random Forest Classifier,0.99,0.990608899297424,0.99,0.9900796253429356
+Logistic Regression,0.9083333333333333,0.911568247473175,0.9083333333333333,0.9067471600752053

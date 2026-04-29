@@ -1,0 +1,11 @@
+,precision,recall,f1-score,support
+GLP-1 receptor agonist,1.0,1.0,1.0,65.0
+Insulin consideration,1.0,1.0,1.0,195.0
+Lifestyle and monitoring,1.0,1.0,1.0,84.0
+Metformin,1.0,1.0,1.0,121.0
+SGLT2 inhibitor,1.0,1.0,1.0,61.0
+SGLT2 inhibitor or GLP-1 RA,1.0,1.0,1.0,45.0
+Specialist referral,1.0,1.0,1.0,29.0
+accuracy,1.0,1.0,1.0,1.0
+macro avg,1.0,1.0,1.0,600.0
+weighted avg,1.0,1.0,1.0,600.0

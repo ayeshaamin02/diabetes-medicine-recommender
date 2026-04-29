@@ -1,0 +1,39 @@
+{
+  "project": "diabetes-medicine-recommender",
+  "data_path": "data/synthetic_diabetes_data.csv",
+  "total_rows": 3000,
+  "train_rows": 2400,
+  "test_rows": 600,
+  "test_size": 0.2,
+  "random_state": 42,
+  "stratified_split": true,
+  "features": [
+    "age",
+    "bmi",
+    "hba1c",
+    "fasting_glucose",
+    "systolic_bp",
+    "diastolic_bp",
+    "has_ckd",
+    "has_cvd",
+    "is_obese",
+    "on_metformin"
+  ],
+  "target": "treatment_label",
+  "models_trained": [
+    "Logistic Regression",
+    "Random Forest Classifier",
+    "Gradient Boosting Classifier"
+  ],
+  "best_model": "Gradient Boosting Classifier",
+  "selection_metric": "f1_weighted",
+  "label_classes": [
+    "GLP-1 receptor agonist",
+    "Insulin consideration",
+    "Lifestyle and monitoring",
+    "Metformin",
+    "SGLT2 inhibitor",
+    "SGLT2 inhibitor or GLP-1 RA",
+    "Specialist referral"
+  ]
+}

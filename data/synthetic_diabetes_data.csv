@@ -1,0 +1,3001 @@
+age,bmi,hba1c,fasting_glucose,systolic_bp,diastolic_bp,has_ckd,has_cvd,is_obese,on_metformin,treatment_label
+68,26.7,8.1,247,129,73,0,0,0,0,Metformin
+81,36.1,10.2,241,118,70,0,0,1,0,Insulin consideration
+58,34.3,6.1,239,135,70,0,0,1,0,Lifestyle and monitoring
+44,25.5,6.4,164,131,91,0,0,0,0,Lifestyle and monitoring
+72,40.1,7.6,216,97,98,0,0,1,0,GLP-1 receptor agonist
+37,39.1,7.7,263,119,103,0,0,1,0,Insulin consideration
+50,26.6,7.4,267,107,82,0,0,0,0,Insulin consideration
+68,26.5,13.1,372,99,70,1,1,0,1,Specialist referral
+48,27.4,12.0,309,141,75,0,0,0,1,Specialist referral
+52,28.0,8.7,247,119,82,0,0,0,1,Metformin
+40,36.7,8.9,253,153,82,0,0,1,0,Insulin consideration
+40,33.6,7.7,224,95,98,0,0,1,1,GLP-1 receptor agonist
+53,36.3,6.1,147,126,66,1,1,1,1,SGLT2 inhibitor
+82,35.0,7.8,256,120,69,1,0,1,1,Insulin consideration
+65,41.3,9.6,268,100,78,0,0,1,1,Insulin consideration
+69,24.6,10.6,269,132,86,0,0,0,0,Insulin consideration
+53,33.3,10.0,261,102,77,0,0,1,1,Insulin consideration
+32,18.0,5.2,168,136,76,0,0,0,1,Lifestyle and monitoring
+51,23.1,7.6,177,146,96,0,0,0,1,Metformin
+82,30.6,5.3,187,137,88,0,0,1,0,Lifestyle and monitoring
+31,33.5,10.3,289,140,70,1,0,1,0,Insulin consideration
+53,30.4,7.3,254,153,76,0,0,1,0,Insulin consideration
+73,27.6,8.0,229,131,88,0,0,0,1,Metformin
+59,28.7,9.0,221,115,67,0,0,0,1,Metformin
+67,39.2,13.4,322,120,88,0,0,1,0,Specialist referral
+31,28.7,8.6,231,120,78,0,0,0,1,Metformin
+50,41.5,7.6,211,111,86,0,0,1,0,GLP-1 receptor agonist
+62,35.8,5.7,157,148,83,1,0,1,0,SGLT2 inhibitor
+41,33.7,10.9,300,143,69,0,0,1,0,Insulin consideration
+51,23.8,7.8,205,99,74,0,0,0,1,Metformin
+73,36.6,11.2,312,115,99,0,1,1,0,Insulin consideration
+54,28.0,10.2,265,110,110,0,0,0,0,Insulin consideration
+78,23.8,7.2,226,138,61,0,0,0,1,Metformin
+56,34.1,5.5,157,154,95,0,0,1,1,Lifestyle and monitoring
+71,22.7,8.6,277,141,86,0,0,0,1,Insulin consideration
+57,26.4,6.9,220,118,107,0,0,0,1,Metformin
+45,30.9,8.2,237,126,75,1,0,1,1,SGLT2 inhibitor
+44,44.3,10.1,271,104,93,0,0,1,0,Insulin consideration
+76,26.9,5.0,112,106,78,0,0,0,0,Lifestyle and monitoring
+80,28.3,8.6,281,149,97,0,0,0,1,Insulin consideration
+73,35.4,9.5,245,161,110,0,0,1,0,GLP-1 receptor agonist
+84,23.6,9.6,269,118,85,0,0,0,1,Insulin consideration
+81,33.7,5.5,177,133,68,0,1,1,0,SGLT2 inhibitor or GLP-1 RA
+32,38.2,8.9,243,146,99,0,1,1,1,SGLT2 inhibitor or GLP-1 RA
+66,29.2,10.4,322,99,89,1,0,0,1,Insulin consideration
+80,37.2,8.8,211,111,87,0,1,1,1,SGLT2 inhibitor or GLP-1 RA
+36,32.7,7.9,273,172,101,0,1,1,0,Insulin consideration
+50,26.6,10.3,300,113,68,0,1,0,0,Insulin consideration
+38,29.8,6.8,191,125,73,0,0,0,1,Metformin
+68,28.7,5.2,153,120,89,0,0,0,0,Lifestyle and monitoring
+47,30.5,7.7,158,92,73,0,0,1,1,GLP-1 receptor agonist
+33,31.9,9.1,230,134,78,0,0,1,1,GLP-1 receptor agonist
+54,34.5,10.1,267,131,97,0,0,1,0,Insulin consideration
+43,34.1,9.1,259,136,87,0,0,1,1,Insulin consideration
+79,18.0,9.7,303,130,68,0,0,0,0,Insulin consideration
+38,30.4,10.1,334,123,87,0,0,1,0,Insulin consideration
+55,21.9,7.5,222,122,97,0,0,0,0,Metformin
+82,29.3,7.8,228,122,84,0,0,0,1,Metformin
+31,30.3,10.5,274,112,92,0,0,1,1,Insulin consideration
+49,36.9,5.8,126,115,76,0,0,1,0,Lifestyle and monitoring
+57,30.8,8.9,232,113,85,0,0,1,1,GLP-1 receptor agonist
+76,32.6,6.7,191,143,63,1,0,1,0,SGLT2 inhibitor
+36,35.8,10.2,307,138,90,0,0,1,1,Insulin consideration
+73,38.4,8.1,243,133,86,0,0,1,0,GLP-1 receptor agonist
+37,30.3,8.1,236,171,67,0,0,1,1,GLP-1 receptor agonist
+76,31.6,11.4,292,113,100,0,0,1,1,Insulin consideration
+64,31.1,6.1,125,154,89,0,0,1,0,Lifestyle and monitoring
+43,27.7,8.5,185,127,74,0,0,0,1,Metformin
+46,26.4,7.8,175,135,90,0,0,0,0,Metformin
+65,18.0,9.1,246,145,70,0,0,0,1,Metformin
+79,24.5,11.8,345,122,72,1,0,0,1,Specialist referral
+69,20.3,7.0,229,111,70,0,0,0,1,Metformin
+33,38.5,5.8,197,114,70,0,0,1,0,Lifestyle and monitoring
+31,32.1,6.6,178,90,87,0,0,1,0,Metformin
+35,30.2,7.7,251,144,83,0,0,1,1,Insulin consideration
+83,26.7,8.2,206,144,91,1,0,0,0,SGLT2 inhibitor
+71,31.2,8.3,259,164,55,0,0,1,1,Insulin consideration
+33,25.9,11.5,265,140,77,0,0,0,1,Specialist referral
+83,32.0,11.2,271,145,77,0,1,1,1,Insulin consideration
+58,32.5,10.6,335,130,83,0,0,1,0,Insulin consideration
+47,25.8,12.9,338,141,82,0,0,0,0,Specialist referral
+55,25.7,9.7,248,154,85,0,0,0,0,Metformin
+73,36.8,10.2,311,136,83,1,0,1,0,Insulin consideration
+63,30.7,9.6,300,122,76,0,0,1,1,Insulin consideration
+39,26.3,9.3,246,128,77,0,0,0,0,Metformin
+65,28.8,8.8,255,147,81,0,0,0,0,Insulin consideration
+43,24.9,7.3,215,122,88,0,0,0,1,Metformin
+60,30.6,5.7,93,150,83,0,0,1,1,Lifestyle and monitoring
+77,36.0,7.9,184,170,73,1,1,1,0,SGLT2 inhibitor
+44,30.8,9.2,282,150,72,0,0,1,0,Insulin consideration
+37,45.2,8.2,209,147,88,0,0,1,0,GLP-1 receptor agonist
+43,33.5,6.1,196,139,91,1,0,1,1,SGLT2 inhibitor
+52,32.4,7.8,229,116,95,1,0,1,0,SGLT2 inhibitor
+69,25.6,7.7,253,115,76,0,0,0,1,Insulin consideration
+50,29.6,8.0,188,114,59,0,0,0,1,Metformin
+45,26.3,9.0,263,143,87,0,0,0,1,Insulin consideration
+74,18.0,9.4,260,124,73,1,0,0,1,Insulin consideration
+47,36.8,7.1,184,131,81,0,0,1,1,Metformin
+76,27.9,10.0,252,140,84,0,0,0,0,Insulin consideration
+82,26.4,10.3,287,115,89,0,0,0,1,Insulin consideration
+53,32.3,8.7,262,122,93,0,0,1,0,Insulin consideration
+55,34.1,9.4,261,138,96,1,0,1,0,Insulin consideration
+54,29.1,10.0,277,126,98,0,0,0,0,Insulin consideration
+74,31.0,6.0,165,128,83,1,0,1,0,SGLT2 inhibitor
+70,35.5,10.1,265,111,62,0,0,1,1,Insulin consideration
+58,28.8,6.6,171,128,75,1,0,0,1,SGLT2 inhibitor
+44,32.8,6.8,183,165,99,0,0,1,1,Metformin
+74,21.0,8.5,255,123,84,0,1,0,0,Insulin consideration
+30,23.6,5.0,175,109,108,1,0,0,0,SGLT2 inhibitor
+54,34.6,8.4,202,151,77,0,0,1,0,GLP-1 receptor agonist
+36,23.2,10.0,249,142,110,0,0,0,1,Insulin consideration
+38,32.4,5.0,135,136,82,0,0,1,0,Lifestyle and monitoring
+53,30.1,10.2,277,106,77,0,0,1,0,Insulin consideration
+30,28.8,6.8,150,108,73,0,0,0,1,Metformin
+73,26.0,8.5,214,101,90,0,1,0,0,SGLT2 inhibitor or GLP-1 RA
+37,36.5,7.0,165,141,65,0,0,1,0,Metformin
+53,41.4,9.2,267,152,75,0,0,1,1,Insulin consideration
+40,32.8,10.0,275,141,81,0,0,1,0,Insulin consideration
+80,32.9,9.3,246,171,55,0,0,1,0,GLP-1 receptor agonist
+46,26.9,8.1,199,123,81,0,0,0,0,Metformin
+37,23.8,7.2,195,126,103,0,0,0,1,Metformin
+64,30.8,8.0,210,134,87,1,0,1,0,SGLT2 inhibitor
+64,25.2,9.3,305,127,74,0,0,0,1,Insulin consideration
+62,20.4,9.4,289,142,76,0,0,0,1,Insulin consideration
+34,35.8,9.1,235,119,86,0,0,1,1,GLP-1 receptor agonist
+71,36.1,5.7,176,104,76,0,0,1,0,Lifestyle and monitoring
+68,25.8,8.1,255,96,88,0,0,0,1,Insulin consideration
+70,32.5,6.9,181,142,76,0,0,1,1,Metformin
+57,37.0,9.4,220,121,70,0,0,1,1,GLP-1 receptor agonist
+36,32.2,6.6,144,109,96,0,0,1,1,Metformin
+38,23.8,9.0,286,120,91,0,0,0,0,Insulin consideration
+37,29.6,7.6,211,171,59,0,0,0,1,Metformin
+41,39.0,5.0,163,110,78,1,0,1,1,SGLT2 inhibitor
+63,32.5,9.9,256,147,95,0,0,1,0,Insulin consideration
+62,34.2,8.1,193,140,80,1,0,1,1,SGLT2 inhibitor
+77,33.0,10.5,257,159,75,0,0,1,1,Insulin consideration
+84,25.9,5.0,117,130,79,0,0,0,0,Lifestyle and monitoring
+52,27.3,7.5,240,101,83,0,0,0,0,Metformin
+53,33.0,7.7,261,152,80,0,0,1,0,Insulin consideration
+66,35.9,8.6,243,127,81,0,0,1,0,GLP-1 receptor agonist
+64,37.6,5.6,126,157,80,0,1,1,0,SGLT2 inhibitor or GLP-1 RA
+73,25.9,9.1,268,148,70,0,1,0,0,Insulin consideration
+69,33.6,11.7,352,152,70,0,0,1,1,Specialist referral
+51,38.1,9.0,278,179,69,0,1,1,0,Insulin consideration
+56,25.1,8.3,233,138,83,0,0,0,1,Metformin
+64,39.9,5.5,160,161,89,1,1,1,0,SGLT2 inhibitor
+30,40.8,6.6,193,124,71,0,0,1,0,Metformin
+64,46.8,8.0,261,143,64,1,0,1,0,Insulin consideration
+66,32.4,7.1,227,122,72,0,0,1,1,Metformin
+76,32.4,10.0,265,142,99,0,0,1,0,Insulin consideration
+43,36.0,9.1,242,139,78,0,0,1,1,GLP-1 receptor agonist
+32,35.8,13.2,339,91,79,0,0,1,0,Specialist referral
+30,37.8,6.2,155,120,72,0,1,1,0,SGLT2 inhibitor or GLP-1 RA
+34,35.7,8.2,269,137,89,0,0,1,1,Insulin consideration
+55,30.4,5.5,144,90,81,0,0,1,0,Lifestyle and monitoring
+84,38.3,5.0,169,130,73,0,0,1,0,Lifestyle and monitoring
+43,24.6,9.5,244,152,70,0,0,0,1,Metformin
+68,31.0,9.0,239,158,87,0,0,1,1,GLP-1 receptor agonist
+56,40.4,6.5,187,116,85,0,0,1,1,Metformin
+38,23.5,8.3,249,159,67,0,1,0,1,SGLT2 inhibitor or GLP-1 RA
+44,26.9,6.9,193,156,97,0,0,0,0,Metformin
+44,35.0,7.2,175,90,74,0,0,1,1,Metformin
+55,33.4,7.5,215,134,55,0,0,1,0,GLP-1 receptor agonist
+71,25.7,6.4,167,137,100,0,0,0,0,Lifestyle and monitoring
+42,28.5,6.7,240,162,81,0,0,0,0,Metformin
+80,23.9,6.8,191,138,87,1,0,0,1,SGLT2 inhibitor
+61,36.9,8.9,230,160,102,0,0,1,1,GLP-1 receptor agonist
+68,29.5,5.0,210,116,70,0,0,0,0,Lifestyle and monitoring
+78,41.8,7.7,240,100,88,0,0,1,0,GLP-1 receptor agonist
+81,31.5,6.0,155,119,96,0,1,1,0,SGLT2 inhibitor or GLP-1 RA
+61,29.7,6.1,159,164,71,0,0,0,1,Lifestyle and monitoring
+33,29.1,7.1,219,151,100,0,0,0,1,Metformin
+59,29.5,8.1,230,178,65,0,0,0,1,Metformin
+66,31.7,7.7,245,103,81,0,0,1,1,GLP-1 receptor agonist
+52,46.1,6.1,162,153,69,0,0,1,0,Lifestyle and monitoring
+68,29.0,9.5,282,147,90,0,1,0,0,Insulin consideration
+74,29.2,6.4,126,126,70,1,0,0,0,SGLT2 inhibitor
+44,31.4,6.7,192,148,75,1,0,1,1,SGLT2 inhibitor
+72,37.5,8.6,225,135,71,0,0,1,1,GLP-1 receptor agonist
+58,22.5,8.7,231,141,68,0,1,0,0,SGLT2 inhibitor or GLP-1 RA
+65,33.7,6.9,199,146,73,1,0,1,1,SGLT2 inhibitor
+42,26.1,5.0,187,152,81,0,0,0,1,Lifestyle and monitoring
+61,34.3,6.4,157,134,81,0,0,1,0,Lifestyle and monitoring
+36,28.0,8.4,176,168,79,0,0,0,0,Metformin
+80,18.0,9.4,232,128,74,0,0,0,0,Metformin
+51,33.2,7.9,254,170,78,1,0,1,1,Insulin consideration
+57,33.2,7.2,161,109,63,1,0,1,0,SGLT2 inhibitor
+31,27.5,12.5,318,112,74,0,0,0,1,Specialist referral
+71,27.2,7.4,236,113,79,1,0,0,0,SGLT2 inhibitor
+74,23.1,9.3,256,151,86,0,0,0,0,Insulin consideration
+82,35.6,5.6,200,116,84,0,1,1,0,SGLT2 inhibitor or GLP-1 RA
+35,36.3,6.0,123,162,67,0,0,1,1,Lifestyle and monitoring
+57,25.7,9.3,250,121,87,0,0,0,0,Insulin consideration
+57,27.8,10.1,314,140,83,0,0,0,0,Insulin consideration
+73,30.6,7.4,180,145,99,1,0,1,1,SGLT2 inhibitor
+73,44.6,5.0,184,112,64,0,0,1,0,Lifestyle and monitoring
+49,34.3,7.8,215,104,80,0,0,1,1,GLP-1 receptor agonist
+59,25.3,8.5,250,138,94,0,0,0,0,Insulin consideration
+40,32.8,8.3,269,126,78,0,1,1,0,Insulin consideration
+84,22.7,7.0,216,142,71,0,0,0,1,Metformin
+57,35.3,7.8,206,105,72,0,0,1,1,GLP-1 receptor agonist
+54,41.1,6.7,211,125,91,0,0,1,0,Metformin
+68,41.1,6.0,160,128,63,0,0,1,0,Lifestyle and monitoring
+62,35.4,9.5,272,90,78,0,0,1,0,Insulin consideration
+30,27.5,8.3,199,152,71,0,0,0,1,Metformin
+56,23.2,7.8,223,117,72,0,0,0,1,Metformin
+81,22.6,7.1,240,162,87,0,0,0,1,Metformin
+42,18.0,7.8,213,118,77,0,0,0,1,Metformin
+70,35.2,8.4,267,122,85,1,1,1,0,Insulin consideration
+32,30.4,11.4,380,107,67,0,0,1,1,Insulin consideration
+68,36.5,9.3,258,155,92,1,0,1,0,Insulin consideration
+35,39.6,6.8,216,141,85,1,0,1,1,SGLT2 inhibitor
+37,31.6,6.9,213,160,97,0,0,1,0,Metformin
+56,31.9,6.6,199,128,77,0,0,1,0,Metformin
+38,28.2,7.7,242,131,87,0,0,0,1,Metformin
+66,28.9,6.6,185,98,91,0,0,0,1,Metformin
+62,35.4,9.0,233,120,87,0,1,1,0,SGLT2 inhibitor or GLP-1 RA
+80,30.0,5.0,112,135,102,1,0,0,1,SGLT2 inhibitor
+71,29.1,9.1,244,140,62,0,0,0,1,Metformin
+73,30.9,8.6,267,168,84,1,1,1,0,Insulin consideration
+53,36.3,10.5,261,95,77,0,1,1,0,Insulin consideration
+44,26.8,9.8,276,137,76,0,0,0,0,Insulin consideration
+83,30.6,6.8,195,124,100,0,0,1,0,Metformin
+61,32.5,9.6,247,134,75,0,0,1,1,GLP-1 receptor agonist
+61,38.0,7.8,170,134,92,0,0,1,1,GLP-1 receptor agonist
+53,29.6,5.0,193,128,69,0,0,0,0,Lifestyle and monitoring
+70,26.7,8.4,251,109,94,0,1,0,0,Insulin consideration
+81,28.1,6.9,276,106,82,0,1,0,1,Insulin consideration
+78,37.3,8.1,260,127,79,0,0,1,0,Insulin consideration
+78,43.2,11.2,342,104,64,0,0,1,1,Insulin consideration
+81,23.1,8.5,191,130,79,0,0,0,0,Metformin
+41,24.4,6.2,134,127,74,0,0,0,0,Lifestyle and monitoring
+68,30.0,9.9,275,90,103,0,0,0,0,Insulin consideration
+31,31.7,8.8,214,171,83,0,0,1,0,GLP-1 receptor agonist
+32,35.7,5.9,159,134,75,0,0,1,0,Lifestyle and monitoring
+78,25.7,5.0,227,90,74,0,1,0,0,SGLT2 inhibitor or GLP-1 RA
+66,24.6,6.2,218,137,66,0,0,0,0,Lifestyle and monitoring
+78,31.8,9.7,241,128,100,0,0,1,0,GLP-1 receptor agonist
+85,29.4,7.5,149,106,97,0,1,0,0,SGLT2 inhibitor or GLP-1 RA
+46,36.6,8.3,205,138,81,0,0,1,0,GLP-1 receptor agonist
+78,33.9,5.6,153,113,108,0,0,1,0,Lifestyle and monitoring
+31,34.3,9.7,260,136,82,0,0,1,1,Insulin consideration
+31,30.4,5.0,119,118,95,0,0,1,0,Lifestyle and monitoring
+57,45.1,6.9,231,114,89,0,0,1,0,Metformin
+83,26.0,8.9,229,132,75,0,1,0,0,SGLT2 inhibitor or GLP-1 RA
+52,34.7,6.0,196,100,84,0,0,1,0,Lifestyle and monitoring
+66,23.4,9.3,259,130,86,0,0,0,1,Insulin consideration
+61,24.6,6.4,216,145,66,0,0,0,0,Lifestyle and monitoring
+62,27.4,5.8,167,157,85,0,0,0,0,Lifestyle and monitoring
+30,40.8,10.5,262,154,96,0,1,1,1,Insulin consideration
+48,32.6,8.4,220,159,74,1,0,1,1,SGLT2 inhibitor
+31,27.5,9.1,237,123,79,0,0,0,1,Metformin
+82,33.2,10.0,334,112,69,1,1,1,0,Insulin consideration
+73,31.2,5.0,157,148,76,0,0,1,0,Lifestyle and monitoring
+55,28.0,9.3,258,122,77,0,0,0,1,Insulin consideration
+61,22.6,6.7,219,132,101,0,0,0,1,Metformin
+35,39.6,6.9,201,147,78,0,0,1,0,Metformin
+61,32.3,8.9,281,172,76,0,0,1,1,Insulin consideration
+84,44.0,7.4,202,143,81,1,1,1,0,SGLT2 inhibitor
+33,36.6,9.2,243,136,62,0,0,1,0,GLP-1 receptor agonist
+84,34.3,8.0,200,110,55,0,0,1,0,GLP-1 receptor agonist
+40,28.4,8.4,289,155,65,0,0,0,0,Insulin consideration
+85,24.4,7.2,205,140,86,0,0,0,1,Metformin
+46,29.7,6.1,148,125,82,0,0,0,0,Lifestyle and monitoring
+67,24.3,6.7,201,123,92,0,0,0,1,Metformin
+53,34.9,7.9,207,124,64,1,0,1,0,SGLT2 inhibitor
+34,40.8,11.6,302,133,80,0,0,1,0,Specialist referral
+81,29.4,10.9,305,103,63,1,0,0,0,Insulin consideration
+63,36.7,6.9,242,156,85,0,0,1,0,Metformin
+35,26.9,8.2,235,153,65,0,0,0,0,Metformin
+51,29.2,7.6,196,129,79,1,0,0,0,SGLT2 inhibitor
+40,26.1,8.3,221,124,84,0,0,0,0,Metformin
+77,18.2,8.6,260,132,77,0,0,0,1,Insulin consideration
+45,30.8,9.1,199,135,55,0,0,1,1,GLP-1 receptor agonist
+62,31.8,5.0,126,126,102,1,0,1,1,SGLT2 inhibitor
+38,37.4,8.8,252,152,76,0,0,1,0,Insulin consideration
+35,35.8,7.3,163,104,63,0,0,1,0,Metformin
+45,35.9,6.8,189,118,91,0,0,1,1,Metformin
+58,25.2,9.6,252,148,92,1,0,0,1,Insulin consideration
+32,33.8,10.9,321,138,78,0,0,1,1,Insulin consideration
+49,40.5,9.4,254,118,100,0,0,1,1,Insulin consideration
+65,33.3,7.1,239,140,73,0,0,1,0,Metformin
+48,42.0,6.1,183,116,84,0,0,1,0,Lifestyle and monitoring
+55,43.1,5.0,205,126,88,0,1,1,0,SGLT2 inhibitor or GLP-1 RA
+32,29.4,8.4,199,153,100,1,0,0,1,SGLT2 inhibitor
+48,26.8,9.2,301,151,59,0,0,0,1,Insulin consideration
+49,26.4,7.9,213,138,110,0,0,0,1,Metformin
+61,21.9,9.9,313,111,96,1,1,0,0,Insulin consideration
+36,27.9,5.6,202,124,87,0,0,0,0,Lifestyle and monitoring
+81,38.2,7.8,142,134,72,1,1,1,0,SGLT2 inhibitor
+70,18.0,7.6,231,161,71,0,0,0,0,Metformin
+62,24.8,7.9,252,96,85,0,0,0,0,Insulin consideration
+69,30.2,10.3,320,115,88,0,0,1,1,Insulin consideration
+68,25.7,7.9,192,155,86,1,0,0,1,SGLT2 inhibitor
+47,27.8,7.5,232,159,84,0,1,0,1,SGLT2 inhibitor or GLP-1 RA
+69,27.9,6.3,192,131,87,0,0,0,0,Lifestyle and monitoring
+30,29.5,10.6,302,163,56,0,0,0,1,Insulin consideration
+40,26.6,5.4,192,117,79,1,0,0,0,SGLT2 inhibitor
+57,26.1,7.0,237,102,65,0,0,0,1,Metformin
+54,36.6,11.3,288,148,82,0,0,1,0,Insulin consideration
+79,37.3,9.0,258,158,98,0,0,1,0,Insulin consideration
+52,22.7,8.1,230,158,71,1,0,0,1,SGLT2 inhibitor
+60,18.0,8.1,224,115,73,0,0,0,0,Metformin
+59,37.4,6.3,182,136,72,0,1,1,0,SGLT2 inhibitor or GLP-1 RA
+71,23.6,8.0,232,149,73,1,0,0,1,SGLT2 inhibitor
+64,32.3,7.4,197,138,89,0,0,1,0,Metformin
+36,21.6,8.4,262,161,91,0,0,0,1,Insulin consideration
+45,38.8,5.2,196,124,100,0,0,1,0,Lifestyle and monitoring
+55,46.3,8.9,225,131,70,1,0,1,1,SGLT2 inhibitor
+77,32.1,10.0,313,137,90,0,1,1,1,Insulin consideration
+81,30.4,7.7,197,149,92,0,0,1,1,GLP-1 receptor agonist
+78,29.1,9.3,284,128,102,0,0,0,1,Insulin consideration
+31,35.7,8.7,280,151,71,0,0,1,0,Insulin consideration
+30,34.4,6.9,199,164,58,1,0,1,0,SGLT2 inhibitor
+77,37.0,6.1,158,122,79,0,0,1,0,Lifestyle and monitoring
+41,27.2,6.4,171,129,116,0,0,0,0,Lifestyle and monitoring
+34,33.0,8.7,253,151,69,0,0,1,0,Insulin consideration
+66,27.7,8.0,282,171,88,0,0,0,1,Insulin consideration
+61,24.7,10.5,240,145,55,1,0,0,0,Insulin consideration
+84,30.8,9.6,268,116,104,0,1,1,0,Insulin consideration
+38,25.5,9.6,263,136,59,0,0,0,1,Insulin consideration
+70,38.0,8.6,229,151,55,0,0,1,1,GLP-1 receptor agonist
+64,25.8,6.3,183,116,83,0,1,0,0,SGLT2 inhibitor or GLP-1 RA
+48,33.2,8.7,229,110,83,0,0,1,1,GLP-1 receptor agonist
+77,27.4,8.2,267,125,99,1,0,0,1,Insulin consideration
+45,32.7,5.9,215,145,92,0,0,1,0,Lifestyle and monitoring
+32,27.9,10.4,287,105,58,0,0,0,0,Insulin consideration
+49,23.5,10.2,276,118,80,0,0,0,1,Insulin consideration
+53,33.9,5.9,163,137,74,1,1,1,0,SGLT2 inhibitor
+83,29.6,6.9,203,154,66,0,1,0,1,SGLT2 inhibitor or GLP-1 RA
+85,32.7,7.1,256,138,87,0,0,1,0,Insulin consideration
+62,28.4,9.3,254,139,95,1,1,0,0,Insulin consideration
+53,23.0,9.0,228,152,72,0,0,0,1,Metformin
+81,37.5,8.2,220,164,78,0,0,1,1,GLP-1 receptor agonist
+40,35.4,8.6,263,162,79,1,0,1,1,Insulin consideration
+78,27.6,5.7,151,91,74,0,0,0,0,Lifestyle and monitoring
+37,31.4,8.8,246,134,77,0,0,1,0,GLP-1 receptor agonist
+65,37.3,7.9,238,150,74,0,1,1,0,SGLT2 inhibitor or GLP-1 RA
+67,28.3,6.8,180,166,83,0,0,0,1,Metformin
+69,29.2,5.2,110,145,75,0,0,0,0,Lifestyle and monitoring
+49,32.5,8.2,201,115,87,0,0,1,1,GLP-1 receptor agonist
+64,28.2,8.8,222,117,75,0,0,0,0,Metformin
+77,36.1,5.0,149,118,90,0,1,1,0,SGLT2 inhibitor or GLP-1 RA
+54,30.0,8.1,231,138,75,0,0,0,0,GLP-1 receptor agonist
+64,26.3,8.3,258,122,89,0,0,0,0,Insulin consideration
+54,34.7,7.0,170,90,72,0,1,1,0,SGLT2 inhibitor or GLP-1 RA
+58,24.1,8.8,266,108,93,0,0,0,1,Insulin consideration
+47,43.1,7.8,213,123,61,0,0,1,1,GLP-1 receptor agonist
+75,40.5,8.6,192,105,82,1,0,1,0,SGLT2 inhibitor
+47,34.1,9.1,254,108,75,0,0,1,0,Insulin consideration
+31,33.6,9.1,291,173,81,0,0,1,1,Insulin consideration
+83,33.3,10.0,300,132,68,1,0,1,0,Insulin consideration
+64,28.1,8.7,243,124,80,0,0,0,1,Metformin
+45,32.8,7.2,239,145,69,0,0,1,1,Metformin
+70,25.5,6.9,205,155,79,0,0,0,1,Metformin
+65,34.0,6.1,208,177,78,0,0,1,0,Lifestyle and monitoring
+62,36.2,8.4,190,166,86,0,0,1,0,GLP-1 receptor agonist
+33,28.7,10.6,255,141,83,0,0,0,0,Insulin consideration
+62,27.4,7.4,233,101,105,0,0,0,1,Metformin
+43,23.7,9.0,293,112,76,0,0,0,1,Insulin consideration
+50,39.7,6.7,207,124,80,1,0,1,0,SGLT2 inhibitor
+77,27.9,8.5,224,142,120,0,0,0,1,Metformin
+49,29.8,10.5,263,134,79,0,0,0,0,Insulin consideration
+85,32.8,9.4,252,103,93,0,1,1,0,Insulin consideration
+37,32.7,5.1,192,99,89,0,0,1,0,Lifestyle and monitoring
+36,35.5,9.2,246,137,110,0,0,1,0,GLP-1 receptor agonist
+32,28.7,9.3,287,134,65,0,0,0,1,Insulin consideration
+46,24.2,8.4,256,128,63,0,0,0,0,Insulin consideration
+62,23.1,9.4,308,142,69,0,0,0,1,Insulin consideration
+77,27.5,6.5,197,157,84,0,0,0,1,Metformin
+41,25.3,8.2,231,138,70,0,0,0,1,Metformin
+80,29.2,10.2,311,113,56,0,0,0,1,Insulin consideration
+51,38.8,10.0,250,170,71,0,0,1,0,Insulin consideration
+84,28.7,9.1,242,128,86,0,0,0,0,Metformin
+51,28.7,6.4,142,133,71,0,0,0,0,Lifestyle and monitoring
+75,30.9,6.1,147,119,96,0,0,1,0,Lifestyle and monitoring
+59,28.6,8.3,288,111,68,0,1,0,1,Insulin consideration
+67,30.6,8.4,257,112,82,1,0,1,0,Insulin consideration
+67,34.2,7.9,186,108,77,0,0,1,0,GLP-1 receptor agonist
+74,36.3,6.6,226,90,84,0,0,1,1,Metformin
+80,37.0,8.9,230,129,85,0,0,1,1,GLP-1 receptor agonist
+83,43.3,8.3,252,154,101,0,0,1,1,Insulin consideration
+37,34.4,8.7,260,112,90,0,0,1,1,Insulin consideration
+56,44.4,9.2,303,183,77,0,1,1,0,Specialist referral
+56,26.3,7.6,202,160,89,0,0,0,1,Metformin
+63,43.5,7.2,186,132,91,0,0,1,1,Metformin
+50,28.7,10.2,205,110,107,1,0,0,1,Insulin consideration
+59,29.3,6.7,191,100,80,0,1,0,0,SGLT2 inhibitor or GLP-1 RA
+62,30.3,7.2,228,130,81,0,0,1,1,Metformin
+57,29.7,10.4,310,133,98,0,0,0,0,Insulin consideration
+76,31.5,7.1,240,128,58,0,0,1,0,Metformin
+62,27.5,7.9,233,153,80,0,0,0,0,Metformin
+34,36.0,7.3,225,162,90,0,1,1,1,SGLT2 inhibitor or GLP-1 RA
+77,27.7,5.0,157,141,95,0,0,0,0,Lifestyle and monitoring
+48,34.9,7.9,244,143,55,0,0,1,1,GLP-1 receptor agonist
+33,40.2,6.2,157,126,66,0,0,1,0,Lifestyle and monitoring
+64,28.9,8.6,202,132,55,0,0,0,1,Metformin
+78,35.8,10.2,257,140,92,0,1,1,1,Insulin consideration
+46,34.4,5.0,161,126,84,0,0,1,0,Lifestyle and monitoring
+73,44.5,7.3,174,145,99,0,0,1,1,Metformin
+57,28.0,9.0,232,111,82,0,0,0,0,Metformin
+59,35.8,5.0,138,117,109,0,0,1,0,Lifestyle and monitoring
+58,21.2,10.6,312,111,71,0,0,0,1,Insulin consideration
+75,28.0,8.8,265,119,78,0,0,0,1,Insulin consideration
+82,33.1,10.2,281,126,87,0,1,1,0,Insulin consideration
+35,39.4,7.0,216,153,73,0,0,1,0,Metformin
+64,23.6,7.3,222,133,87,0,0,0,1,Metformin
+70,35.7,7.8,212,106,81,0,0,1,0,GLP-1 receptor agonist
+66,30.6,12.2,312,104,80,0,0,1,1,Specialist referral
+53,21.9,10.6,333,124,80,0,1,0,0,Insulin consideration
+58,32.1,8.4,166,149,90,0,1,1,0,SGLT2 inhibitor or GLP-1 RA
+78,41.3,8.6,220,160,78,0,0,1,0,GLP-1 receptor agonist
+75,24.3,9.3,253,100,69,0,0,0,0,Insulin consideration
+82,30.3,12.6,354,139,83,0,0,1,1,Specialist referral
+60,25.1,8.8,279,124,74,0,0,0,1,Insulin consideration
+64,28.2,8.2,283,126,70,1,0,0,1,Insulin consideration
+62,39.6,7.5,211,111,61,0,0,1,0,GLP-1 receptor agonist
+81,29.4,8.5,239,128,93,0,0,0,1,Metformin
+50,39.4,7.0,213,110,90,0,0,1,1,Metformin
+61,37.7,9.0,237,127,99,0,0,1,1,GLP-1 receptor agonist
+52,28.8,5.4,131,155,82,0,1,0,0,SGLT2 inhibitor or GLP-1 RA
+62,28.0,7.6,215,145,95,1,0,0,0,SGLT2 inhibitor
+32,25.6,9.5,284,170,71,0,0,0,1,Insulin consideration
+47,25.4,8.8,239,143,59,0,0,0,1,Metformin
+54,33.1,7.2,220,135,73,0,0,1,1,Metformin
+71,30.9,7.7,166,143,80,1,0,1,0,SGLT2 inhibitor
+60,27.3,10.1,277,116,86,0,1,0,1,Insulin consideration
+83,21.7,5.8,163,90,97,0,1,0,0,SGLT2 inhibitor or GLP-1 RA
+32,31.6,5.8,139,148,86,0,0,1,0,Lifestyle and monitoring
+69,28.2,6.3,205,96,109,1,0,0,0,SGLT2 inhibitor
+75,29.8,8.1,281,154,83,0,0,0,1,Insulin consideration
+53,32.8,5.5,195,147,83,1,0,1,0,SGLT2 inhibitor
+79,18.0,9.9,302,115,86,0,1,0,1,Insulin consideration
+61,21.8,6.3,207,123,87,0,1,0,0,SGLT2 inhibitor or GLP-1 RA
+76,44.8,8.5,258,132,86,1,0,1,1,Insulin consideration
+51,28.0,7.0,153,114,67,0,0,0,1,Metformin
+52,18.0,8.0,223,143,92,0,0,0,1,Metformin
+31,22.3,5.1,171,145,112,0,0,0,0,Lifestyle and monitoring
+56,45.9,10.0,290,103,71,1,0,1,0,Insulin consideration
+71,26.8,6.3,221,116,82,0,0,0,0,Lifestyle and monitoring
+31,38.0,6.1,152,131,66,0,0,1,0,Lifestyle and monitoring
+55,31.7,12.6,355,155,91,1,0,1,1,Specialist referral
+46,28.1,9.2,225,145,91,0,0,0,0,Metformin
+69,35.7,9.9,267,90,64,0,0,1,1,Insulin consideration
+62,18.0,9.0,249,126,66,0,0,0,1,Metformin
+38,22.4,7.2,233,141,57,0,0,0,0,Metformin
+72,28.0,5.6,191,116,101,0,0,0,0,Lifestyle and monitoring
+83,22.9,7.5,219,114,72,0,1,0,1,SGLT2 inhibitor or GLP-1 RA
+77,27.5,6.2,125,117,80,0,0,0,0,Lifestyle and monitoring
+68,36.1,6.4,200,126,78,0,1,1,0,SGLT2 inhibitor or GLP-1 RA
+58,31.8,5.1,150,112,94,0,1,1,0,SGLT2 inhibitor or GLP-1 RA
+71,39.0,8.3,274,145,90,0,1,1,1,Insulin consideration
+84,32.2,11.1,333,115,89,0,1,1,1,Insulin consideration
+55,37.0,9.2,229,111,72,0,1,1,0,SGLT2 inhibitor or GLP-1 RA
+64,30.6,7.9,241,124,90,0,0,1,1,GLP-1 receptor agonist
+79,27.5,8.0,244,162,93,1,0,0,1,SGLT2 inhibitor
+54,39.9,5.0,170,143,90,0,0,1,0,Lifestyle and monitoring
+53,26.7,7.3,221,144,67,0,0,0,1,Metformin
+42,33.1,5.4,182,138,68,0,0,1,0,Lifestyle and monitoring
+36,35.6,8.4,278,113,103,0,0,1,1,Insulin consideration
+65,36.0,7.6,202,119,105,1,0,1,0,SGLT2 inhibitor
+74,24.0,6.4,164,116,81,0,0,0,0,Lifestyle and monitoring
+49,37.3,8.3,256,154,81,0,0,1,0,Insulin consideration
+30,25.1,8.3,181,138,84,0,0,0,1,Metformin
+37,35.9,11.0,317,99,89,1,0,1,0,Insulin consideration
+75,34.2,9.4,274,161,65,0,0,1,0,Insulin consideration
+45,35.9,8.5,174,125,85,0,0,1,0,GLP-1 receptor agonist
+43,23.8,6.3,168,145,70,0,0,0,0,Lifestyle and monitoring
+41,34.5,6.1,225,153,82,0,0,1,0,Lifestyle and monitoring
+80,37.5,9.2,216,90,71,1,0,1,0,SGLT2 inhibitor
+52,32.2,7.7,226,141,74,0,0,1,0,GLP-1 receptor agonist
+44,26.1,8.6,213,127,84,0,0,0,0,Metformin
+57,36.5,10.0,254,90,75,0,0,1,1,Insulin consideration
+63,31.7,5.2,214,109,69,0,1,1,0,SGLT2 inhibitor or GLP-1 RA
+31,21.0,10.8,297,123,99,0,0,0,0,Insulin consideration
+61,25.6,9.9,288,149,69,0,0,0,0,Insulin consideration
+52,27.8,5.0,152,128,55,0,0,0,0,Lifestyle and monitoring
+51,40.0,12.6,294,135,89,0,0,1,0,Specialist referral
+80,39.0,8.7,211,125,79,0,0,1,0,GLP-1 receptor agonist
+54,39.0,7.2,241,154,82,0,0,1,1,Metformin
+51,32.4,9.1,257,142,84,1,0,1,0,Insulin consideration
+51,36.5,6.2,163,135,97,0,0,1,0,Lifestyle and monitoring
+78,24.2,9.1,254,109,104,0,0,0,0,Insulin consideration
+81,31.0,6.6,212,134,85,0,0,1,0,Metformin
+71,33.7,11.9,334,188,68,0,1,1,1,Specialist referral
+35,24.6,8.2,211,148,84,0,0,0,0,Metformin
+44,32.3,9.3,215,117,89,0,0,1,0,GLP-1 receptor agonist
+83,41.1,6.6,182,169,94,1,0,1,0,SGLT2 inhibitor
+72,34.4,9.7,298,116,84,0,0,1,1,Insulin consideration
+66,36.5,8.1,253,146,75,0,0,1,1,Insulin consideration
+62,18.0,5.4,177,131,71,1,1,0,0,SGLT2 inhibitor
+37,40.3,7.6,214,136,81,1,0,1,1,SGLT2 inhibitor
+82,29.9,11.8,303,136,64,0,0,0,1,Specialist referral
+73,26.4,9.7,264,127,87,0,0,0,1,Insulin consideration
+73,30.0,7.4,234,124,84,0,0,0,1,Metformin
+34,22.1,5.0,183,106,84,0,0,0,0,Lifestyle and monitoring
+68,37.3,6.5,184,109,91,1,1,1,0,SGLT2 inhibitor
+33,29.0,5.4,236,139,99,0,0,0,0,Lifestyle and monitoring
+35,26.6,5.0,158,118,81,0,0,0,0,Lifestyle and monitoring
+74,30.0,9.6,256,114,83,0,0,0,0,Insulin consideration
+61,37.7,8.2,274,189,78,0,0,1,1,Specialist referral
+81,31.8,11.5,254,182,89,0,0,1,0,Specialist referral
+59,22.5,6.2,197,144,82,1,0,0,0,SGLT2 inhibitor
+76,33.8,8.1,227,146,96,0,0,1,1,GLP-1 receptor agonist
+64,25.4,5.5,206,116,96,0,1,0,0,SGLT2 inhibitor or GLP-1 RA
+84,18.1,7.0,219,108,86,1,0,0,1,SGLT2 inhibitor
+69,40.0,7.7,223,125,81,0,0,1,1,GLP-1 receptor agonist
+81,33.7,7.4,231,132,79,1,0,1,1,SGLT2 inhibitor
+45,30.5,8.2,202,146,88,0,1,1,1,SGLT2 inhibitor or GLP-1 RA
+42,28.9,9.9,301,95,88,0,0,0,1,Insulin consideration
+79,39.4,9.7,231,175,79,0,0,1,1,GLP-1 receptor agonist
+71,49.5,6.6,204,137,85,0,0,1,1,Metformin
+59,33.7,8.0,229,101,73,0,0,1,1,GLP-1 receptor agonist
+48,24.8,9.6,216,135,87,0,0,0,1,Metformin
+46,30.1,10.1,279,114,74,0,0,1,0,Insulin consideration
+85,33.6,6.8,207,113,91,0,0,1,0,Metformin
+48,18.0,9.4,243,111,78,0,0,0,0,Metformin
+57,33.0,8.7,216,127,102,0,0,1,0,GLP-1 receptor agonist
+84,33.6,6.1,195,174,82,0,0,1,1,Lifestyle and monitoring
+55,39.0,9.6,276,134,85,0,0,1,1,Insulin consideration
+66,38.3,8.4,243,146,65,0,0,1,1,GLP-1 receptor agonist
+55,31.7,5.0,155,151,99,0,1,1,0,SGLT2 inhibitor or GLP-1 RA
+82,40.1,7.5,200,129,82,0,0,1,1,GLP-1 receptor agonist
+52,43.2,8.2,295,109,103,1,0,1,0,Insulin consideration
+38,31.2,6.9,193,100,83,0,0,1,0,Metformin
+41,33.5,10.4,261,124,79,0,0,1,0,Insulin consideration
+82,20.4,10.5,289,155,76,1,0,0,1,Insulin consideration
+30,22.3,7.4,207,151,90,0,0,0,0,Metformin
+30,26.0,7.2,198,137,88,0,0,0,0,Metformin
+76,28.3,7.9,276,140,66,0,0,0,1,Insulin consideration
+63,24.4,7.7,189,129,75,0,0,0,0,Metformin
+61,30.8,7.0,203,122,91,0,0,1,1,Metformin
+83,28.5,5.0,125,117,74,1,0,0,0,SGLT2 inhibitor
+77,37.4,11.4,294,103,72,0,0,1,1,Insulin consideration
+54,28.2,8.1,278,168,84,1,0,0,0,Insulin consideration
+69,18.0,7.8,229,135,83,0,0,0,1,Metformin
+74,31.8,8.7,252,123,76,0,0,1,1,Insulin consideration
+82,30.9,7.9,199,168,103,0,0,1,1,GLP-1 receptor agonist
+30,25.8,7.3,198,172,80,0,0,0,1,Metformin
+45,31.6,6.2,235,187,67,0,0,1,0,Specialist referral
+68,24.5,5.0,169,127,63,0,1,0,0,SGLT2 inhibitor or GLP-1 RA
+34,33.0,5.5,158,134,94,0,0,1,0,Lifestyle and monitoring
+51,46.8,6.0,191,145,69,0,0,1,0,Lifestyle and monitoring
+58,20.2,9.3,267,165,82,0,0,0,1,Insulin consideration
+84,27.9,9.5,239,133,72,0,0,0,0,Metformin
+32,26.9,6.4,179,112,81,0,0,0,1,Lifestyle and monitoring
+41,28.4,5.0,218,117,86,0,0,0,0,Lifestyle and monitoring
+55,37.1,8.1,241,156,66,0,0,1,1,GLP-1 receptor agonist
+45,34.3,7.3,166,144,77,0,0,1,0,Metformin
+80,36.1,7.3,223,129,74,0,0,1,1,Metformin
+66,31.2,9.9,309,127,70,0,0,1,0,Insulin consideration
+51,23.1,8.4,210,129,77,0,1,0,1,SGLT2 inhibitor or GLP-1 RA
+58,24.3,6.2,172,157,75,0,0,0,0,Lifestyle and monitoring
+43,35.5,5.8,215,116,92,0,0,1,0,Lifestyle and monitoring
+57,32.0,7.6,218,108,73,0,0,1,0,GLP-1 receptor agonist
+34,38.6,6.4,184,168,87,0,0,1,0,Lifestyle and monitoring
+76,32.8,8.0,189,133,87,0,0,1,1,GLP-1 receptor agonist
+78,23.9,10.0,306,130,64,1,0,0,0,Insulin consideration
+59,27.9,5.5,161,145,76,1,0,0,0,SGLT2 inhibitor
+75,34.4,8.3,173,112,81,0,1,1,0,SGLT2 inhibitor or GLP-1 RA
+81,35.3,9.8,227,147,85,1,1,1,1,SGLT2 inhibitor
+34,36.1,7.9,210,124,79,0,0,1,1,GLP-1 receptor agonist
+41,24.7,9.5,232,155,95,0,0,0,1,Metformin
+45,23.8,7.6,191,101,83,0,0,0,0,Metformin
+55,29.9,8.4,303,141,87,0,1,0,1,Insulin consideration
+55,39.6,8.9,269,127,75,0,1,1,1,Insulin consideration
+77,26.8,7.0,131,118,88,1,0,0,1,SGLT2 inhibitor
+50,33.7,11.9,311,147,105,0,0,1,0,Specialist referral
+68,33.7,9.2,253,129,88,1,0,1,0,Insulin consideration
+65,35.6,10.6,247,141,95,0,0,1,0,Insulin consideration
+62,41.0,10.1,293,157,79,0,0,1,0,Insulin consideration
+59,40.4,8.7,187,148,93,0,0,1,1,GLP-1 receptor agonist
+66,27.4,10.7,323,110,94,0,0,0,0,Insulin consideration
+52,18.4,8.5,278,121,85,0,1,0,1,Insulin consideration
+39,26.9,6.7,262,141,81,0,0,0,1,Insulin consideration
+83,31.5,8.1,186,148,64,0,0,1,1,GLP-1 receptor agonist
+34,28.8,6.2,145,124,82,1,0,0,1,SGLT2 inhibitor
+65,42.8,5.0,174,136,89,0,0,1,0,Lifestyle and monitoring
+63,31.1,6.5,224,136,73,0,1,1,0,SGLT2 inhibitor or GLP-1 RA
+81,34.9,8.2,255,139,67,0,0,1,0,Insulin consideration
+60,32.3,10.1,308,108,83,1,0,1,0,Insulin consideration
+39,28.9,6.5,229,104,85,0,1,0,0,SGLT2 inhibitor or GLP-1 RA
+48,19.5,10.0,281,90,66,0,0,0,1,Insulin consideration
+61,30.5,5.8,168,134,82,0,1,1,1,SGLT2 inhibitor or GLP-1 RA
+30,50.5,6.4,149,105,85,0,0,1,1,Lifestyle and monitoring
+85,23.5,10.9,287,175,98,0,1,0,0,Insulin consideration
+34,20.1,8.2,228,145,76,0,0,0,1,Metformin
+74,42.6,7.8,195,108,107,1,1,1,1,SGLT2 inhibitor
+33,35.5,8.5,239,155,83,0,0,1,1,GLP-1 receptor agonist
+45,32.1,5.8,145,155,68,0,0,1,0,Lifestyle and monitoring
+53,39.2,7.5,245,156,78,0,1,1,1,SGLT2 inhibitor or GLP-1 RA
+45,26.0,8.1,241,116,69,1,0,0,0,SGLT2 inhibitor
+84,30.4,10.4,273,146,80,0,1,1,0,Insulin consideration
+31,36.7,5.0,160,157,88,0,0,1,1,Lifestyle and monitoring
+78,43.7,11.4,279,163,85,0,0,1,1,Insulin consideration
+57,24.0,7.9,196,102,68,0,0,0,1,Metformin
+61,38.7,6.0,161,128,67,1,1,1,0,SGLT2 inhibitor
+56,33.3,5.6,165,115,87,0,1,1,0,SGLT2 inhibitor or GLP-1 RA
+49,32.0,8.6,246,169,90,0,0,1,1,GLP-1 receptor agonist
+53,31.0,5.5,172,142,76,0,0,1,0,Lifestyle and monitoring
+41,22.7,7.0,167,150,55,0,0,0,0,Metformin
+79,36.8,7.6,216,142,68,0,0,1,1,GLP-1 receptor agonist
+64,26.3,10.3,259,140,94,0,0,0,1,Insulin consideration
+62,24.5,10.0,180,115,73,0,1,0,0,Insulin consideration
+62,36.3,6.9,286,123,78,0,0,1,0,Insulin consideration
+80,35.7,7.7,197,133,89,0,1,1,0,SGLT2 inhibitor or GLP-1 RA
+72,31.5,5.1,136,119,78,1,0,1,1,SGLT2 inhibitor
+66,37.5,5.0,117,115,99,0,0,1,0,Lifestyle and monitoring
+41,39.6,5.8,144,128,78,0,0,1,1,Lifestyle and monitoring
+32,38.8,10.2,275,120,72,0,0,1,1,Insulin consideration
+30,27.8,9.6,303,133,96,0,0,0,1,Insulin consideration
+62,37.1,8.8,241,123,83,1,0,1,0,SGLT2 inhibitor
+69,32.3,5.3,154,118,69,0,0,1,0,Lifestyle and monitoring
+39,41.4,6.7,231,113,88,1,0,1,0,SGLT2 inhibitor
+72,30.3,6.5,176,132,78,0,0,1,0,Metformin
+73,28.9,7.8,222,150,68,0,0,0,1,Metformin
+58,27.3,7.7,193,145,83,0,0,0,1,Metformin
+42,32.1,6.2,231,101,80,0,0,1,1,Lifestyle and monitoring
+41,33.8,8.8,275,149,62,0,0,1,0,Insulin consideration
+60,33.9,8.5,236,145,69,1,0,1,0,SGLT2 inhibitor
+75,33.1,6.7,185,150,104,0,1,1,0,SGLT2 inhibitor or GLP-1 RA
+31,35.0,8.7,242,154,83,0,0,1,0,GLP-1 receptor agonist
+80,29.7,10.2,277,117,98,0,1,0,0,Insulin consideration
+79,25.8,10.8,251,126,86,0,0,0,1,Insulin consideration
+64,25.2,9.0,282,168,97,0,1,0,1,Insulin consideration
+52,36.9,9.0,244,167,89,0,0,1,1,GLP-1 receptor agonist
+46,33.8,7.6,272,130,71,0,0,1,1,Insulin consideration
+55,19.9,10.1,288,144,89,0,0,0,1,Insulin consideration
+37,37.6,6.1,110,146,71,0,0,1,1,Lifestyle and monitoring
+58,42.3,9.8,235,167,93,0,0,1,0,GLP-1 receptor agonist
+55,26.7,7.6,156,139,85,1,0,0,0,SGLT2 inhibitor
+39,33.0,10.9,261,108,82,0,0,1,0,Insulin consideration
+55,28.2,9.2,210,122,77,0,0,0,1,Metformin
+63,34.8,8.0,233,195,92,0,0,1,1,Specialist referral
+80,24.0,7.7,210,107,80,0,0,0,0,Metformin
+70,30.6,9.1,274,133,59,0,0,1,1,Insulin consideration
+36,36.9,9.0,250,178,61,0,0,1,0,Insulin consideration
+33,38.4,7.3,205,116,67,0,0,1,1,Metformin
+82,33.6,8.3,290,90,91,0,1,1,1,Insulin consideration
+79,29.0,9.8,277,90,92,1,0,0,1,Insulin consideration
+74,21.4,5.5,165,116,86,0,0,0,0,Lifestyle and monitoring
+40,26.5,9.5,239,97,86,1,0,0,0,SGLT2 inhibitor
+58,28.2,9.1,220,153,99,0,0,0,0,Metformin
+85,26.8,10.4,305,137,86,0,0,0,0,Insulin consideration
+65,31.4,6.7,217,90,90,0,0,1,0,Metformin
+54,28.9,8.1,274,100,82,0,1,0,0,Insulin consideration
+50,32.0,8.5,252,157,76,1,1,1,0,Insulin consideration
+65,38.2,9.5,252,136,79,1,0,1,1,Insulin consideration
+39,28.6,8.9,263,161,107,0,0,0,0,Insulin consideration
+66,22.7,5.7,171,154,69,1,0,0,0,SGLT2 inhibitor
+38,26.8,8.7,267,109,86,0,0,0,1,Insulin consideration
+53,34.5,11.9,358,150,64,1,0,1,1,Specialist referral
+64,35.1,9.3,253,143,75,0,0,1,1,Insulin consideration
+78,33.4,11.2,353,93,91,1,0,1,1,Insulin consideration
+64,38.8,10.1,310,105,60,1,0,1,0,Insulin consideration
+77,29.9,10.7,292,181,93,0,0,0,0,Specialist referral
+65,43.3,8.7,262,113,107,0,1,1,0,Insulin consideration
+47,35.9,9.1,262,140,86,0,0,1,1,Insulin consideration
+78,18.0,8.6,242,128,97,0,0,0,0,Metformin
+68,41.8,8.1,283,136,85,0,0,1,1,Insulin consideration
+61,26.4,9.5,278,130,91,0,0,0,0,Insulin consideration
+53,24.8,7.1,182,151,87,0,0,0,0,Metformin
+52,34.1,11.7,287,151,76,0,0,1,0,Specialist referral
+61,20.6,6.3,159,134,75,0,0,0,0,Lifestyle and monitoring
+66,26.8,9.6,280,114,96,0,0,0,0,Insulin consideration
+41,40.3,10.7,283,121,81,0,0,1,1,Insulin consideration
+78,34.3,7.8,231,100,80,0,0,1,0,GLP-1 receptor agonist
+84,35.9,6.0,205,125,80,0,0,1,1,Lifestyle and monitoring
+42,27.1,10.3,339,97,86,0,1,0,0,Insulin consideration
+52,21.8,8.5,230,136,68,0,0,0,1,Metformin
+54,35.2,9.6,227,138,80,0,0,1,1,GLP-1 receptor agonist
+64,36.6,7.9,275,152,86,0,0,1,1,Insulin consideration
+70,36.3,11.4,268,108,67,1,0,1,0,Insulin consideration
+59,32.3,5.0,113,109,85,0,0,1,0,Lifestyle and monitoring
+46,25.2,8.8,296,162,71,0,0,0,0,Insulin consideration
+78,45.6,10.6,320,105,86,0,0,1,1,Insulin consideration
+49,33.9,8.3,248,173,108,0,0,1,1,GLP-1 receptor agonist
+77,30.0,8.7,242,114,81,0,0,0,0,GLP-1 receptor agonist
+54,30.0,7.3,203,114,69,0,1,0,0,SGLT2 inhibitor or GLP-1 RA
+51,31.9,8.1,212,149,85,1,0,1,0,SGLT2 inhibitor
+42,37.4,5.0,147,143,88,0,0,1,0,Lifestyle and monitoring
+48,32.1,6.7,195,165,71,1,1,1,1,SGLT2 inhibitor
+78,36.2,6.6,155,94,61,0,0,1,1,Metformin
+65,31.9,9.4,237,143,71,0,1,1,1,SGLT2 inhibitor or GLP-1 RA
+41,30.3,7.0,144,131,81,0,0,1,0,Metformin
+70,34.8,7.1,207,110,77,1,1,1,1,SGLT2 inhibitor
+48,34.6,7.4,214,170,95,0,0,1,0,Metformin
+41,30.0,6.7,245,137,88,0,0,0,0,Metformin
+38,26.5,8.6,252,131,83,0,0,0,0,Insulin consideration
+36,33.1,8.8,231,141,61,0,0,1,0,GLP-1 receptor agonist
+57,31.5,9.7,261,97,90,0,1,1,1,Insulin consideration
+43,27.7,9.3,273,107,106,1,0,0,1,Insulin consideration
+60,25.9,9.2,261,125,92,0,0,0,0,Insulin consideration
+81,33.5,7.5,231,138,74,0,1,1,1,SGLT2 inhibitor or GLP-1 RA
+48,34.3,7.4,222,157,80,0,0,1,0,Metformin
+76,28.8,6.4,183,114,88,0,0,0,1,Lifestyle and monitoring
+45,27.5,6.4,174,110,99,0,0,0,1,Lifestyle and monitoring
+82,26.0,8.5,222,142,74,0,1,0,0,SGLT2 inhibitor or GLP-1 RA
+34,33.3,6.7,171,129,76,0,0,1,0,Metformin
+64,26.2,10.9,266,94,81,0,0,0,0,Insulin consideration
+41,44.4,8.0,279,114,80,0,0,1,1,Insulin consideration
+54,28.5,11.0,301,128,92,0,0,0,0,Insulin consideration
+81,18.0,9.2,251,129,85,0,1,0,1,Insulin consideration
+50,30.8,6.6,180,134,65,0,0,1,0,Metformin
+65,30.6,8.0,239,106,74,0,0,1,0,GLP-1 receptor agonist
+82,37.7,5.0,189,129,74,0,1,1,0,SGLT2 inhibitor or GLP-1 RA
+52,32.7,8.5,258,151,55,1,0,1,1,Insulin consideration
+45,26.0,6.8,224,90,93,0,0,0,1,Metformin
+68,29.3,6.0,162,126,84,1,0,0,0,SGLT2 inhibitor
+74,33.0,11.0,299,99,76,0,1,1,0,Insulin consideration
+82,18.0,10.1,260,131,93,1,0,0,0,Insulin consideration
+71,39.0,10.0,278,102,86,0,0,1,0,Insulin consideration
+68,26.0,9.6,301,135,67,0,0,0,1,Insulin consideration
+43,39.5,5.8,185,165,89,0,0,1,0,Lifestyle and monitoring
+60,33.4,7.3,257,112,98,0,0,1,0,Insulin consideration
+34,34.8,7.5,206,115,80,0,0,1,1,GLP-1 receptor agonist
+64,37.9,5.0,132,123,81,0,0,1,0,Lifestyle and monitoring
+52,34.4,7.0,218,138,83,0,0,1,0,Metformin
+58,35.0,7.1,208,112,67,1,0,1,0,SGLT2 inhibitor
+72,30.0,8.3,244,124,84,1,0,1,0,SGLT2 inhibitor
+40,33.2,12.9,350,119,71,0,0,1,0,Specialist referral
+47,27.5,8.1,215,123,82,0,0,0,1,Metformin
+76,28.9,8.3,241,139,84,1,0,0,0,SGLT2 inhibitor
+41,42.8,7.6,245,143,88,0,0,1,1,GLP-1 receptor agonist
+38,26.2,9.5,293,102,89,0,0,0,1,Insulin consideration
+39,31.9,6.1,167,139,71,0,0,1,0,Lifestyle and monitoring
+73,31.7,11.7,322,195,84,0,0,1,0,Specialist referral
+46,29.1,7.9,265,163,93,1,0,0,1,Insulin consideration
+67,34.1,7.3,198,119,68,0,0,1,1,Metformin
+36,34.5,9.9,255,135,103,0,1,1,1,Insulin consideration
+75,25.4,6.4,211,131,70,0,1,0,0,SGLT2 inhibitor or GLP-1 RA
+42,31.6,9.5,280,141,102,1,0,1,1,Insulin consideration
+69,24.5,10.8,270,124,71,1,1,0,0,Insulin consideration
+71,35.7,7.6,179,127,81,0,0,1,1,GLP-1 receptor agonist
+38,32.1,12.0,329,117,80,0,0,1,1,Specialist referral
+79,31.5,9.3,247,154,66,1,0,1,1,SGLT2 inhibitor
+56,35.0,9.3,212,138,90,0,0,1,1,GLP-1 receptor agonist
+31,29.3,10.7,272,138,91,0,1,0,1,Insulin consideration
+34,36.5,11.2,321,156,89,0,0,1,0,Insulin consideration
+58,25.3,8.6,237,157,79,0,0,0,1,Metformin
+66,39.5,9.6,310,153,74,0,0,1,1,Insulin consideration
+67,27.7,10.8,235,156,95,0,0,0,0,Insulin consideration
+48,20.8,5.9,214,163,85,0,0,0,0,Lifestyle and monitoring
+37,29.0,5.0,145,113,73,0,0,0,0,Lifestyle and monitoring
+77,28.3,8.0,213,126,85,0,0,0,1,Metformin
+74,29.0,5.0,112,146,62,0,0,0,0,Lifestyle and monitoring
+30,32.4,7.5,228,114,83,0,0,1,1,GLP-1 receptor agonist
+51,37.6,8.7,193,125,90,0,0,1,1,GLP-1 receptor agonist
+81,29.8,7.6,240,136,80,1,0,0,1,SGLT2 inhibitor
+46,26.9,7.8,181,127,91,0,0,0,1,Metformin
+36,24.2,6.2,146,133,92,0,1,0,0,SGLT2 inhibitor or GLP-1 RA
+54,28.2,9.6,232,109,85,0,0,0,0,Metformin
+74,19.7,6.1,161,131,103,0,0,0,0,Lifestyle and monitoring
+33,26.6,5.0,181,135,98,0,0,0,0,Lifestyle and monitoring
+65,38.5,7.7,262,164,90,0,0,1,1,Insulin consideration
+35,26.1,9.8,254,127,86,0,0,0,1,Insulin consideration
+60,34.8,8.3,232,119,79,0,0,1,1,GLP-1 receptor agonist
+48,23.6,5.9,190,146,74,0,1,0,0,SGLT2 inhibitor or GLP-1 RA
+73,41.6,8.3,225,90,92,0,1,1,0,SGLT2 inhibitor or GLP-1 RA
+83,42.0,8.9,262,126,80,0,0,1,0,Insulin consideration
+68,34.5,8.3,233,122,70,0,1,1,1,SGLT2 inhibitor or GLP-1 RA
+56,42.9,7.6,210,137,72,1,1,1,1,SGLT2 inhibitor
+39,33.1,9.0,212,157,74,0,0,1,1,GLP-1 receptor agonist
+55,35.6,5.0,159,163,103,0,0,1,0,Lifestyle and monitoring
+48,38.6,6.4,215,137,92,1,0,1,0,SGLT2 inhibitor
+68,32.1,5.6,148,101,82,0,0,1,0,Lifestyle and monitoring
+32,21.7,10.7,236,122,87,0,0,0,1,Insulin consideration
+74,35.7,9.5,253,124,88,1,0,1,0,Insulin consideration
+42,28.2,8.5,280,139,72,0,0,0,1,Insulin consideration
+79,28.6,5.3,197,133,68,0,1,0,0,SGLT2 inhibitor or GLP-1 RA
+57,32.8,9.5,247,118,95,0,0,1,0,GLP-1 receptor agonist
+49,34.4,10.7,305,107,66,0,0,1,0,Insulin consideration
+57,31.9,9.2,273,115,82,0,0,1,0,Insulin consideration
+37,34.8,8.0,270,114,73,0,0,1,1,Insulin consideration
+70,26.8,9.3,215,164,85,0,0,0,1,Metformin
+68,30.7,8.6,212,117,79,0,0,1,1,GLP-1 receptor agonist
+30,36.1,9.9,215,133,88,0,0,1,1,GLP-1 receptor agonist
+32,41.6,9.8,252,151,55,0,0,1,1,Insulin consideration
+42,43.8,7.7,249,136,95,0,0,1,1,GLP-1 receptor agonist
+57,33.6,6.8,184,110,91,0,0,1,0,Metformin
+78,36.0,7.3,175,152,94,0,0,1,1,Metformin
+54,42.9,9.1,260,139,93,0,0,1,1,Insulin consideration
+85,27.0,7.5,221,90,86,0,1,0,0,SGLT2 inhibitor or GLP-1 RA
+62,34.8,6.7,167,157,74,0,0,1,0,Metformin
+67,35.6,8.1,215,149,87,0,0,1,0,GLP-1 receptor agonist
+82,39.7,10.2,284,139,85,1,0,1,0,Insulin consideration
+35,24.2,8.4,256,165,93,0,0,0,1,Insulin consideration
+73,25.4,7.6,199,149,89,0,0,0,1,Metformin
+74,31.1,8.7,222,155,83,0,0,1,0,GLP-1 receptor agonist
+61,33.3,8.3,287,153,87,0,0,1,1,Insulin consideration
+74,37.7,5.0,147,147,88,1,1,1,0,SGLT2 inhibitor
+76,34.1,9.4,268,96,95,1,0,1,1,Insulin consideration
+50,30.1,8.9,266,99,103,1,0,1,0,Insulin consideration
+45,33.5,8.1,180,149,89,0,1,1,1,SGLT2 inhibitor or GLP-1 RA
+83,32.8,10.1,277,157,88,0,1,1,0,Insulin consideration
+50,41.5,10.4,239,118,79,0,0,1,1,Insulin consideration
+40,32.0,9.6,262,110,78,0,0,1,0,Insulin consideration
+66,28.7,6.5,229,137,73,0,0,0,0,Metformin
+65,33.7,6.6,164,103,55,1,0,1,1,SGLT2 inhibitor
+64,32.2,10.2,234,129,72,0,0,1,1,Insulin consideration
+48,21.6,5.0,208,125,80,1,0,0,0,SGLT2 inhibitor
+49,30.9,7.8,190,128,78,1,0,1,1,SGLT2 inhibitor
+47,30.4,8.9,207,170,87,0,0,1,1,GLP-1 receptor agonist
+76,27.7,5.0,200,119,72,1,1,0,0,SGLT2 inhibitor
+70,37.2,8.5,207,133,73,0,1,1,1,SGLT2 inhibitor or GLP-1 RA
+78,26.3,9.9,319,106,57,0,0,0,0,Insulin consideration
+43,33.7,5.3,169,151,88,0,0,1,0,Lifestyle and monitoring
+44,30.1,11.3,341,128,71,0,0,1,0,Insulin consideration
+60,31.6,6.2,189,156,73,1,0,1,0,SGLT2 inhibitor
+30,33.5,9.2,286,90,89,0,0,1,1,Insulin consideration
+82,23.2,7.9,200,131,71,0,1,0,1,SGLT2 inhibitor or GLP-1 RA
+83,32.1,8.2,215,135,87,0,0,1,1,GLP-1 receptor agonist
+83,44.7,5.7,112,150,68,0,0,1,1,Lifestyle and monitoring
+32,21.7,10.5,314,119,82,0,0,0,0,Insulin consideration
+45,30.7,8.7,256,148,75,0,0,1,1,Insulin consideration
+52,37.7,11.2,275,121,79,0,1,1,1,Insulin consideration
+40,32.8,5.7,123,134,100,0,0,1,1,Lifestyle and monitoring
+41,35.1,7.8,229,150,62,0,0,1,1,GLP-1 receptor agonist
+39,18.0,8.5,286,113,99,0,0,0,1,Insulin consideration
+61,34.6,8.2,228,147,71,0,0,1,1,GLP-1 receptor agonist
+45,26.4,9.4,241,139,92,1,0,0,0,SGLT2 inhibitor
+37,32.9,7.7,194,125,95,0,0,1,0,GLP-1 receptor agonist
+67,30.8,12.1,361,119,87,0,0,1,0,Specialist referral
+41,44.7,8.2,209,90,67,0,0,1,1,GLP-1 receptor agonist
+53,34.3,5.0,145,130,85,0,0,1,0,Lifestyle and monitoring
+57,30.3,8.3,262,125,113,0,0,1,1,Insulin consideration
+82,21.9,10.5,305,145,82,1,1,0,1,Insulin consideration
+37,31.7,6.3,178,143,81,0,0,1,0,Lifestyle and monitoring
+57,35.9,6.2,165,153,80,1,0,1,1,SGLT2 inhibitor
+65,30.5,6.5,232,154,88,1,0,1,1,SGLT2 inhibitor
+55,28.0,6.1,149,195,81,0,0,0,0,Specialist referral
+37,27.6,7.2,202,142,85,0,0,0,1,Metformin
+79,34.2,9.8,229,115,78,1,0,1,0,SGLT2 inhibitor
+57,35.6,11.0,332,149,70,0,1,1,0,Insulin consideration
+57,39.2,5.0,142,164,110,0,0,1,0,Lifestyle and monitoring
+66,25.0,7.4,193,141,81,0,0,0,1,Metformin
+70,34.2,8.7,262,90,120,1,0,1,0,Insulin consideration
+65,30.3,8.5,199,143,87,0,0,1,0,GLP-1 receptor agonist
+56,30.4,11.7,334,119,89,0,1,1,0,Specialist referral
+83,33.4,5.0,145,106,78,1,0,1,0,SGLT2 inhibitor
+46,33.4,5.0,121,136,75,0,0,1,0,Lifestyle and monitoring
+38,34.2,12.0,296,101,79,0,0,1,0,Specialist referral
+62,24.7,9.5,245,152,72,0,0,0,0,Metformin
+82,26.5,7.0,191,147,71,1,0,0,1,SGLT2 inhibitor
+49,39.9,8.4,204,130,103,0,0,1,1,GLP-1 receptor agonist
+42,29.7,8.6,249,121,92,0,0,0,0,Metformin
+57,32.8,7.0,168,128,100,0,0,1,1,Metformin
+77,37.3,8.4,170,112,95,0,0,1,1,GLP-1 receptor agonist
+58,33.8,8.8,299,130,75,0,0,1,1,Insulin consideration
+42,34.3,11.9,327,90,64,0,0,1,1,Specialist referral
+75,36.4,9.9,330,134,76,0,0,1,0,Insulin consideration
+64,18.3,11.4,279,134,83,0,0,0,1,Insulin consideration
+35,28.1,5.5,182,149,96,1,0,0,0,SGLT2 inhibitor
+47,33.8,7.4,239,138,81,0,0,1,1,Metformin
+80,39.3,8.6,235,152,118,0,0,1,0,GLP-1 receptor agonist
+34,31.4,5.0,115,143,77,0,0,1,1,Lifestyle and monitoring
+76,25.9,10.3,276,153,89,0,0,0,0,Insulin consideration
+54,26.1,9.3,276,184,75,1,0,0,0,Specialist referral
+31,36.3,7.4,229,140,87,0,0,1,1,Metformin
+39,29.7,7.8,221,136,80,0,0,0,0,Metformin
+85,31.0,10.5,312,156,79,0,0,1,0,Insulin consideration
+59,34.7,6.6,217,123,75,0,0,1,0,Metformin
+79,18.0,10.6,274,130,84,0,0,0,1,Insulin consideration
+74,43.0,7.6,175,140,92,1,1,1,1,SGLT2 inhibitor
+34,26.6,9.5,269,133,70,0,0,0,0,Insulin consideration
+84,32.5,8.3,212,133,81,0,1,1,1,SGLT2 inhibitor or GLP-1 RA
+85,20.8,12.3,335,150,88,0,0,0,1,Specialist referral
+62,28.5,6.4,227,98,90,0,0,0,0,Lifestyle and monitoring
+83,38.5,7.0,216,173,104,0,0,1,1,Metformin
+30,19.5,5.2,197,142,89,0,0,0,0,Lifestyle and monitoring
+47,37.8,6.0,151,124,77,0,0,1,0,Lifestyle and monitoring
+61,29.4,9.5,292,165,75,0,1,0,0,Insulin consideration
+76,33.9,11.1,349,134,75,1,0,1,1,Insulin consideration
+78,34.9,9.7,269,135,74,0,0,1,0,Insulin consideration
+40,33.6,8.1,294,128,85,0,0,1,1,Insulin consideration
+50,25.8,6.4,165,161,87,0,1,0,0,SGLT2 inhibitor or GLP-1 RA
+55,28.8,9.8,252,132,92,0,0,0,1,Insulin consideration
+54,22.2,6.3,204,121,90,0,0,0,0,Lifestyle and monitoring
+51,34.0,5.5,169,152,97,0,0,1,0,Lifestyle and monitoring
+56,41.2,7.5,195,156,74,0,0,1,0,GLP-1 receptor agonist
+78,20.1,5.0,172,164,102,0,0,0,0,Lifestyle and monitoring
+42,26.4,5.5,176,145,74,0,0,0,0,Lifestyle and monitoring
+62,29.9,11.7,299,155,86,1,0,0,1,Specialist referral
+63,32.0,5.1,163,127,80,0,0,1,0,Lifestyle and monitoring
+70,36.3,5.8,196,153,82,0,0,1,1,Lifestyle and monitoring
+64,30.1,8.2,216,147,90,0,0,1,1,GLP-1 receptor agonist
+30,29.1,8.3,250,143,65,0,0,0,0,Insulin consideration
+50,37.6,7.7,194,101,72,0,1,1,1,SGLT2 inhibitor or GLP-1 RA
+77,35.0,5.0,136,124,91,1,0,1,0,SGLT2 inhibitor
+84,34.2,9.7,299,131,82,0,0,1,1,Insulin consideration
+35,31.7,7.3,226,143,79,1,1,1,1,SGLT2 inhibitor
+57,36.9,10.4,232,180,69,0,0,1,1,Specialist referral
+46,27.1,6.9,190,149,79,0,0,0,1,Metformin
+34,26.2,10.0,288,116,90,0,0,0,0,Insulin consideration
+60,35.5,10.6,292,122,75,0,0,1,1,Insulin consideration
+34,21.2,7.2,225,160,98,0,1,0,1,SGLT2 inhibitor or GLP-1 RA
+67,31.6,9.8,273,122,95,0,0,1,1,Insulin consideration
+32,29.1,5.6,165,152,78,0,0,0,0,Lifestyle and monitoring
+82,22.6,8.6,237,134,75,0,0,0,1,Metformin
+52,25.4,10.4,316,129,55,0,0,0,1,Insulin consideration
+66,30.3,9.1,273,122,69,0,1,1,0,Insulin consideration
+82,37.2,12.7,350,90,68,1,0,1,0,Specialist referral
+66,27.1,9.2,258,143,65,0,0,0,0,Insulin consideration
+39,38.3,7.4,197,111,82,0,0,1,1,Metformin
+39,31.4,13.5,350,104,86,0,0,1,1,Specialist referral
+48,38.9,11.2,334,137,104,0,0,1,0,Insulin consideration
+46,27.4,5.1,183,153,83,0,0,0,0,Lifestyle and monitoring
+50,30.7,6.6,175,98,58,0,0,1,1,Metformin
+43,33.2,6.1,185,152,73,0,0,1,0,Lifestyle and monitoring
+38,29.9,9.3,273,114,89,0,0,0,1,Insulin consideration
+75,36.7,9.2,268,145,81,0,0,1,0,Insulin consideration
+30,18.0,9.2,267,144,92,1,0,0,0,Insulin consideration
+80,45.5,5.0,124,128,76,1,0,1,0,SGLT2 inhibitor
+74,36.1,6.9,168,133,96,1,0,1,1,SGLT2 inhibitor
+42,30.0,7.8,255,124,85,0,0,0,1,Insulin consideration
+33,27.7,5.0,197,137,85,0,0,0,0,Lifestyle and monitoring
+30,25.8,6.4,148,137,84,0,0,0,0,Lifestyle and monitoring
+78,34.9,10.7,290,114,73,0,1,1,0,Insulin consideration
+69,37.0,5.1,181,105,81,0,0,1,0,Lifestyle and monitoring
+61,30.0,10.9,234,152,86,0,0,1,0,Insulin consideration
+63,37.6,10.2,249,136,65,1,1,1,1,Insulin consideration
+57,25.6,7.5,214,149,83,0,0,0,0,Metformin
+60,24.5,6.9,183,119,97,0,0,0,0,Metformin
+37,41.9,9.7,273,116,87,0,1,1,1,Insulin consideration
+68,34.5,6.6,235,112,98,0,0,1,0,Metformin
+55,39.4,6.7,172,128,87,0,1,1,1,SGLT2 inhibitor or GLP-1 RA
+63,25.9,8.1,230,137,71,1,0,0,1,SGLT2 inhibitor
+83,25.5,5.0,145,121,91,0,0,0,0,Lifestyle and monitoring
+83,28.8,5.3,167,163,68,0,0,0,0,Lifestyle and monitoring
+32,26.1,7.5,215,119,79,0,1,0,0,SGLT2 inhibitor or GLP-1 RA
+79,35.2,9.0,325,137,79,0,0,1,1,Insulin consideration
+41,26.5,6.6,235,114,74,0,1,0,0,SGLT2 inhibitor or GLP-1 RA
+30,24.0,7.7,176,119,111,0,0,0,0,Metformin
+83,31.9,5.0,131,130,81,0,0,1,0,Lifestyle and monitoring
+73,23.3,9.9,250,115,104,0,0,0,1,Insulin consideration
+34,20.2,8.5,205,134,86,0,0,0,1,Metformin
+59,31.8,8.7,205,141,72,0,0,1,1,GLP-1 receptor agonist
+59,20.5,9.0,247,154,77,1,0,0,1,SGLT2 inhibitor
+46,35.7,8.2,212,110,82,0,1,1,0,SGLT2 inhibitor or GLP-1 RA
+77,22.6,7.2,182,135,78,0,0,0,1,Metformin
+76,18.0,10.2,337,131,79,0,1,0,0,Insulin consideration
+52,29.2,8.4,218,95,89,0,0,0,1,Metformin
+44,31.9,7.8,209,109,86,0,0,1,1,GLP-1 receptor agonist
+66,33.9,8.1,250,141,90,0,0,1,1,Insulin consideration
+50,32.0,8.0,216,105,100,0,0,1,1,GLP-1 receptor agonist
+43,24.6,7.8,189,131,76,0,0,0,1,Metformin
+31,35.3,8.9,243,90,95,0,1,1,0,SGLT2 inhibitor or GLP-1 RA
+40,36.8,6.3,243,130,99,0,0,1,0,Lifestyle and monitoring
+80,23.8,6.5,177,91,98,0,1,0,0,SGLT2 inhibitor or GLP-1 RA
+68,29.9,9.2,229,120,61,0,1,0,0,SGLT2 inhibitor or GLP-1 RA
+67,29.4,7.8,235,123,104,0,0,0,1,Metformin
+63,32.3,9.9,265,134,74,1,0,1,1,Insulin consideration
+67,29.8,8.9,325,127,60,0,0,0,0,Insulin consideration
+79,30.6,7.1,182,107,103,0,1,1,0,SGLT2 inhibitor or GLP-1 RA
+63,34.9,9.2,304,108,88,0,0,1,0,Insulin consideration
+47,24.3,10.4,317,100,89,0,0,0,1,Insulin consideration
+59,35.4,8.9,239,136,78,0,0,1,0,GLP-1 receptor agonist
+44,37.8,9.4,260,135,84,0,0,1,0,Insulin consideration
+56,40.8,7.8,193,145,80,0,0,1,1,GLP-1 receptor agonist
+80,18.1,10.0,260,122,75,0,0,0,0,Insulin consideration
+63,29.9,7.0,192,97,82,0,0,0,0,Metformin
+81,19.2,8.7,249,126,83,1,1,0,0,SGLT2 inhibitor
+67,18.0,13.0,307,132,66,1,1,0,0,Specialist referral
+62,31.9,9.1,263,109,83,0,0,1,1,Insulin consideration
+53,28.6,7.3,206,111,61,0,0,0,0,Metformin
+44,32.8,7.3,221,141,105,1,0,1,1,SGLT2 inhibitor
+59,33.9,8.0,241,134,81,0,0,1,0,GLP-1 receptor agonist
+84,38.5,9.7,262,155,69,0,0,1,0,Insulin consideration
+71,31.3,8.4,250,166,88,0,1,1,0,Insulin consideration
+80,48.5,6.9,197,102,73,0,1,1,1,SGLT2 inhibitor or GLP-1 RA
+46,32.8,6.9,221,124,82,0,0,1,0,Metformin
+34,42.1,8.4,245,134,87,1,0,1,1,SGLT2 inhibitor
+58,18.0,8.2,236,139,70,0,0,0,0,Metformin
+33,39.1,9.0,247,152,105,0,0,1,0,GLP-1 receptor agonist
+39,29.9,9.8,308,147,107,0,0,0,1,Insulin consideration
+85,19.3,13.3,365,155,76,0,0,0,1,Specialist referral
+46,33.5,5.3,126,133,69,1,0,1,0,SGLT2 inhibitor
+39,29.2,9.4,248,119,76,0,0,0,1,Metformin
+46,34.5,8.3,227,171,76,0,0,1,1,GLP-1 receptor agonist
+49,37.1,5.0,155,135,95,0,0,1,0,Lifestyle and monitoring
+53,22.1,10.5,291,127,76,0,0,0,1,Insulin consideration
+34,37.1,8.9,222,111,68,0,1,1,0,SGLT2 inhibitor or GLP-1 RA
+63,31.0,9.6,264,135,83,0,0,1,0,Insulin consideration
+35,39.1,5.0,146,152,64,0,0,1,0,Lifestyle and monitoring
+82,29.8,7.7,250,122,95,0,0,0,1,Insulin consideration
+31,28.2,6.0,152,129,89,0,0,0,0,Lifestyle and monitoring
+42,31.2,12.2,328,137,75,0,0,1,1,Specialist referral
+72,31.6,10.3,262,141,76,0,0,1,0,Insulin consideration
+72,27.0,6.8,251,127,85,0,0,0,1,Insulin consideration
+77,28.0,5.2,195,124,69,1,1,0,0,SGLT2 inhibitor
+40,23.6,8.5,192,122,73,0,0,0,0,Metformin
+80,28.4,10.2,257,110,79,0,1,0,1,Insulin consideration
+76,35.1,5.0,179,117,66,0,0,1,1,Lifestyle and monitoring
+52,30.2,6.3,200,116,77,0,0,1,0,Lifestyle and monitoring
+84,37.1,6.0,191,101,69,0,0,1,0,Lifestyle and monitoring
+45,29.9,9.7,274,152,99,0,0,0,0,Insulin consideration
+60,22.4,7.4,239,139,77,0,1,0,1,SGLT2 inhibitor or GLP-1 RA
+40,34.6,7.5,236,135,71,1,0,1,1,SGLT2 inhibitor
+83,27.0,8.4,229,158,90,0,0,0,1,Metformin
+45,29.6,6.4,156,146,74,0,0,0,0,Lifestyle and monitoring
+37,38.4,5.4,116,116,69,0,1,1,0,SGLT2 inhibitor or GLP-1 RA
+33,24.0,10.7,289,155,93,0,0,0,1,Insulin consideration
+69,32.0,10.9,245,151,78,0,0,1,1,Insulin consideration
+33,30.8,8.4,245,110,92,0,0,1,1,GLP-1 receptor agonist
+85,35.2,8.6,232,150,82,0,1,1,0,SGLT2 inhibitor or GLP-1 RA
+54,36.1,10.5,341,123,84,0,0,1,1,Insulin consideration
+32,32.6,8.4,246,152,89,0,0,1,1,GLP-1 receptor agonist
+61,28.8,7.3,209,125,74,1,0,0,1,SGLT2 inhibitor
+32,33.8,8.2,186,121,72,0,0,1,1,GLP-1 receptor agonist
+56,39.0,10.7,258,123,96,0,0,1,0,Insulin consideration
+58,30.8,8.2,251,113,89,0,0,1,0,Insulin consideration
+61,29.4,6.8,190,102,81,0,0,0,0,Metformin
+79,33.3,8.4,307,90,92,0,1,1,1,Insulin consideration
+80,31.2,9.3,257,111,88,0,0,1,0,Insulin consideration
+48,23.0,9.1,259,185,93,0,0,0,0,Specialist referral
+50,32.4,9.2,218,142,68,1,0,1,1,SGLT2 inhibitor
+34,22.9,6.5,218,169,81,0,0,0,1,Metformin
+47,33.2,9.6,239,126,96,0,0,1,1,GLP-1 receptor agonist
+57,26.2,8.2,245,123,102,0,0,0,0,Metformin
+71,31.2,6.7,220,166,76,0,0,1,1,Metformin
+51,33.3,9.5,267,140,84,0,0,1,0,Insulin consideration
+50,45.7,7.2,258,113,82,0,0,1,1,Insulin consideration
+35,35.5,5.1,141,145,67,0,0,1,1,Lifestyle and monitoring
+30,39.2,6.2,231,157,79,0,0,1,0,Lifestyle and monitoring
+34,42.2,7.8,186,103,63,0,0,1,0,GLP-1 receptor agonist
+70,33.9,9.2,278,141,80,0,0,1,0,Insulin consideration
+41,32.7,6.5,186,105,70,0,0,1,0,Metformin
+55,24.6,7.6,199,156,84,0,0,0,0,Metformin
+75,30.3,5.8,127,137,78,0,0,1,0,Lifestyle and monitoring
+63,26.7,10.0,267,145,78,0,0,0,1,Insulin consideration
+78,28.6,11.4,299,128,101,0,0,0,1,Insulin consideration
+43,42.2,11.2,308,96,83,0,0,1,1,Insulin consideration
+55,31.7,9.9,294,123,105,1,0,1,1,Insulin consideration
+74,25.7,9.7,246,151,87,0,1,0,0,SGLT2 inhibitor or GLP-1 RA
+56,39.2,5.0,204,172,92,1,0,1,0,SGLT2 inhibitor
+38,36.7,8.4,222,138,72,0,0,1,0,GLP-1 receptor agonist
+55,37.0,7.2,224,118,74,0,0,1,1,Metformin
+76,19.0,9.8,272,143,82,0,0,0,1,Insulin consideration
+51,42.7,5.0,149,149,97,0,0,1,0,Lifestyle and monitoring
+76,27.6,8.5,239,135,78,0,0,0,1,Metformin
+85,35.7,7.7,193,133,65,0,0,1,1,GLP-1 receptor agonist
+59,46.1,10.2,270,136,87,0,0,1,0,Insulin consideration
+72,43.9,11.0,262,133,83,0,1,1,0,Insulin consideration
+77,25.1,6.3,172,138,75,0,0,0,0,Lifestyle and monitoring
+46,22.3,6.4,176,169,78,0,0,0,0,Lifestyle and monitoring
+55,39.6,8.5,264,91,72,0,0,1,0,Insulin consideration
+65,31.9,11.4,299,127,93,0,1,1,0,Insulin consideration
+30,28.0,8.2,220,113,82,0,0,0,1,Metformin
+37,34.7,5.7,177,156,85,0,0,1,0,Lifestyle and monitoring
+78,30.0,6.9,207,129,75,0,0,1,1,Metformin
+64,35.2,8.5,222,143,98,0,0,1,1,GLP-1 receptor agonist
+81,31.4,8.6,251,161,85,0,0,1,1,Insulin consideration
+44,35.3,6.8,192,110,56,0,0,1,0,Metformin
+76,25.6,6.9,184,121,88,1,0,0,1,SGLT2 inhibitor
+85,39.5,6.2,171,158,79,0,0,1,0,Lifestyle and monitoring
+51,35.2,10.3,308,110,80,0,0,1,1,Insulin consideration
+43,34.9,6.5,178,122,94,0,0,1,1,Metformin
+55,24.3,7.2,216,100,83,0,0,0,0,Metformin
+57,41.2,7.2,171,159,103,0,0,1,1,Metformin
+52,30.9,5.0,187,120,83,0,0,1,1,Lifestyle and monitoring
+43,35.4,6.5,174,139,76,0,0,1,0,Metformin
+53,29.1,10.4,297,146,60,0,0,0,0,Insulin consideration
+31,32.6,5.8,167,116,73,0,0,1,0,Lifestyle and monitoring
+74,32.8,6.3,196,94,78,0,0,1,0,Lifestyle and monitoring
+55,18.0,5.6,181,128,100,0,0,0,1,Lifestyle and monitoring
+43,34.5,7.9,221,127,76,0,0,1,1,GLP-1 receptor agonist
+85,42.8,11.7,263,131,102,0,0,1,1,Specialist referral
+80,34.2,7.8,254,131,68,0,0,1,1,Insulin consideration
+36,25.3,8.2,229,122,73,0,0,0,1,Metformin
+32,34.9,6.6,203,121,96,0,0,1,1,Metformin
+76,37.4,8.0,246,138,75,0,0,1,0,GLP-1 receptor agonist
+52,34.1,10.4,273,116,95,0,0,1,1,Insulin consideration
+75,30.6,8.4,250,130,72,0,0,1,0,Insulin consideration
+72,29.5,12.2,306,121,73,1,0,0,0,Specialist referral
+76,29.5,10.5,298,138,90,0,0,0,0,Insulin consideration
+74,35.2,7.9,226,154,72,0,0,1,0,GLP-1 receptor agonist
+47,22.6,7.9,213,155,79,0,0,0,0,Metformin
+67,28.8,11.2,305,158,87,1,1,0,1,Insulin consideration
+64,40.6,8.4,206,125,79,0,0,1,0,GLP-1 receptor agonist
+80,40.8,10.8,302,127,75,0,0,1,0,Insulin consideration
+44,22.1,11.9,332,107,68,0,0,0,1,Specialist referral
+54,24.2,7.7,230,125,99,0,0,0,1,Metformin
+84,29.4,8.8,288,126,102,0,0,0,1,Insulin consideration
+66,36.4,10.0,271,120,86,0,0,1,1,Insulin consideration
+57,20.0,9.6,264,120,79,0,0,0,0,Insulin consideration
+39,30.7,9.5,231,98,80,0,0,1,1,GLP-1 receptor agonist
+68,28.2,5.6,213,105,92,0,0,0,0,Lifestyle and monitoring
+46,39.0,6.5,149,133,94,0,0,1,0,Metformin
+68,20.9,7.2,213,134,76,0,0,0,1,Metformin
+51,31.6,10.4,268,142,95,0,0,1,1,Insulin consideration
+55,28.6,5.8,175,127,89,0,0,0,0,Lifestyle and monitoring
+73,39.8,11.0,262,132,95,0,0,1,0,Insulin consideration
+54,34.6,9.6,290,157,63,0,0,1,1,Insulin consideration
+46,27.5,10.3,255,131,77,0,0,0,0,Insulin consideration
+42,36.1,6.3,220,119,80,0,0,1,0,Lifestyle and monitoring
+49,28.7,8.2,207,108,76,1,0,0,0,SGLT2 inhibitor
+54,37.0,8.7,270,148,105,0,1,1,0,Insulin consideration
+33,29.6,8.6,218,98,77,0,0,0,0,Metformin
+39,37.3,8.7,226,115,88,0,0,1,0,GLP-1 receptor agonist
+32,33.6,7.6,217,140,84,0,0,1,0,GLP-1 receptor agonist
+70,50.6,8.4,212,94,79,1,1,1,1,SGLT2 inhibitor
+74,30.7,10.1,252,120,73,1,1,1,1,Insulin consideration
+47,33.3,5.9,153,135,107,0,0,1,0,Lifestyle and monitoring
+76,28.1,11.0,309,124,79,0,0,0,1,Insulin consideration
+65,31.0,10.0,274,112,93,0,0,1,1,Insulin consideration
+76,18.0,6.3,187,120,82,0,0,0,1,Lifestyle and monitoring
+51,33.8,8.8,238,148,76,0,0,1,1,GLP-1 receptor agonist
+63,39.1,9.8,286,169,83,0,0,1,1,Insulin consideration
+76,33.4,5.8,202,135,86,0,1,1,1,SGLT2 inhibitor or GLP-1 RA
+37,23.1,8.2,247,92,76,0,0,0,0,Metformin
+69,26.2,8.0,220,143,73,0,0,0,0,Metformin
+78,18.0,6.9,166,124,88,1,1,0,1,SGLT2 inhibitor
+73,36.9,8.3,178,110,83,0,0,1,1,GLP-1 receptor agonist
+48,25.0,7.0,200,116,74,0,0,0,0,Metformin
+71,30.8,10.7,236,117,71,0,0,1,1,Insulin consideration
+70,30.1,6.9,195,104,86,0,1,1,1,SGLT2 inhibitor or GLP-1 RA
+66,39.9,9.6,305,131,59,0,0,1,1,Insulin consideration
+35,31.5,5.0,123,169,79,0,0,1,0,Lifestyle and monitoring
+81,35.9,7.8,186,110,84,0,0,1,1,GLP-1 receptor agonist
+55,34.3,8.1,248,168,103,0,0,1,0,GLP-1 receptor agonist
+63,39.2,7.7,142,136,82,0,0,1,1,GLP-1 receptor agonist
+85,29.6,7.3,222,130,78,1,0,0,1,SGLT2 inhibitor
+74,42.2,6.8,240,126,85,0,0,1,1,Metformin
+35,19.1,9.5,239,116,73,1,0,0,1,SGLT2 inhibitor
+66,36.1,10.0,246,138,79,0,0,1,0,Insulin consideration
+62,25.8,7.9,242,142,82,1,0,0,0,SGLT2 inhibitor
+82,28.0,6.0,147,90,90,0,0,0,0,Lifestyle and monitoring
+51,34.4,11.5,334,183,74,0,0,1,0,Specialist referral
+50,34.4,6.4,159,96,82,0,0,1,0,Lifestyle and monitoring
+35,34.6,5.3,212,122,61,0,0,1,0,Lifestyle and monitoring
+35,22.7,5.0,174,90,88,0,0,0,0,Lifestyle and monitoring
+84,39.7,8.3,235,127,79,0,1,1,0,SGLT2 inhibitor or GLP-1 RA
+77,25.6,7.7,267,123,105,0,0,0,1,Insulin consideration
+33,26.4,10.1,305,122,86,1,0,0,1,Insulin consideration
+59,34.8,9.3,268,138,72,0,0,1,1,Insulin consideration
+40,29.3,8.7,190,127,69,0,0,0,1,Metformin
+59,32.8,7.6,197,143,90,0,0,1,1,GLP-1 receptor agonist
+60,18.1,10.2,310,107,104,0,0,0,0,Insulin consideration
+53,32.7,11.6,278,134,100,0,0,1,0,Specialist referral
+84,32.3,10.0,254,119,67,0,0,1,1,Insulin consideration
+38,27.9,7.2,180,125,84,0,0,0,1,Metformin
+84,18.6,9.6,276,137,96,1,0,0,0,Insulin consideration
+32,29.7,7.3,238,122,66,0,0,0,1,Metformin
+80,30.8,6.0,206,130,94,1,0,1,0,SGLT2 inhibitor
+60,28.8,6.4,165,109,74,1,0,0,1,SGLT2 inhibitor
+69,20.0,7.4,224,154,79,0,0,0,0,Metformin
+66,40.6,8.3,209,147,85,1,0,1,0,SGLT2 inhibitor
+65,27.2,12.0,317,134,95,0,0,0,1,Specialist referral
+53,29.7,6.4,204,127,100,0,0,0,0,Lifestyle and monitoring
+60,18.0,10.6,319,130,78,0,0,0,0,Insulin consideration
+35,40.6,7.5,155,153,76,0,0,1,0,GLP-1 receptor agonist
+31,28.2,5.0,158,145,75,1,0,0,0,SGLT2 inhibitor
+49,31.6,7.1,246,154,91,0,0,1,1,Metformin
+57,37.7,10.3,290,125,94,0,0,1,0,Insulin consideration
+40,26.9,8.8,247,142,93,0,0,0,1,Metformin
+33,36.8,8.9,232,156,85,0,0,1,1,GLP-1 receptor agonist
+44,18.6,10.6,329,113,86,1,0,0,0,Insulin consideration
+35,34.3,6.1,168,112,79,0,0,1,0,Lifestyle and monitoring
+83,40.4,6.1,179,138,80,0,1,1,0,SGLT2 inhibitor or GLP-1 RA
+78,27.5,5.0,142,107,92,0,0,0,0,Lifestyle and monitoring
+59,37.7,9.8,272,96,85,0,0,1,0,Insulin consideration
+85,42.0,9.2,295,155,76,0,0,1,1,Insulin consideration
+67,29.5,9.5,237,159,95,0,0,0,1,Metformin
+80,29.0,5.9,179,108,75,0,0,0,0,Lifestyle and monitoring
+31,25.6,5.1,167,103,84,0,0,0,0,Lifestyle and monitoring
+44,27.9,5.6,146,119,67,0,0,0,0,Lifestyle and monitoring
+40,26.1,6.3,186,157,71,0,0,0,0,Lifestyle and monitoring
+37,25.6,11.1,352,124,82,1,0,0,0,Insulin consideration
+55,38.2,10.0,225,134,74,1,0,1,0,Insulin consideration
+80,26.3,7.2,197,138,79,0,1,0,0,SGLT2 inhibitor or GLP-1 RA
+74,32.6,8.7,250,135,97,1,1,1,0,Insulin consideration
+73,31.2,6.8,188,162,81,1,0,1,0,SGLT2 inhibitor
+34,40.0,8.8,327,118,93,0,0,1,1,Insulin consideration
+35,28.0,5.9,193,130,73,0,0,0,1,Lifestyle and monitoring
+55,33.3,9.5,234,137,89,0,0,1,0,GLP-1 receptor agonist
+83,35.7,6.5,125,131,70,1,0,1,0,SGLT2 inhibitor
+33,39.9,9.6,276,108,79,0,0,1,1,Insulin consideration
+48,27.9,7.3,189,103,89,0,0,0,0,Metformin
+49,27.3,6.6,229,102,82,0,0,0,1,Metformin
+62,24.6,11.2,295,147,93,1,1,0,1,Insulin consideration
+49,44.4,8.4,222,116,90,0,0,1,0,GLP-1 receptor agonist
+78,39.3,7.5,198,141,78,1,1,1,0,SGLT2 inhibitor
+41,30.7,9.5,292,134,98,0,0,1,0,Insulin consideration
+76,42.6,5.6,180,113,87,0,0,1,0,Lifestyle and monitoring
+30,30.4,10.2,329,113,79,0,0,1,1,Insulin consideration
+55,35.3,7.8,217,135,84,0,0,1,0,GLP-1 receptor agonist
+43,31.1,9.2,281,134,83,0,0,1,0,Insulin consideration
+67,33.4,5.2,183,142,84,0,0,1,0,Lifestyle and monitoring
+66,32.8,7.4,231,123,80,0,0,1,0,Metformin
+40,28.5,8.1,215,115,86,0,0,0,1,Metformin
+65,37.6,10.1,290,134,91,0,0,1,0,Insulin consideration
+42,35.3,9.4,258,160,87,0,1,1,0,Insulin consideration
+72,37.2,7.4,208,94,87,0,0,1,0,Metformin
+32,32.9,8.7,221,116,81,0,0,1,0,GLP-1 receptor agonist
+62,25.6,10.5,227,144,71,0,0,0,1,Insulin consideration
+35,41.3,7.7,255,136,68,1,0,1,0,Insulin consideration
+79,29.4,7.5,227,144,74,0,0,0,1,Metformin
+85,33.2,5.0,117,123,77,0,1,1,0,SGLT2 inhibitor or GLP-1 RA
+39,34.8,7.6,237,100,102,0,0,1,1,GLP-1 receptor agonist
+34,33.1,5.0,191,165,97,0,0,1,0,Lifestyle and monitoring
+52,36.5,7.9,246,154,75,0,0,1,1,GLP-1 receptor agonist
+39,37.4,10.0,249,132,87,0,0,1,0,Insulin consideration
+73,29.7,5.0,135,115,81,0,0,0,1,Lifestyle and monitoring
+31,40.8,10.4,270,122,85,0,0,1,0,Insulin consideration
+42,29.4,7.5,238,137,75,0,0,0,1,Metformin
+69,33.0,8.0,242,127,109,0,0,1,0,GLP-1 receptor agonist
+31,28.7,7.1,285,132,104,0,0,0,1,Insulin consideration
+49,27.0,5.0,109,164,78,0,0,0,0,Lifestyle and monitoring
+30,37.3,6.6,192,150,75,1,0,1,0,SGLT2 inhibitor
+66,49.7,12.1,271,109,93,0,1,1,0,Specialist referral
+38,28.8,6.0,196,134,67,0,0,0,0,Lifestyle and monitoring
+46,38.3,5.1,187,122,92,0,0,1,0,Lifestyle and monitoring
+38,29.0,8.4,276,138,84,0,0,0,1,Insulin consideration
+40,30.9,7.9,231,131,65,0,0,1,1,GLP-1 receptor agonist
+44,41.5,7.5,161,191,80,0,0,1,1,Specialist referral
+53,24.6,8.1,229,141,74,0,0,0,1,Metformin
+67,23.0,9.3,271,129,84,0,0,0,1,Insulin consideration
+84,30.5,7.0,174,169,83,0,0,1,0,Metformin
+64,35.0,8.5,231,136,66,0,1,1,1,SGLT2 inhibitor or GLP-1 RA
+59,33.8,10.0,240,102,78,0,0,1,0,Insulin consideration
+60,33.2,6.2,167,130,89,0,0,1,0,Lifestyle and monitoring
+78,31.2,5.0,181,144,91,0,0,1,1,Lifestyle and monitoring
+34,35.7,9.4,279,142,78,0,0,1,1,Insulin consideration
+73,18.0,12.9,304,152,87,0,0,0,0,Specialist referral
+79,26.5,8.1,209,135,85,0,0,0,0,Metformin
+43,30.4,8.5,240,134,81,0,0,1,0,GLP-1 receptor agonist
+82,35.2,7.5,222,104,88,1,0,1,0,SGLT2 inhibitor
+85,39.9,11.1,283,163,71,1,0,1,1,Insulin consideration
+40,25.7,8.0,239,126,82,0,0,0,0,Metformin
+38,39.7,7.7,220,112,63,0,0,1,0,GLP-1 receptor agonist
+63,28.3,9.8,199,185,81,0,0,0,1,Specialist referral
+41,30.2,7.2,191,166,99,0,0,1,1,Metformin
+64,34.5,5.7,154,123,78,0,0,1,0,Lifestyle and monitoring
+64,29.8,9.8,289,94,98,0,0,0,1,Insulin consideration
+30,37.7,7.0,222,118,78,0,0,1,0,Metformin
+69,28.6,6.2,138,164,69,0,0,0,0,Lifestyle and monitoring
+51,28.7,12.1,337,136,90,1,0,0,0,Specialist referral
+58,37.3,7.8,219,105,88,1,0,1,0,SGLT2 inhibitor
+37,26.4,9.0,255,148,110,0,0,0,0,Insulin consideration
+40,32.5,8.2,214,128,70,0,0,1,0,GLP-1 receptor agonist
+70,21.0,6.4,187,119,86,0,0,0,0,Lifestyle and monitoring
+66,41.9,9.4,293,121,87,1,0,1,0,Insulin consideration
+43,38.2,8.7,247,158,95,0,0,1,0,GLP-1 receptor agonist
+59,47.5,6.8,198,143,88,0,0,1,0,Metformin
+64,39.0,8.9,236,102,79,0,0,1,1,GLP-1 receptor agonist
+50,24.2,7.1,235,139,69,0,0,0,0,Metformin
+66,35.0,6.0,143,134,86,0,0,1,0,Lifestyle and monitoring
+34,25.5,5.8,152,124,86,0,0,0,1,Lifestyle and monitoring
+48,40.5,8.6,204,125,90,0,0,1,1,GLP-1 receptor agonist
+43,24.4,7.4,218,115,79,0,0,0,1,Metformin
+55,24.1,11.0,331,119,85,0,0,0,1,Insulin consideration
+33,21.3,8.0,218,138,63,1,0,0,1,SGLT2 inhibitor
+54,28.1,6.6,164,126,70,0,0,0,1,Metformin
+74,26.9,8.4,282,143,93,0,0,0,1,Insulin consideration
+71,23.4,5.6,183,116,84,1,0,0,1,SGLT2 inhibitor
+54,42.9,7.9,233,146,88,0,0,1,1,GLP-1 receptor agonist
+47,34.2,8.7,239,158,75,0,0,1,1,GLP-1 receptor agonist
+69,33.5,8.5,257,132,73,0,0,1,0,Insulin consideration
+37,40.5,10.6,296,142,77,0,0,1,1,Insulin consideration
+68,32.5,13.0,334,143,85,0,0,1,0,Specialist referral
+69,26.5,9.4,251,122,90,0,0,0,1,Insulin consideration
+43,20.8,10.3,255,143,79,0,0,0,0,Insulin consideration
+61,26.2,12.9,313,90,62,0,1,0,1,Specialist referral
+80,40.0,6.2,175,90,87,1,0,1,0,SGLT2 inhibitor
+67,23.5,8.3,268,125,85,0,0,0,0,Insulin consideration
+62,33.1,7.2,179,145,88,0,1,1,1,SGLT2 inhibitor or GLP-1 RA
+52,37.2,9.7,291,130,92,1,0,1,0,Insulin consideration
+44,32.7,8.6,219,147,91,0,0,1,1,GLP-1 receptor agonist
+62,33.4,6.5,142,108,98,0,0,1,0,Metformin
+54,34.9,8.1,245,150,82,0,0,1,0,GLP-1 receptor agonist
+46,33.3,10.1,323,165,77,0,1,1,1,Insulin consideration
+62,40.7,5.6,146,118,94,0,0,1,0,Lifestyle and monitoring
+76,24.8,6.6,149,147,93,0,0,0,1,Metformin
+84,32.4,6.3,199,132,79,0,0,1,0,Lifestyle and monitoring
+31,20.1,8.7,218,141,95,0,0,0,0,Metformin
+43,18.6,10.5,301,165,83,0,0,0,1,Insulin consideration
+82,30.5,5.0,187,139,97,1,0,1,0,SGLT2 inhibitor
+69,34.3,8.3,243,147,103,0,0,1,0,GLP-1 receptor agonist
+69,40.8,6.3,210,107,114,1,0,1,1,SGLT2 inhibitor
+80,45.5,10.0,298,147,83,0,0,1,0,Insulin consideration
+68,38.9,7.6,246,164,99,0,1,1,0,SGLT2 inhibitor or GLP-1 RA
+80,35.4,8.3,237,114,92,1,0,1,1,SGLT2 inhibitor
+35,32.0,8.1,251,126,93,1,0,1,0,Insulin consideration
+35,21.8,10.2,285,146,87,0,0,0,0,Insulin consideration
+32,30.1,12.0,334,141,93,0,1,1,1,Specialist referral
+36,38.7,5.9,263,105,66,0,0,1,0,Insulin consideration
+80,36.4,6.3,193,135,82,0,0,1,1,Lifestyle and monitoring
+37,23.3,8.7,202,125,74,0,0,0,0,Metformin
+71,34.7,6.5,187,113,73,1,0,1,1,SGLT2 inhibitor
+81,34.2,9.9,263,159,65,1,0,1,0,Insulin consideration
+44,33.1,10.2,272,132,76,0,0,1,1,Insulin consideration
+76,30.8,7.1,231,152,80,0,0,1,0,Metformin
+58,35.0,6.6,226,109,84,0,0,1,1,Metformin
+62,35.2,7.6,214,144,82,0,0,1,1,GLP-1 receptor agonist
+81,27.2,8.3,195,153,95,0,0,0,1,Metformin
+59,33.7,8.7,247,127,71,0,1,1,0,SGLT2 inhibitor or GLP-1 RA
+68,29.9,5.0,140,122,59,0,0,0,0,Lifestyle and monitoring
+56,22.1,6.3,191,106,88,0,0,0,0,Lifestyle and monitoring
+65,27.6,7.3,208,115,81,0,0,0,1,Metformin
+58,21.6,6.6,227,123,81,0,0,0,0,Metformin
+67,36.9,5.0,163,112,73,0,0,1,0,Lifestyle and monitoring
+62,33.1,5.0,140,117,93,0,1,1,0,SGLT2 inhibitor or GLP-1 RA
+66,28.9,5.6,131,135,77,0,0,0,0,Lifestyle and monitoring
+56,39.5,7.9,223,138,71,0,0,1,1,GLP-1 receptor agonist
+84,31.4,7.3,208,154,102,0,0,1,0,Metformin
+62,22.4,6.9,193,117,90,0,0,0,1,Metformin
+33,28.4,9.6,287,132,82,0,0,0,1,Insulin consideration
+51,40.8,9.6,227,124,55,0,0,1,1,GLP-1 receptor agonist
+31,27.0,8.4,215,122,79,0,0,0,1,Metformin
+39,32.7,8.3,236,126,82,0,0,1,1,GLP-1 receptor agonist
+34,35.5,6.5,175,128,100,0,0,1,0,Metformin
+39,34.5,6.7,186,137,61,1,1,1,0,SGLT2 inhibitor
+62,45.7,5.0,153,125,101,0,0,1,0,Lifestyle and monitoring
+83,23.9,7.6,237,157,87,0,0,0,0,Metformin
+67,24.5,9.6,262,98,68,0,0,0,1,Insulin consideration
+42,24.0,10.7,236,153,93,0,0,0,1,Insulin consideration
+60,29.2,7.6,201,125,79,1,0,0,0,SGLT2 inhibitor
+76,37.6,9.0,266,128,62,0,0,1,0,Insulin consideration
+65,24.8,5.0,176,132,77,0,1,0,0,SGLT2 inhibitor or GLP-1 RA
+74,37.7,7.3,233,146,85,1,1,1,1,SGLT2 inhibitor
+53,31.2,7.2,239,114,83,0,0,1,1,Metformin
+81,24.3,10.9,301,119,90,0,0,0,0,Insulin consideration
+85,20.5,8.8,255,142,95,0,0,0,0,Insulin consideration
+44,21.8,9.0,224,98,69,0,0,0,0,Metformin
+58,27.0,8.9,189,131,82,1,0,0,1,SGLT2 inhibitor
+37,30.0,8.2,192,116,75,0,0,0,0,GLP-1 receptor agonist
+34,39.1,11.0,280,112,67,1,1,1,0,Insulin consideration
+58,35.8,5.0,117,99,81,0,0,1,0,Lifestyle and monitoring
+76,26.0,8.4,228,147,87,0,0,0,1,Metformin
+33,33.5,10.2,268,135,88,0,0,1,1,Insulin consideration
+41,40.9,5.0,181,119,77,0,1,1,1,SGLT2 inhibitor or GLP-1 RA
+74,42.2,9.7,240,129,70,0,0,1,0,GLP-1 receptor agonist
+31,29.1,6.7,199,110,74,0,0,0,1,Metformin
+56,36.7,8.3,223,121,59,0,1,1,1,SGLT2 inhibitor or GLP-1 RA
+60,39.3,6.6,166,128,68,0,0,1,0,Metformin
+80,22.0,9.9,253,133,69,0,0,0,1,Insulin consideration
+80,27.9,7.6,159,140,92,1,0,0,1,SGLT2 inhibitor
+65,44.3,9.7,289,96,92,1,0,1,1,Insulin consideration
+65,29.2,8.9,289,140,108,0,0,0,1,Insulin consideration
+55,18.0,6.6,186,97,85,1,1,0,0,SGLT2 inhibitor
+72,30.3,9.1,253,141,76,0,1,1,1,Insulin consideration
+56,37.7,6.8,191,128,82,0,0,1,0,Metformin
+34,31.0,8.2,209,154,80,0,0,1,1,GLP-1 receptor agonist
+49,35.3,7.5,235,119,74,0,0,1,1,GLP-1 receptor agonist
+40,36.6,9.8,279,148,86,0,0,1,0,Insulin consideration
+39,28.9,9.1,172,109,84,0,0,0,1,Metformin
+69,27.9,8.0,199,134,81,0,0,0,1,Metformin
+67,31.9,6.8,141,91,78,0,0,1,0,Metformin
+35,32.1,5.7,215,150,90,0,0,1,0,Lifestyle and monitoring
+37,31.3,8.4,231,167,75,0,1,1,1,SGLT2 inhibitor or GLP-1 RA
+52,31.6,6.9,207,118,77,0,0,1,0,Metformin
+76,26.5,5.0,145,134,88,0,0,0,0,Lifestyle and monitoring
+55,35.5,5.6,200,141,94,1,1,1,0,SGLT2 inhibitor
+75,34.6,11.2,328,101,93,1,1,1,0,Insulin consideration
+72,23.0,6.8,193,117,79,0,0,0,1,Metformin
+41,28.7,10.2,327,116,67,0,0,0,0,Insulin consideration
+55,31.6,7.4,218,180,79,0,0,1,1,Specialist referral
+42,27.8,10.5,245,153,83,0,0,0,0,Insulin consideration
+69,34.8,10.3,285,128,69,1,0,1,1,Insulin consideration
+47,30.6,6.5,206,148,78,0,1,1,0,SGLT2 inhibitor or GLP-1 RA
+54,32.0,5.0,151,136,96,0,1,1,1,SGLT2 inhibitor or GLP-1 RA
+62,28.6,5.0,143,144,84,1,0,0,0,SGLT2 inhibitor
+76,19.0,6.6,242,111,76,1,0,0,0,SGLT2 inhibitor
+69,18.7,11.7,282,159,82,0,0,0,1,Specialist referral
+72,34.5,7.3,133,117,83,0,0,1,0,Metformin
+41,32.6,8.4,281,118,78,0,0,1,0,Insulin consideration
+73,33.6,10.6,255,144,91,0,1,1,1,Insulin consideration
+65,31.8,8.3,226,139,60,0,0,1,1,GLP-1 receptor agonist
+77,32.3,8.2,222,132,88,0,0,1,1,GLP-1 receptor agonist
+33,36.8,9.3,292,149,75,0,0,1,1,Insulin consideration
+34,33.7,8.6,283,109,95,0,0,1,1,Insulin consideration
+85,37.2,7.9,189,169,67,0,1,1,1,SGLT2 inhibitor or GLP-1 RA
+66,32.0,6.7,234,122,93,0,0,1,1,Metformin
+37,29.2,8.2,270,130,73,0,0,0,0,Insulin consideration
+71,32.2,10.2,280,169,86,0,1,1,1,Insulin consideration
+78,26.0,11.5,337,118,76,0,0,0,1,Specialist referral
+57,28.7,8.7,272,152,96,0,0,0,1,Insulin consideration
+60,32.1,9.5,257,128,80,0,0,1,0,Insulin consideration
+38,32.0,8.6,237,115,73,1,0,1,0,SGLT2 inhibitor
+83,30.4,7.9,242,124,99,0,0,1,1,GLP-1 receptor agonist
+80,22.7,9.1,207,143,79,0,0,0,0,Metformin
+58,34.8,10.4,274,152,88,0,0,1,0,Insulin consideration
+43,36.0,6.4,155,137,93,0,0,1,1,Lifestyle and monitoring
+69,40.9,5.3,203,100,71,0,1,1,0,SGLT2 inhibitor or GLP-1 RA
+70,33.7,7.1,195,145,87,0,0,1,1,Metformin
+51,31.0,8.5,247,129,89,0,1,1,1,SGLT2 inhibitor or GLP-1 RA
+40,24.9,9.8,263,110,63,0,0,0,1,Insulin consideration
+52,40.0,6.2,176,139,86,0,0,1,0,Lifestyle and monitoring
+30,32.5,5.0,161,155,78,0,0,1,0,Lifestyle and monitoring
+75,32.2,7.1,186,132,101,0,0,1,0,Metformin
+66,29.5,7.7,215,150,92,0,0,0,1,Metformin
+50,29.1,5.9,171,141,87,0,0,0,0,Lifestyle and monitoring
+55,35.1,6.7,183,142,58,0,0,1,0,Metformin
+75,24.9,9.7,280,126,87,0,1,0,0,Insulin consideration
+65,40.8,8.2,220,148,73,0,0,1,0,GLP-1 receptor agonist
+83,39.4,8.8,290,150,92,0,0,1,1,Insulin consideration
+52,28.9,7.4,231,148,80,0,0,0,0,Metformin
+30,25.8,6.7,157,126,76,0,0,0,1,Metformin
+83,18.9,7.4,228,152,77,1,1,0,0,SGLT2 inhibitor
+84,23.5,9.0,233,140,78,0,0,0,1,Metformin
+80,35.4,5.3,165,113,66,0,0,1,0,Lifestyle and monitoring
+69,32.9,11.2,284,124,67,0,0,1,0,Insulin consideration
+44,34.0,9.2,194,121,78,0,0,1,0,GLP-1 receptor agonist
+50,19.9,7.1,204,92,101,0,0,0,0,Metformin
+76,28.6,9.6,226,152,91,0,0,0,0,Metformin
+38,39.2,10.4,297,194,92,0,0,1,1,Specialist referral
+82,30.4,7.5,219,156,96,1,0,1,0,SGLT2 inhibitor
+38,23.4,7.7,203,135,85,0,0,0,1,Metformin
+39,30.3,10.9,349,122,77,0,0,1,1,Insulin consideration
+81,26.4,12.1,291,113,77,0,1,0,0,Specialist referral
+82,33.0,8.2,213,135,72,0,1,1,0,SGLT2 inhibitor or GLP-1 RA
+55,31.1,5.9,145,151,92,0,1,1,0,SGLT2 inhibitor or GLP-1 RA
+70,34.3,7.2,265,119,71,0,1,1,1,Insulin consideration
+64,23.7,10.1,314,183,107,0,0,0,1,Specialist referral
+81,28.3,6.1,143,104,71,1,0,0,1,SGLT2 inhibitor
+54,37.5,7.7,197,136,97,0,0,1,1,GLP-1 receptor agonist
+55,22.9,8.7,221,133,97,0,1,0,1,SGLT2 inhibitor or GLP-1 RA
+40,25.0,6.3,172,132,89,0,0,0,0,Lifestyle and monitoring
+67,32.2,10.2,250,121,101,0,0,1,1,Insulin consideration
+31,32.7,9.4,244,134,80,0,0,1,0,GLP-1 receptor agonist
+36,28.1,11.9,349,123,84,0,0,0,0,Specialist referral
+47,29.3,9.6,320,158,85,0,0,0,1,Insulin consideration
+56,34.2,6.3,142,164,89,0,0,1,0,Lifestyle and monitoring
+63,36.1,9.1,224,124,60,0,0,1,0,GLP-1 receptor agonist
+56,24.6,10.0,280,99,81,1,0,0,0,Insulin consideration
+46,33.2,10.1,233,138,92,0,0,1,1,Insulin consideration
+72,40.1,6.6,201,138,78,0,0,1,1,Metformin
+73,30.3,6.4,204,134,106,1,0,1,1,SGLT2 inhibitor
+80,24.5,5.9,197,143,84,0,0,0,0,Lifestyle and monitoring
+83,24.2,11.1,317,160,88,1,0,0,0,Insulin consideration
+53,30.0,9.3,243,149,101,0,1,1,1,SGLT2 inhibitor or GLP-1 RA
+54,37.2,6.5,187,143,84,1,0,1,0,SGLT2 inhibitor
+36,30.8,8.3,202,147,100,0,1,1,0,SGLT2 inhibitor or GLP-1 RA
+81,32.1,7.9,237,137,89,1,0,1,0,SGLT2 inhibitor
+35,25.0,6.3,230,113,89,0,0,0,1,Lifestyle and monitoring
+82,36.9,8.2,244,161,71,1,0,1,1,SGLT2 inhibitor
+53,24.1,8.5,219,134,95,0,0,0,0,Metformin
+62,28.0,11.8,345,113,75,0,0,0,1,Specialist referral
+78,34.8,6.9,266,109,80,0,0,1,0,Insulin consideration
+58,18.8,5.0,162,114,97,0,0,0,0,Lifestyle and monitoring
+72,32.0,6.1,197,107,78,0,1,1,1,SGLT2 inhibitor or GLP-1 RA
+51,24.8,6.4,208,145,86,0,0,0,0,Lifestyle and monitoring
+55,31.1,7.3,165,128,81,0,1,1,1,SGLT2 inhibitor or GLP-1 RA
+57,28.9,6.1,170,148,82,0,0,0,0,Lifestyle and monitoring
+79,43.6,9.7,253,155,80,0,0,1,1,Insulin consideration
+50,28.6,6.0,202,150,70,0,0,0,0,Lifestyle and monitoring
+78,42.1,8.1,250,145,89,1,1,1,0,Insulin consideration
+36,34.5,11.9,317,138,90,0,0,1,1,Specialist referral
+46,26.2,9.2,239,128,75,0,0,0,1,Metformin
+49,33.0,9.0,203,130,77,0,0,1,0,GLP-1 receptor agonist
+70,29.2,11.6,314,144,93,0,0,0,0,Specialist referral
+78,32.5,10.5,259,113,79,0,0,1,1,Insulin consideration
+49,26.7,9.2,225,131,83,0,0,0,1,Metformin
+83,41.1,7.5,241,117,71,0,1,1,1,SGLT2 inhibitor or GLP-1 RA
+51,36.6,8.1,251,155,81,1,1,1,1,Insulin consideration
+57,31.2,8.0,212,146,71,0,0,1,0,GLP-1 receptor agonist
+69,41.4,7.3,167,175,75,0,0,1,0,Metformin
+78,31.4,8.5,216,117,73,0,0,1,0,GLP-1 receptor agonist
+36,37.6,8.8,273,119,92,0,0,1,0,Insulin consideration
+30,31.2,5.7,186,133,66,0,0,1,0,Lifestyle and monitoring
+61,33.4,11.2,291,117,85,0,0,1,0,Insulin consideration
+42,30.5,8.9,250,143,79,0,0,1,0,Insulin consideration
+59,31.6,7.6,159,131,99,1,0,1,1,SGLT2 inhibitor
+52,32.0,8.5,179,122,91,0,1,1,1,SGLT2 inhibitor or GLP-1 RA
+80,27.0,9.9,327,154,67,0,0,0,1,Insulin consideration
+85,28.6,5.3,177,95,75,0,0,0,0,Lifestyle and monitoring
+48,29.7,7.9,225,143,82,0,0,0,0,Metformin
+61,32.4,5.8,164,121,75,0,0,1,0,Lifestyle and monitoring
+59,30.8,13.1,301,148,93,0,0,1,0,Specialist referral
+58,38.0,8.4,264,153,84,0,0,1,1,Insulin consideration
+78,36.1,5.9,144,90,80,0,0,1,1,Lifestyle and monitoring
+74,29.8,13.5,379,128,94,1,0,0,1,Specialist referral
+58,39.3,7.1,209,133,68,0,0,1,1,Metformin
+59,42.2,7.7,218,90,79,1,0,1,1,SGLT2 inhibitor
+45,18.7,7.8,187,137,85,0,0,0,1,Metformin
+69,36.6,6.5,155,121,80,0,0,1,0,Metformin
+48,26.8,8.6,252,108,55,0,0,0,0,Insulin consideration
+47,35.8,5.0,157,119,86,0,0,1,0,Lifestyle and monitoring
+30,38.4,10.2,280,116,88,0,0,1,0,Insulin consideration
+43,25.7,6.0,186,121,70,0,0,0,0,Lifestyle and monitoring
+80,19.9,7.3,156,136,56,0,1,0,1,SGLT2 inhibitor or GLP-1 RA
+76,36.0,9.5,292,152,74,0,1,1,0,Insulin consideration
+79,31.8,7.7,210,130,80,0,0,1,1,GLP-1 receptor agonist
+31,21.0,7.8,255,154,81,0,0,0,0,Insulin consideration
+83,46.2,6.2,127,111,58,1,0,1,0,SGLT2 inhibitor
+57,34.7,12.1,341,135,84,0,0,1,1,Specialist referral
+78,35.0,9.1,269,174,94,1,1,1,1,Insulin consideration
+79,39.2,6.0,138,100,93,0,1,1,0,SGLT2 inhibitor or GLP-1 RA
+59,27.5,8.4,220,99,97,0,0,0,1,Metformin
+67,31.8,5.9,147,158,67,0,0,1,0,Lifestyle and monitoring
+80,23.1,11.4,332,136,93,0,1,0,0,Insulin consideration
+33,27.4,8.5,247,120,71,0,0,0,1,Metformin
+30,33.3,6.2,230,109,91,0,0,1,1,Lifestyle and monitoring
+37,21.0,9.4,267,131,73,0,0,0,1,Insulin consideration
+58,27.2,7.6,237,135,86,0,0,0,0,Metformin
+84,25.4,5.7,203,135,100,0,0,0,1,Lifestyle and monitoring
+68,31.9,8.8,262,109,93,0,0,1,1,Insulin consideration
+32,34.4,8.8,235,125,71,0,0,1,0,GLP-1 receptor agonist
+61,35.5,10.3,265,121,68,0,1,1,1,Insulin consideration
+39,37.0,8.2,230,145,91,1,0,1,1,SGLT2 inhibitor
+39,39.2,8.3,257,110,98,0,0,1,0,Insulin consideration
+48,34.6,8.4,215,134,87,0,0,1,0,GLP-1 receptor agonist
+75,42.3,11.1,320,185,76,0,0,1,0,Specialist referral
+63,31.7,7.5,224,109,83,0,1,1,1,SGLT2 inhibitor or GLP-1 RA
+62,30.0,9.0,216,117,87,0,0,0,1,GLP-1 receptor agonist
+52,34.6,9.3,274,130,81,0,0,1,1,Insulin consideration
+84,29.7,8.8,249,90,71,0,0,0,1,Metformin
+57,42.1,7.4,198,103,95,1,0,1,1,SGLT2 inhibitor
+61,37.8,8.3,238,138,105,1,0,1,1,SGLT2 inhibitor
+79,35.5,7.9,211,128,99,0,0,1,1,GLP-1 receptor agonist
+36,31.8,11.8,326,153,56,0,0,1,0,Specialist referral
+58,28.6,7.2,204,127,96,0,0,0,1,Metformin
+37,35.2,6.4,145,125,89,0,0,1,1,Lifestyle and monitoring
+30,24.2,8.1,225,118,74,0,0,0,1,Metformin
+84,40.2,8.0,214,125,58,1,0,1,0,SGLT2 inhibitor
+32,29.9,8.5,256,108,81,0,0,0,1,Insulin consideration
+53,32.8,7.2,233,129,86,0,1,1,0,SGLT2 inhibitor or GLP-1 RA
+52,25.5,8.3,220,113,69,1,0,0,0,SGLT2 inhibitor
+37,35.3,8.3,213,108,97,0,0,1,0,GLP-1 receptor agonist
+83,28.3,9.8,224,119,96,0,0,0,1,Metformin
+76,34.9,8.3,211,141,88,0,1,1,1,SGLT2 inhibitor or GLP-1 RA
+66,35.5,8.3,225,135,66,0,1,1,0,SGLT2 inhibitor or GLP-1 RA
+32,27.1,9.1,215,145,79,0,0,0,1,Metformin
+80,24.3,9.7,294,114,91,0,0,0,0,Insulin consideration
+62,40.2,6.2,192,132,90,0,0,1,0,Lifestyle and monitoring
+57,29.8,5.7,169,166,74,1,0,0,0,SGLT2 inhibitor
+76,32.3,11.3,306,160,75,1,0,1,1,Insulin consideration
+37,33.9,9.4,270,107,73,0,0,1,1,Insulin consideration
+63,23.5,7.7,237,112,79,0,1,0,0,SGLT2 inhibitor or GLP-1 RA
+64,33.8,8.1,253,166,76,0,0,1,1,Insulin consideration
+61,31.6,7.4,203,141,74,1,0,1,1,SGLT2 inhibitor
+53,27.1,8.5,235,128,80,0,0,0,1,Metformin
+43,24.1,6.3,190,126,82,0,0,0,0,Lifestyle and monitoring
+61,34.6,9.7,263,137,95,0,0,1,1,Insulin consideration
+85,37.8,8.4,262,137,61,1,0,1,1,Insulin consideration
+75,32.1,8.5,273,121,97,1,0,1,0,Insulin consideration
+72,22.4,6.4,198,129,73,0,0,0,1,Lifestyle and monitoring
+45,24.7,9.1,228,121,104,0,0,0,0,Metformin
+33,28.4,6.4,204,135,90,0,1,0,0,SGLT2 inhibitor or GLP-1 RA
+81,40.4,6.8,209,117,89,1,1,1,0,SGLT2 inhibitor
+66,29.5,8.3,206,107,81,0,0,0,0,Metformin
+83,28.2,12.9,354,162,107,0,1,0,1,Specialist referral
+50,21.0,8.4,222,131,82,0,0,0,0,Metformin
+43,27.1,5.0,176,166,100,0,0,0,0,Lifestyle and monitoring
+60,23.6,6.9,214,93,75,0,0,0,0,Metformin
+84,25.0,9.4,267,103,91,0,1,0,0,Insulin consideration
+77,31.7,6.0,179,141,105,1,0,1,0,SGLT2 inhibitor
+47,28.6,9.7,208,131,72,0,0,0,0,Metformin
+36,41.2,8.4,203,109,88,0,0,1,0,GLP-1 receptor agonist
+39,37.5,10.0,271,155,74,0,0,1,1,Insulin consideration
+36,27.3,7.0,246,115,87,0,0,0,0,Metformin
+62,25.5,6.9,216,156,105,0,0,0,1,Metformin
+52,39.3,9.2,306,131,71,0,0,1,0,Insulin consideration
+50,41.0,8.1,231,111,84,0,0,1,1,GLP-1 receptor agonist
+48,18.0,8.0,225,119,72,0,0,0,1,Metformin
+77,31.6,11.1,341,159,80,0,0,1,0,Insulin consideration
+48,29.5,9.2,252,126,89,0,0,0,0,Insulin consideration
+65,34.9,5.0,127,151,78,0,1,1,0,SGLT2 inhibitor or GLP-1 RA
+58,42.7,9.6,275,160,101,0,0,1,1,Insulin consideration
+47,28.1,9.4,293,130,88,1,0,0,0,Insulin consideration
+31,18.6,10.4,260,128,66,0,0,0,1,Insulin consideration
+30,34.5,6.3,203,124,86,0,0,1,0,Lifestyle and monitoring
+76,39.3,8.7,242,139,100,0,1,1,0,SGLT2 inhibitor or GLP-1 RA
+34,29.2,8.3,247,162,89,0,0,0,0,Metformin
+49,26.8,6.3,195,107,85,0,1,0,0,SGLT2 inhibitor or GLP-1 RA
+40,28.4,9.9,261,136,78,0,0,0,0,Insulin consideration
+71,36.1,7.6,215,136,81,0,1,1,0,SGLT2 inhibitor or GLP-1 RA
+31,28.3,10.3,272,96,82,0,0,0,0,Insulin consideration
+32,33.0,6.7,199,114,55,0,0,1,0,Metformin
+52,31.2,5.3,139,118,88,0,0,1,0,Lifestyle and monitoring
+84,30.5,7.6,201,147,94,0,0,1,1,GLP-1 receptor agonist
+41,35.2,8.5,228,151,73,0,0,1,0,GLP-1 receptor agonist
+49,28.1,7.1,216,94,85,0,0,0,1,Metformin
+34,28.4,5.0,115,145,86,0,0,0,0,Lifestyle and monitoring
+66,35.8,8.8,244,142,92,0,0,1,0,GLP-1 receptor agonist
+67,25.1,8.8,227,144,82,1,0,0,0,SGLT2 inhibitor
+59,25.7,9.4,249,135,88,0,1,0,1,SGLT2 inhibitor or GLP-1 RA
+38,23.4,7.4,194,151,68,0,0,0,0,Metformin
+63,36.1,7.3,215,155,70,0,0,1,0,Metformin
+82,30.4,10.8,291,99,87,1,0,1,1,Insulin consideration
+73,23.1,5.1,177,131,79,0,1,0,0,SGLT2 inhibitor or GLP-1 RA
+64,36.1,7.6,229,127,63,0,1,1,1,SGLT2 inhibitor or GLP-1 RA
+81,27.7,8.4,193,121,86,0,0,0,1,Metformin
+51,25.8,9.3,230,123,67,0,1,0,0,SGLT2 inhibitor or GLP-1 RA
+73,29.8,8.4,232,136,114,0,0,0,0,Metformin
+53,39.9,6.3,186,106,56,0,0,1,0,Lifestyle and monitoring
+46,28.6,10.3,258,145,83,0,0,0,1,Insulin consideration
+39,34.5,8.1,266,125,69,0,0,1,0,Insulin consideration
+59,35.4,5.0,179,149,93,0,0,1,0,Lifestyle and monitoring
+85,33.7,8.5,193,120,77,0,0,1,1,GLP-1 receptor agonist
+75,38.6,9.0,261,119,94,0,0,1,1,Insulin consideration
+52,26.8,11.8,318,113,91,0,0,0,0,Specialist referral
+61,24.7,8.9,283,120,69,0,0,0,0,Insulin consideration
+46,24.6,5.3,118,116,73,1,0,0,1,SGLT2 inhibitor
+79,30.1,5.4,221,141,78,0,0,1,0,Lifestyle and monitoring
+80,25.3,10.5,263,153,81,0,0,0,1,Insulin consideration
+46,31.9,6.6,203,140,80,0,0,1,0,Metformin
+43,31.5,5.2,142,130,91,0,1,1,0,SGLT2 inhibitor or GLP-1 RA
+38,37.1,10.0,264,142,85,0,0,1,1,Insulin consideration
+69,32.7,7.2,160,131,75,1,0,1,1,SGLT2 inhibitor
+31,28.5,9.9,306,133,71,0,0,0,1,Insulin consideration
+74,33.5,6.4,180,126,72,0,0,1,0,Lifestyle and monitoring
+54,24.8,10.9,291,149,86,0,0,0,1,Insulin consideration
+68,30.8,9.8,334,90,80,0,0,1,0,Insulin consideration
+38,32.9,6.7,223,90,107,0,0,1,1,Metformin
+83,31.8,5.0,136,153,82,0,0,1,0,Lifestyle and monitoring
+51,33.5,12.5,317,128,84,0,0,1,1,Specialist referral
+72,27.1,7.7,227,150,60,0,0,0,1,Metformin
+75,37.9,6.7,216,120,66,1,0,1,0,SGLT2 inhibitor
+33,41.9,10.7,342,165,69,0,0,1,0,Insulin consideration
+55,21.4,9.9,227,129,76,0,0,0,1,Metformin
+58,23.7,10.3,304,141,64,0,0,0,0,Insulin consideration
+74,31.3,7.9,250,123,68,0,0,1,0,Insulin consideration
+63,29.5,11.7,293,114,90,0,0,0,1,Specialist referral
+52,42.4,5.6,160,97,72,0,0,1,0,Lifestyle and monitoring
+66,32.3,7.1,159,148,82,0,0,1,1,Metformin
+40,39.4,8.8,233,140,89,1,0,1,1,SGLT2 inhibitor
+35,18.7,10.3,289,134,93,0,0,0,1,Insulin consideration
+47,35.9,9.4,304,109,86,0,0,1,1,Insulin consideration
+50,26.7,7.9,273,160,86,0,0,0,1,Insulin consideration
+71,26.6,7.2,179,134,94,0,1,0,0,SGLT2 inhibitor or GLP-1 RA
+65,29.5,10.3,324,146,87,0,0,0,1,Insulin consideration
+70,22.5,9.6,210,132,94,0,0,0,1,Metformin
+67,33.7,6.4,173,110,56,0,1,1,0,SGLT2 inhibitor or GLP-1 RA
+63,32.1,6.4,180,152,81,0,0,1,0,Lifestyle and monitoring
+46,32.6,7.1,212,141,83,0,0,1,1,Metformin
+66,36.3,6.8,202,128,81,0,0,1,1,Metformin
+54,40.1,10.1,287,141,83,1,0,1,0,Insulin consideration
+67,28.8,8.9,244,148,77,0,0,0,1,Metformin
+41,33.9,9.2,282,145,91,1,0,1,0,Insulin consideration
+52,32.8,8.5,258,98,76,0,0,1,0,Insulin consideration
+82,33.3,8.6,232,102,79,1,0,1,0,SGLT2 inhibitor
+71,33.4,5.1,181,147,99,0,0,1,0,Lifestyle and monitoring
+51,40.5,9.6,324,118,98,0,0,1,1,Insulin consideration
+50,28.2,7.0,185,111,84,0,0,0,1,Metformin
+56,21.8,8.0,275,139,74,0,1,0,1,Insulin consideration
+60,26.8,7.2,191,110,62,0,0,0,1,Metformin
+35,35.5,8.4,276,122,80,0,0,1,0,Insulin consideration
+56,31.1,9.2,240,149,88,0,0,1,0,GLP-1 receptor agonist
+69,28.2,6.2,205,102,73,0,0,0,0,Lifestyle and monitoring
+63,24.5,8.6,246,105,82,1,0,0,0,SGLT2 inhibitor
+41,32.3,7.2,159,100,78,0,0,1,0,Metformin
+74,34.9,10.6,343,115,61,0,1,1,0,Insulin consideration
+82,32.8,6.0,154,134,83,0,0,1,0,Lifestyle and monitoring
+36,29.5,6.2,148,120,87,0,0,0,0,Lifestyle and monitoring
+39,31.9,7.4,195,162,84,0,1,1,1,SGLT2 inhibitor or GLP-1 RA
+74,31.8,6.3,258,141,101,0,1,1,0,Insulin consideration
+46,32.1,7.7,184,132,78,0,0,1,1,GLP-1 receptor agonist
+55,23.9,7.1,210,157,77,0,1,0,1,SGLT2 inhibitor or GLP-1 RA
+50,32.2,8.3,202,105,108,1,0,1,0,SGLT2 inhibitor
+57,28.4,10.0,249,149,67,0,0,0,0,Insulin consideration
+75,37.2,8.2,188,127,75,0,0,1,0,GLP-1 receptor agonist
+31,31.8,8.4,246,123,86,0,0,1,0,GLP-1 receptor agonist
+83,36.0,6.1,177,144,96,0,0,1,0,Lifestyle and monitoring
+72,29.2,7.8,192,124,93,0,0,0,1,Metformin
+30,29.4,7.3,235,136,70,1,0,0,0,SGLT2 inhibitor
+80,40.0,9.4,288,130,102,0,0,1,1,Insulin consideration
+82,33.6,6.6,206,138,88,0,0,1,0,Metformin
+65,26.7,6.5,223,122,72,0,0,0,0,Metformin
+80,36.4,8.7,234,151,73,1,1,1,0,SGLT2 inhibitor
+55,27.8,11.9,329,91,83,0,0,0,0,Specialist referral
+58,32.4,7.8,212,145,108,0,0,1,0,GLP-1 receptor agonist
+50,42.0,8.4,195,94,85,0,0,1,1,GLP-1 receptor agonist
+40,22.4,9.9,279,117,108,0,0,0,1,Insulin consideration
+69,29.9,9.1,257,142,93,0,1,0,1,Insulin consideration
+40,33.4,9.1,252,92,67,0,0,1,1,Insulin consideration
+65,35.6,7.9,236,135,99,0,0,1,0,GLP-1 receptor agonist
+78,23.6,8.0,265,105,71,0,1,0,0,Insulin consideration
+68,21.8,6.7,189,113,75,0,0,0,1,Metformin
+69,37.5,9.0,225,112,85,1,0,1,1,SGLT2 inhibitor
+64,26.7,9.0,244,105,82,0,0,0,0,Metformin
+83,26.4,9.5,258,97,93,0,0,0,1,Insulin consideration
+63,40.3,7.2,235,173,88,0,0,1,1,Metformin
+84,31.4,9.7,270,128,81,1,0,1,1,Insulin consideration
+76,31.5,10.3,249,107,102,1,0,1,1,Insulin consideration
+53,29.9,5.8,197,121,76,0,1,0,0,SGLT2 inhibitor or GLP-1 RA
+83,23.7,7.5,234,133,70,0,1,0,1,SGLT2 inhibitor or GLP-1 RA
+51,35.1,10.3,286,124,88,0,0,1,0,Insulin consideration
+34,33.5,6.9,226,107,82,0,0,1,0,Metformin
+85,32.0,9.1,285,114,85,0,0,1,1,Insulin consideration
+62,30.3,8.1,219,156,91,0,0,1,1,GLP-1 receptor agonist
+65,29.2,8.7,219,104,80,0,1,0,0,SGLT2 inhibitor or GLP-1 RA
+76,36.5,8.2,231,92,104,0,1,1,0,SGLT2 inhibitor or GLP-1 RA
+49,30.2,9.5,278,124,85,0,1,1,1,Insulin consideration
+48,30.6,6.2,180,93,77,1,0,1,0,SGLT2 inhibitor
+64,34.2,6.4,160,114,89,0,1,1,0,SGLT2 inhibitor or GLP-1 RA
+81,32.2,10.9,301,107,81,0,0,1,1,Insulin consideration
+72,40.9,12.1,268,107,83,0,0,1,0,Specialist referral
+46,20.4,8.1,220,133,69,0,0,0,1,Metformin
+74,32.8,11.4,331,137,70,0,1,1,0,Insulin consideration
+72,26.8,6.6,220,116,95,1,1,0,1,SGLT2 inhibitor
+63,25.3,7.1,100,130,67,0,0,0,0,Metformin
+38,28.3,10.9,290,115,81,0,0,0,1,Insulin consideration
+55,31.3,9.6,283,140,86,0,1,1,1,Insulin consideration
+31,31.6,11.2,270,102,99,0,0,1,0,Insulin consideration
+82,21.9,9.0,240,135,76,0,0,0,0,Metformin
+38,27.8,6.2,217,137,91,0,0,0,0,Lifestyle and monitoring
+38,32.7,8.5,226,179,81,0,0,1,1,GLP-1 receptor agonist
+69,25.7,10.4,329,97,56,1,1,0,1,Insulin consideration
+46,24.3,7.8,203,185,83,0,0,0,1,Specialist referral
+30,18.0,7.6,256,147,81,0,0,0,0,Insulin consideration
+54,27.0,9.0,252,169,87,0,0,0,0,Insulin consideration
+72,24.1,7.0,179,150,74,0,0,0,1,Metformin
+69,25.1,8.7,282,113,76,0,0,0,0,Insulin consideration
+71,29.4,8.2,199,145,96,0,1,0,0,SGLT2 inhibitor or GLP-1 RA
+54,27.4,7.2,185,119,78,0,0,0,0,Metformin
+68,24.0,10.0,288,130,59,0,1,0,1,Insulin consideration
+64,18.3,9.3,261,109,88,0,1,0,1,Insulin consideration
+32,32.8,7.4,221,118,92,0,0,1,1,Metformin
+79,35.5,8.1,218,150,92,0,0,1,1,GLP-1 receptor agonist
+66,28.6,7.6,183,141,75,0,0,0,1,Metformin
+73,29.4,6.9,182,152,82,0,0,0,1,Metformin
+73,31.0,5.0,192,104,88,1,0,1,0,SGLT2 inhibitor
+80,40.5,7.2,170,95,94,0,0,1,1,Metformin
+59,21.6,6.9,247,154,88,0,0,0,1,Metformin
+67,28.5,8.3,243,153,91,0,0,0,1,Metformin
+63,20.7,8.9,233,136,73,0,0,0,1,Metformin
+41,33.2,6.6,137,140,55,0,0,1,1,Metformin
+48,30.1,8.8,194,149,95,1,0,1,1,SGLT2 inhibitor
+66,32.2,6.3,176,136,71,0,0,1,1,Lifestyle and monitoring
+73,31.9,7.9,210,143,80,1,0,1,0,SGLT2 inhibitor
+78,36.9,7.0,205,148,92,1,0,1,1,SGLT2 inhibitor
+46,34.2,9.5,312,130,82,0,0,1,0,Insulin consideration
+39,36.0,8.3,250,125,90,0,0,1,1,Insulin consideration
+84,24.6,7.9,221,140,111,1,0,0,0,SGLT2 inhibitor
+78,38.2,6.9,235,177,89,0,0,1,1,Metformin
+76,26.7,7.5,219,115,73,0,0,0,0,Metformin
+41,27.0,11.6,358,123,65,0,0,0,1,Specialist referral
+45,32.6,7.1,188,97,90,0,0,1,1,Metformin
+53,32.8,9.0,219,141,83,0,0,1,1,GLP-1 receptor agonist
+48,24.6,7.9,168,121,65,0,0,0,0,Metformin
+37,30.0,9.0,247,104,96,1,0,0,1,SGLT2 inhibitor
+60,39.9,9.7,233,131,91,0,0,1,1,GLP-1 receptor agonist
+50,22.2,7.4,178,162,82,0,0,0,1,Metformin
+46,39.9,9.4,291,125,108,0,0,1,0,Insulin consideration
+52,29.5,13.3,307,127,94,0,0,0,1,Specialist referral
+66,18.0,9.2,258,161,70,1,0,0,0,Insulin consideration
+83,22.8,11.2,301,132,96,0,0,0,1,Insulin consideration
+45,25.2,9.0,254,108,85,0,0,0,1,Insulin consideration
+35,27.3,6.3,226,146,105,0,0,0,0,Lifestyle and monitoring
+37,30.4,8.6,219,154,93,0,0,1,1,GLP-1 receptor agonist
+54,18.0,7.5,253,128,88,1,0,0,0,Insulin consideration
+47,32.1,7.0,153,135,87,0,0,1,0,Metformin
+54,24.7,8.0,244,106,68,0,0,0,0,Metformin
+41,39.3,7.8,264,115,76,0,0,1,0,Insulin consideration
+44,29.4,6.1,75,125,85,0,0,0,0,Lifestyle and monitoring
+55,36.7,13.2,352,134,66,0,0,1,0,Specialist referral
+70,37.7,9.6,263,120,88,0,0,1,0,Insulin consideration
+74,37.5,8.6,243,125,73,0,0,1,1,GLP-1 receptor agonist
+55,27.6,8.3,281,130,77,0,0,0,1,Insulin consideration
+76,27.5,10.4,263,112,91,0,0,0,1,Insulin consideration
+61,29.7,12.0,291,127,75,0,0,0,1,Specialist referral
+39,34.8,9.4,263,155,88,1,0,1,1,Insulin consideration
+45,27.9,8.3,266,120,84,0,0,0,0,Insulin consideration
+36,30.3,10.9,312,114,69,1,0,1,0,Insulin consideration
+46,32.6,8.4,237,174,93,0,0,1,0,GLP-1 receptor agonist
+52,25.6,8.9,243,137,93,0,0,0,1,Metformin
+55,25.2,10.0,219,117,94,0,1,0,1,Insulin consideration
+50,30.1,7.4,228,145,105,0,0,1,1,Metformin
+51,30.8,5.0,175,137,77,0,0,1,0,Lifestyle and monitoring
+36,33.6,7.3,190,121,59,0,0,1,0,Metformin
+43,35.0,9.6,252,131,74,0,0,1,0,Insulin consideration
+44,24.4,9.4,232,126,94,0,1,0,1,SGLT2 inhibitor or GLP-1 RA
+82,26.1,10.7,315,152,81,0,0,0,1,Insulin consideration
+36,25.2,7.3,201,146,65,0,0,0,1,Metformin
+38,39.5,11.1,297,90,62,0,0,1,1,Insulin consideration
+80,30.3,8.5,255,170,99,0,0,1,1,Insulin consideration
+77,31.1,9.2,266,126,89,0,0,1,0,Insulin consideration
+37,31.3,9.8,286,166,76,0,0,1,0,Insulin consideration
+79,26.7,5.5,171,146,105,1,0,0,1,SGLT2 inhibitor
+52,40.4,6.2,189,137,114,0,0,1,1,Lifestyle and monitoring
+58,33.5,6.1,187,130,94,0,0,1,1,Lifestyle and monitoring
+47,31.2,10.1,291,187,91,0,0,1,0,Specialist referral
+60,24.4,7.5,230,127,88,0,0,0,0,Metformin
+59,24.0,12.0,288,119,92,0,1,0,1,Specialist referral
+81,29.1,8.1,213,120,106,0,0,0,1,Metformin
+68,26.8,5.3,157,132,70,0,0,0,0,Lifestyle and monitoring
+64,24.6,6.8,211,132,78,1,0,0,1,SGLT2 inhibitor
+47,28.8,8.3,279,152,81,0,0,0,0,Insulin consideration
+71,29.7,9.1,230,147,89,0,1,0,1,SGLT2 inhibitor or GLP-1 RA
+68,31.9,6.2,209,147,101,1,0,1,0,SGLT2 inhibitor
+46,28.0,9.2,239,127,87,0,0,0,1,Metformin
+43,25.0,9.7,306,146,90,0,0,0,1,Insulin consideration
+60,25.2,6.9,254,148,90,1,0,0,1,Insulin consideration
+53,38.3,11.8,270,130,82,1,0,1,1,Specialist referral
+64,23.5,7.1,196,138,77,0,0,0,1,Metformin
+73,33.2,6.2,118,148,83,0,0,1,0,Lifestyle and monitoring
+74,34.1,5.2,112,136,74,0,0,1,0,Lifestyle and monitoring
+63,30.3,10.4,239,138,74,0,0,1,1,Insulin consideration
+32,41.6,8.1,248,160,86,1,0,1,0,SGLT2 inhibitor
+66,34.0,7.2,220,136,76,0,0,1,1,Metformin
+72,42.1,5.3,185,120,104,1,0,1,0,SGLT2 inhibitor
+69,27.1,7.4,229,105,84,0,0,0,0,Metformin
+55,27.2,12.6,352,134,98,0,1,0,1,Specialist referral
+84,34.2,5.0,158,125,67,1,0,1,0,SGLT2 inhibitor
+52,29.4,6.9,197,148,67,0,1,0,0,SGLT2 inhibitor or GLP-1 RA
+73,41.1,11.5,340,164,81,0,0,1,1,Specialist referral
+68,33.1,10.5,287,111,93,1,0,1,1,Insulin consideration
+44,24.7,7.0,218,114,76,0,0,0,0,Metformin
+85,20.6,8.5,173,132,81,0,0,0,0,Metformin
+78,30.5,9.0,218,116,94,1,0,1,1,SGLT2 inhibitor
+33,30.5,8.4,263,128,77,1,0,1,0,Insulin consideration
+58,32.9,11.5,292,121,73,1,0,1,0,Specialist referral
+51,38.3,8.7,206,112,91,0,0,1,1,GLP-1 receptor agonist
+54,37.5,10.3,299,149,66,0,0,1,0,Insulin consideration
+42,27.5,8.4,238,134,78,0,0,0,1,Metformin
+47,23.2,5.0,144,169,83,0,0,0,0,Lifestyle and monitoring
+62,23.6,5.8,217,139,88,1,0,0,0,SGLT2 inhibitor
+45,26.6,6.2,222,158,92,0,0,0,0,Lifestyle and monitoring
+74,28.8,7.6,213,117,94,0,1,0,0,SGLT2 inhibitor or GLP-1 RA
+71,32.8,12.0,344,117,78,0,0,1,0,Specialist referral
+73,26.2,8.8,183,176,93,1,1,0,0,SGLT2 inhibitor
+31,32.7,7.9,255,120,88,0,0,1,1,Insulin consideration
+84,33.2,10.5,255,113,91,0,0,1,1,Insulin consideration
+64,31.9,5.3,123,109,74,0,0,1,0,Lifestyle and monitoring
+71,24.2,7.2,157,170,90,0,1,0,1,SGLT2 inhibitor or GLP-1 RA
+63,33.8,6.9,148,127,80,0,1,1,1,SGLT2 inhibitor or GLP-1 RA
+59,43.5,8.9,278,140,83,0,0,1,0,Insulin consideration
+84,32.5,9.8,288,135,84,0,0,1,1,Insulin consideration
+42,18.0,9.0,229,118,107,0,0,0,1,Metformin
+42,38.4,9.0,276,126,71,0,0,1,1,Insulin consideration
+47,26.8,7.4,196,149,96,0,0,0,1,Metformin
+61,44.6,8.7,253,107,99,1,1,1,1,Insulin consideration
+61,31.7,6.5,178,145,92,1,0,1,1,SGLT2 inhibitor
+64,20.9,9.4,257,161,76,0,1,0,1,Insulin consideration
+68,18.6,7.1,181,138,102,1,0,0,0,SGLT2 inhibitor
+75,40.2,6.0,157,159,78,0,0,1,0,Lifestyle and monitoring
+81,37.6,8.2,246,105,90,0,1,1,0,SGLT2 inhibitor or GLP-1 RA
+58,44.4,5.0,175,95,83,0,0,1,0,Lifestyle and monitoring
+78,31.1,10.9,285,137,78,0,0,1,0,Insulin consideration
+58,30.7,9.6,223,120,89,0,0,1,0,GLP-1 receptor agonist
+82,28.7,8.7,314,150,105,0,0,0,0,Insulin consideration
+73,27.1,5.0,156,126,85,0,0,0,0,Lifestyle and monitoring
+45,28.6,6.8,206,135,106,0,0,0,1,Metformin
+85,32.3,8.2,196,134,80,0,0,1,1,GLP-1 receptor agonist
+73,25.9,7.6,251,134,83,0,0,0,0,Insulin consideration
+76,21.0,5.0,193,121,67,0,0,0,1,Lifestyle and monitoring
+39,32.0,5.6,122,105,75,0,0,1,0,Lifestyle and monitoring
+59,25.8,7.6,214,128,79,0,0,0,0,Metformin
+54,18.0,5.7,166,161,78,0,0,0,0,Lifestyle and monitoring
+68,34.3,10.7,359,120,70,0,0,1,0,Insulin consideration
+49,24.4,9.0,292,120,73,0,0,0,1,Insulin consideration
+34,35.0,6.6,152,135,79,0,0,1,0,Metformin
+30,34.8,10.3,262,108,96,0,0,1,1,Insulin consideration
+59,32.7,9.9,249,152,64,1,0,1,0,SGLT2 inhibitor
+78,46.0,8.6,253,110,57,0,0,1,0,Insulin consideration
+32,30.2,8.0,272,126,61,0,0,1,1,Insulin consideration
+74,29.3,7.5,219,183,72,0,0,0,0,Specialist referral
+43,35.1,7.1,219,109,90,0,1,1,0,SGLT2 inhibitor or GLP-1 RA
+85,30.7,5.6,150,161,78,1,1,1,0,SGLT2 inhibitor
+59,38.0,11.0,313,134,78,0,0,1,1,Insulin consideration
+79,23.4,7.1,192,137,77,0,0,0,1,Metformin
+33,23.5,8.2,185,116,59,0,0,0,1,Metformin
+47,35.6,6.4,200,148,92,0,0,1,0,Lifestyle and monitoring
+66,24.0,7.6,217,125,98,0,0,0,1,Metformin
+54,34.7,13.5,328,109,78,0,0,1,1,Specialist referral
+77,33.2,6.7,242,161,83,0,1,1,1,SGLT2 inhibitor or GLP-1 RA
+30,26.8,10.9,274,124,83,0,0,0,0,Insulin consideration
+82,33.2,8.0,245,95,69,1,0,1,0,SGLT2 inhibitor
+75,23.6,9.4,250,127,77,0,0,0,0,Insulin consideration
+44,25.0,10.5,329,148,103,0,1,0,1,Insulin consideration
+38,29.6,8.6,235,145,82,0,0,0,1,Metformin
+44,31.5,7.4,166,119,85,0,0,1,1,Metformin
+78,29.2,7.7,244,112,74,0,0,0,0,Metformin
+53,33.6,7.8,266,105,77,0,0,1,1,Insulin consideration
+33,33.3,11.6,302,132,90,0,0,1,1,Specialist referral
+41,40.2,5.3,181,135,72,0,0,1,1,Lifestyle and monitoring
+66,30.4,5.0,159,146,101,0,0,1,0,Lifestyle and monitoring
+66,38.2,5.0,144,129,63,0,0,1,1,Lifestyle and monitoring
+72,36.5,6.4,212,128,74,0,0,1,1,Lifestyle and monitoring
+35,44.8,9.4,239,126,64,0,0,1,1,GLP-1 receptor agonist
+68,30.2,9.5,265,135,98,0,0,1,0,Insulin consideration
+85,28.5,6.9,209,129,82,0,0,0,1,Metformin
+75,38.5,8.0,234,151,79,0,0,1,0,GLP-1 receptor agonist
+53,33.3,6.0,157,138,87,0,0,1,0,Lifestyle and monitoring
+40,38.7,6.2,240,134,99,0,0,1,0,Lifestyle and monitoring
+42,35.3,9.2,291,131,85,0,0,1,0,Insulin consideration
+63,18.4,10.1,305,113,96,0,0,0,1,Insulin consideration
+54,33.3,7.2,248,132,78,0,0,1,0,Metformin
+36,32.9,11.2,306,119,70,0,0,1,0,Insulin consideration
+81,31.8,9.9,263,139,85,1,1,1,0,Insulin consideration
+33,30.2,11.1,271,128,74,0,0,1,0,Insulin consideration
+37,21.4,7.5,196,165,90,0,0,0,0,Metformin
+49,36.2,11.0,270,107,77,1,0,1,1,Insulin consideration
+58,33.2,12.2,314,90,81,0,0,1,0,Specialist referral
+83,37.6,7.3,218,137,55,1,0,1,0,SGLT2 inhibitor
+82,21.8,7.8,248,119,81,0,0,0,0,Metformin
+80,34.0,6.3,211,135,79,0,1,1,0,SGLT2 inhibitor or GLP-1 RA
+74,29.6,5.9,144,107,96,0,0,0,0,Lifestyle and monitoring
+75,31.9,5.9,197,170,92,0,0,1,0,Lifestyle and monitoring
+39,29.7,6.6,224,124,82,0,0,0,1,Metformin
+72,34.3,8.6,235,118,62,0,0,1,0,GLP-1 receptor agonist
+63,30.0,6.6,228,170,77,0,0,1,1,Metformin
+55,24.7,8.6,265,149,96,0,0,0,0,Insulin consideration
+70,31.5,8.6,206,160,80,0,0,1,1,GLP-1 receptor agonist
+78,29.7,7.2,269,129,69,1,0,0,1,Insulin consideration
+32,30.5,8.0,207,133,96,1,0,1,1,SGLT2 inhibitor
+85,18.0,7.1,232,120,63,1,0,0,1,SGLT2 inhibitor
+35,35.1,7.5,241,118,81,0,1,1,1,SGLT2 inhibitor or GLP-1 RA
+34,29.1,6.6,158,140,89,0,0,0,0,Metformin
+34,22.9,8.3,238,125,84,0,0,0,1,Metformin
+83,36.5,7.0,227,176,67,0,0,1,1,Metformin
+76,34.8,5.9,142,149,71,1,0,1,1,SGLT2 inhibitor
+52,29.0,9.2,259,170,74,0,0,0,1,Insulin consideration
+78,24.1,9.3,286,90,91,0,0,0,0,Insulin consideration
+38,32.1,10.2,310,170,84,0,0,1,0,Insulin consideration
+64,31.7,6.2,172,90,77,0,0,1,0,Lifestyle and monitoring
+49,36.5,7.2,251,107,87,0,0,1,1,Insulin consideration
+78,28.3,8.5,276,97,73,0,0,0,1,Insulin consideration
+71,38.2,7.1,213,137,91,0,0,1,1,Metformin
+64,27.8,9.2,237,132,87,0,0,0,1,Metformin
+79,22.9,9.0,219,148,79,1,1,0,1,SGLT2 inhibitor
+47,24.2,9.0,262,130,80,0,0,0,1,Insulin consideration
+46,30.6,10.9,337,157,78,0,0,1,0,Insulin consideration
+53,30.6,9.3,255,113,94,1,0,1,1,Insulin consideration
+32,33.0,8.4,212,157,85,0,0,1,0,GLP-1 receptor agonist
+61,30.5,7.7,244,131,79,0,0,1,0,GLP-1 receptor agonist
+64,36.9,7.9,229,179,70,0,1,1,1,SGLT2 inhibitor or GLP-1 RA
+67,29.4,6.1,195,149,89,0,0,0,0,Lifestyle and monitoring
+42,19.0,5.0,140,126,89,0,0,0,0,Lifestyle and monitoring
+85,30.3,9.0,240,131,76,0,0,1,0,GLP-1 receptor agonist
+76,19.0,10.4,270,112,77,0,0,0,1,Insulin consideration
+54,32.6,7.5,228,139,81,0,0,1,0,GLP-1 receptor agonist
+38,37.3,11.1,292,126,68,0,0,1,0,Insulin consideration
+33,25.1,7.8,238,146,83,0,0,0,0,Metformin
+43,39.5,5.0,138,105,62,0,0,1,0,Lifestyle and monitoring
+66,36.1,9.8,285,125,67,0,1,1,1,Insulin consideration
+63,38.2,7.2,227,109,76,0,0,1,1,Metformin
+40,32.1,10.0,285,110,74,0,0,1,1,Insulin consideration
+70,25.0,5.7,197,144,87,1,0,0,0,SGLT2 inhibitor
+85,35.7,8.9,235,154,85,1,0,1,0,SGLT2 inhibitor
+32,27.3,6.6,212,90,99,0,0,0,0,Metformin
+57,31.7,8.5,245,169,83,0,0,1,1,GLP-1 receptor agonist
+58,30.0,9.6,242,160,84,0,1,0,1,SGLT2 inhibitor or GLP-1 RA
+38,37.7,9.1,200,105,68,0,0,1,1,GLP-1 receptor agonist
+32,35.4,8.2,185,149,68,0,0,1,0,GLP-1 receptor agonist
+54,30.5,5.5,105,123,83,0,0,1,0,Lifestyle and monitoring
+63,19.3,9.5,275,130,83,1,0,0,1,Insulin consideration
+41,27.2,10.1,267,144,85,0,0,0,1,Insulin consideration
+71,35.2,6.1,184,142,97,0,1,1,0,SGLT2 inhibitor or GLP-1 RA
+38,32.7,6.4,183,121,69,0,0,1,0,Lifestyle and monitoring
+44,22.0,10.1,295,120,102,0,0,0,1,Insulin consideration
+69,20.2,7.7,237,122,64,0,0,0,1,Metformin
+54,32.2,6.4,191,155,86,0,1,1,0,SGLT2 inhibitor or GLP-1 RA
+34,24.7,8.6,245,95,67,0,0,0,1,Metformin
+40,25.2,6.9,204,129,91,0,1,0,0,SGLT2 inhibitor or GLP-1 RA
+63,35.0,8.4,276,163,64,0,0,1,0,Insulin consideration
+53,38.2,7.3,154,146,55,0,0,1,1,Metformin
+44,26.5,7.5,196,153,84,0,0,0,0,Metformin
+67,30.7,10.2,304,129,81,0,0,1,1,Insulin consideration
+37,30.6,5.0,186,109,95,0,0,1,1,Lifestyle and monitoring
+34,30.0,9.2,267,133,83,0,0,1,0,Insulin consideration
+77,31.2,9.9,267,118,73,0,0,1,1,Insulin consideration
+55,35.5,6.9,253,177,76,0,1,1,1,Insulin consideration
+47,27.0,9.9,277,129,121,0,0,0,1,Insulin consideration
+35,21.8,6.3,187,145,72,0,1,0,0,SGLT2 inhibitor or GLP-1 RA
+66,41.1,6.8,237,166,88,0,0,1,0,Metformin
+77,37.5,6.6,207,110,87,0,0,1,1,Metformin
+42,24.4,9.9,299,90,89,0,1,0,0,Insulin consideration
+57,31.8,5.0,185,142,88,0,0,1,0,Lifestyle and monitoring
+34,37.1,11.2,294,146,79,0,0,1,1,Insulin consideration
+42,35.5,7.5,265,124,61,0,0,1,1,Insulin consideration
+46,33.8,9.3,189,109,84,0,0,1,1,GLP-1 receptor agonist
+79,30.0,9.1,198,138,82,1,0,0,0,SGLT2 inhibitor
+69,41.4,8.4,217,132,83,0,0,1,0,GLP-1 receptor agonist
+74,32.3,7.0,190,138,89,0,0,1,0,Metformin
+61,27.9,10.5,296,109,77,0,0,0,0,Insulin consideration
+58,36.2,7.1,187,138,75,1,1,1,1,SGLT2 inhibitor
+80,31.6,6.7,196,148,93,1,0,1,1,SGLT2 inhibitor
+32,33.1,9.8,264,102,78,0,0,1,0,Insulin consideration
+85,32.2,8.4,292,161,76,0,0,1,0,Insulin consideration
+69,34.0,10.7,269,137,75,0,0,1,0,Insulin consideration
+63,25.1,8.0,179,149,89,0,0,0,1,Metformin
+69,22.3,6.9,231,106,79,0,0,0,0,Metformin
+56,39.6,8.6,222,146,109,0,0,1,1,GLP-1 receptor agonist
+42,32.5,7.2,206,99,83,0,0,1,1,Metformin
+74,35.6,6.9,183,113,68,0,0,1,1,Metformin
+62,20.4,9.7,288,137,77,0,0,0,0,Insulin consideration
+35,37.4,11.6,274,126,90,0,0,1,1,Specialist referral
+53,27.9,7.6,140,133,75,0,0,0,0,Metformin
+48,26.2,6.2,221,171,82,0,0,0,0,Lifestyle and monitoring
+45,30.6,7.8,229,132,94,0,0,1,1,GLP-1 receptor agonist
+69,25.1,9.1,283,146,96,0,1,0,0,Insulin consideration
+57,31.0,8.6,276,131,76,0,0,1,1,Insulin consideration
+62,30.2,10.4,258,130,79,0,0,1,1,Insulin consideration
+77,37.4,9.4,261,112,83,1,0,1,1,Insulin consideration
+70,40.1,6.0,193,139,98,1,0,1,0,SGLT2 inhibitor
+42,39.9,7.2,204,183,69,1,0,1,1,Specialist referral
+72,18.0,5.5,158,134,86,0,0,0,0,Lifestyle and monitoring
+74,25.4,10.3,276,127,83,0,0,0,1,Insulin consideration
+54,18.0,5.0,185,155,71,0,0,0,0,Lifestyle and monitoring
+82,23.8,5.7,164,152,97,0,0,0,1,Lifestyle and monitoring
+71,27.1,7.1,223,141,94,0,0,0,1,Metformin
+65,33.5,9.2,265,126,100,0,0,1,0,Insulin consideration
+56,27.9,7.1,179,155,96,0,0,0,1,Metformin
+67,28.0,7.4,221,134,82,1,0,0,1,SGLT2 inhibitor
+36,32.1,7.4,171,150,89,1,0,1,0,SGLT2 inhibitor
+34,20.7,8.4,249,116,86,1,0,0,0,SGLT2 inhibitor
+72,26.0,5.8,199,120,71,0,0,0,0,Lifestyle and monitoring
+74,28.0,6.3,218,134,66,1,0,0,0,SGLT2 inhibitor
+80,29.8,11.3,279,107,86,0,0,0,0,Insulin consideration
+60,31.5,8.9,233,125,83,0,1,1,1,SGLT2 inhibitor or GLP-1 RA
+52,40.0,9.5,272,106,78,0,0,1,1,Insulin consideration
+71,36.5,8.2,219,101,81,0,0,1,1,GLP-1 receptor agonist
+39,26.4,7.8,169,181,103,1,1,0,1,Specialist referral
+61,29.4,9.0,235,120,56,0,1,0,0,SGLT2 inhibitor or GLP-1 RA
+72,29.0,9.5,270,122,90,0,0,0,1,Insulin consideration
+82,27.9,9.7,298,134,92,0,0,0,1,Insulin consideration
+59,32.6,7.9,271,111,94,1,0,1,0,Insulin consideration
+68,19.8,9.9,276,122,65,0,1,0,0,Insulin consideration
+60,36.3,5.0,171,169,78,0,0,1,0,Lifestyle and monitoring
+47,41.2,9.8,297,139,78,0,0,1,0,Insulin consideration
+65,29.4,7.3,153,152,86,0,1,0,1,SGLT2 inhibitor or GLP-1 RA
+31,29.3,9.2,226,163,68,0,0,0,0,Metformin
+43,31.9,6.9,203,136,87,0,0,1,1,Metformin
+42,37.1,5.6,212,128,71,0,0,1,0,Lifestyle and monitoring
+58,29.1,8.7,263,103,78,1,0,0,1,Insulin consideration
+41,36.6,5.2,170,124,98,0,0,1,1,Lifestyle and monitoring
+68,33.9,7.3,205,129,92,0,0,1,1,Metformin
+31,45.2,6.6,204,116,83,0,0,1,1,Metformin
+61,29.0,7.8,205,163,65,0,0,0,0,Metformin
+42,19.1,9.6,244,154,86,0,0,0,0,Metformin
+75,22.4,7.2,188,152,87,0,0,0,0,Metformin
+56,31.1,8.7,281,130,57,0,0,1,0,Insulin consideration
+78,37.2,9.5,240,111,86,1,0,1,0,SGLT2 inhibitor
+70,27.1,6.9,191,159,69,0,0,0,1,Metformin
+46,29.6,7.0,216,139,64,0,0,0,1,Metformin
+69,35.1,10.7,267,147,69,1,0,1,1,Insulin consideration
+60,25.2,7.9,232,144,56,0,0,0,0,Metformin
+63,27.3,9.1,259,138,77,0,0,0,1,Insulin consideration
+53,24.0,9.1,235,172,70,0,0,0,1,Metformin
+74,38.1,5.8,168,119,96,0,0,1,0,Lifestyle and monitoring
+64,40.3,6.7,168,126,78,0,0,1,1,Metformin
+77,21.5,8.8,285,165,73,0,0,0,1,Insulin consideration
+35,30.1,5.0,162,134,63,0,1,1,0,SGLT2 inhibitor or GLP-1 RA
+48,39.4,7.7,190,129,77,0,0,1,1,GLP-1 receptor agonist
+59,33.4,6.5,193,127,98,0,0,1,0,Metformin
+36,28.1,10.2,285,146,101,0,0,0,1,Insulin consideration
+39,21.7,8.8,182,127,78,0,0,0,1,Metformin
+70,37.9,10.4,321,125,81,1,1,1,0,Insulin consideration
+61,33.2,8.0,200,145,90,0,0,1,1,GLP-1 receptor agonist
+63,22.2,7.9,283,134,70,0,1,0,1,Insulin consideration
+57,38.1,7.5,238,112,86,0,0,1,0,GLP-1 receptor agonist
+44,21.4,7.1,175,133,110,0,0,0,1,Metformin
+59,29.7,13.2,343,160,91,0,0,0,1,Specialist referral
+66,29.4,9.6,292,147,91,0,0,0,1,Insulin consideration
+58,40.7,6.1,174,162,98,0,0,1,0,Lifestyle and monitoring
+51,29.4,13.1,380,117,93,0,0,0,1,Specialist referral
+33,29.4,7.3,200,153,79,0,0,0,0,Metformin
+49,22.8,8.7,242,119,68,0,0,0,1,Metformin
+61,27.2,9.9,299,107,80,0,0,0,1,Insulin consideration
+65,26.1,5.2,176,116,70,0,0,0,0,Lifestyle and monitoring
+79,26.4,6.5,166,135,79,1,1,0,1,SGLT2 inhibitor
+33,31.0,11.2,317,153,72,0,0,1,1,Insulin consideration
+56,18.0,7.7,224,138,77,0,0,0,1,Metformin
+46,21.9,10.0,249,129,64,0,0,0,0,Insulin consideration
+41,30.3,7.2,170,111,74,0,0,1,1,Metformin
+51,31.7,7.9,171,146,87,0,0,1,1,GLP-1 receptor agonist
+46,29.6,11.5,303,151,90,0,0,0,1,Specialist referral
+39,30.8,8.9,248,138,87,1,0,1,0,SGLT2 inhibitor
+83,28.5,7.4,228,111,77,0,0,0,0,Metformin
+30,30.9,6.8,221,148,83,0,0,1,0,Metformin
+51,33.6,7.0,191,157,105,0,1,1,1,SGLT2 inhibitor or GLP-1 RA
+55,33.6,10.5,284,163,73,0,0,1,1,Insulin consideration
+85,26.9,9.6,243,123,101,0,0,0,1,Metformin
+47,36.5,5.9,179,141,65,0,1,1,0,SGLT2 inhibitor or GLP-1 RA
+79,31.9,8.3,260,121,61,0,1,1,0,Insulin consideration
+43,38.4,8.0,229,114,80,0,0,1,1,GLP-1 receptor agonist
+76,39.6,8.7,276,164,82,1,0,1,0,Insulin consideration
+58,22.3,7.0,229,143,68,0,0,0,0,Metformin
+41,25.8,10.2,320,158,78,0,0,0,1,Insulin consideration
+65,35.9,8.1,233,108,87,0,0,1,0,GLP-1 receptor agonist
+64,21.0,8.8,232,138,70,1,0,0,1,SGLT2 inhibitor
+81,39.5,6.6,211,142,94,0,1,1,1,SGLT2 inhibitor or GLP-1 RA
+41,28.9,6.7,185,115,96,0,1,0,1,SGLT2 inhibitor or GLP-1 RA
+36,34.5,13.1,367,162,97,0,0,1,1,Specialist referral
+58,30.3,11.5,293,127,71,0,0,1,1,Specialist referral
+40,22.6,8.0,203,141,73,0,0,0,1,Metformin
+62,37.3,11.0,333,121,80,0,0,1,0,Insulin consideration
+35,47.5,10.4,256,108,79,0,0,1,1,Insulin consideration
+76,27.9,6.9,230,150,78,0,0,0,0,Metformin
+44,29.1,6.7,213,140,91,0,0,0,0,Metformin
+61,18.0,9.4,263,137,89,0,1,0,0,Insulin consideration
+80,39.1,8.6,188,126,72,0,1,1,1,SGLT2 inhibitor or GLP-1 RA
+40,36.5,7.3,253,139,68,0,0,1,1,Insulin consideration
+52,20.6,9.5,236,157,67,0,0,0,0,Metformin
+55,18.6,5.4,190,118,71,0,0,0,1,Lifestyle and monitoring
+63,19.3,8.3,215,143,92,0,1,0,1,SGLT2 inhibitor or GLP-1 RA
+75,34.9,5.7,151,136,84,0,0,1,0,Lifestyle and monitoring
+63,35.5,5.8,193,128,93,0,1,1,0,SGLT2 inhibitor or GLP-1 RA
+58,25.5,6.8,212,99,62,0,0,0,0,Metformin
+33,34.0,8.8,214,132,85,0,1,1,1,SGLT2 inhibitor or GLP-1 RA
+46,32.0,6.8,239,145,85,0,0,1,0,Metformin
+64,28.8,5.8,168,138,96,0,1,0,0,SGLT2 inhibitor or GLP-1 RA
+42,36.8,9.0,253,103,77,0,0,1,1,Insulin consideration
+70,23.8,10.9,289,157,76,0,0,0,1,Insulin consideration
+68,37.9,9.3,228,165,100,0,0,1,0,GLP-1 receptor agonist
+44,26.6,11.5,332,130,80,0,0,0,1,Specialist referral
+84,41.7,10.8,302,178,84,0,0,1,1,Insulin consideration
+58,25.0,7.2,185,115,88,0,0,0,0,Metformin
+58,28.9,9.3,285,107,62,0,0,0,0,Insulin consideration
+40,31.4,7.9,227,112,82,0,0,1,1,GLP-1 receptor agonist
+81,31.3,10.1,280,137,67,0,0,1,0,Insulin consideration
+61,33.9,7.9,275,96,81,0,0,1,1,Insulin consideration
+31,23.3,6.6,148,126,78,0,0,0,1,Metformin
+76,30.8,10.7,247,191,76,0,0,1,0,Specialist referral
+43,31.8,8.7,205,102,90,0,1,1,0,SGLT2 inhibitor or GLP-1 RA
+49,27.8,6.8,209,121,83,0,0,0,1,Metformin
+51,33.4,7.2,197,111,69,0,1,1,1,SGLT2 inhibitor or GLP-1 RA
+40,22.9,6.8,191,126,69,0,0,0,1,Metformin
+56,29.0,6.2,157,125,92,0,0,0,0,Lifestyle and monitoring
+32,26.5,7.2,254,119,82,0,0,0,0,Insulin consideration
+46,29.1,8.8,302,129,65,1,0,0,0,Insulin consideration
+73,39.7,8.2,257,145,77,0,0,1,0,Insulin consideration
+85,39.8,7.3,167,160,80,0,1,1,1,SGLT2 inhibitor or GLP-1 RA
+57,38.6,10.9,284,126,67,0,1,1,1,Insulin consideration
+58,28.2,5.0,178,132,74,0,0,0,0,Lifestyle and monitoring
+50,36.4,8.7,242,141,93,0,0,1,1,GLP-1 receptor agonist
+76,31.7,7.8,248,107,112,0,0,1,0,GLP-1 receptor agonist
+45,31.3,6.3,220,129,86,0,1,1,0,SGLT2 inhibitor or GLP-1 RA
+66,30.5,8.8,299,122,66,0,0,1,1,Insulin consideration
+49,41.6,7.7,201,151,79,0,0,1,0,GLP-1 receptor agonist
+35,39.2,10.5,289,167,83,0,0,1,0,Insulin consideration
+48,35.5,9.7,257,116,91,0,0,1,1,Insulin consideration
+34,30.0,11.7,260,158,92,0,0,0,0,Specialist referral
+32,31.2,7.2,227,103,98,0,0,1,0,Metformin
+30,34.2,10.8,309,136,82,0,1,1,0,Insulin consideration
+67,27.9,5.9,161,137,82,1,1,0,0,SGLT2 inhibitor
+44,36.6,7.9,180,102,59,0,0,1,1,GLP-1 receptor agonist
+63,25.5,7.2,197,115,70,0,0,0,0,Metformin
+64,33.4,9.2,277,113,66,1,0,1,1,Insulin consideration
+78,18.0,9.2,293,106,72,1,0,0,1,Insulin consideration
+54,27.7,6.4,168,90,68,0,0,0,0,Lifestyle and monitoring
+53,43.5,9.4,290,128,69,0,0,1,1,Insulin consideration
+41,37.2,7.4,229,130,95,0,0,1,0,Metformin
+47,40.2,6.5,204,130,59,0,0,1,1,Metformin
+44,27.0,8.1,193,147,80,0,0,0,1,Metformin
+73,31.6,5.3,127,93,92,0,1,1,1,SGLT2 inhibitor or GLP-1 RA
+45,38.7,9.9,249,124,78,0,0,1,1,GLP-1 receptor agonist
+56,34.8,8.0,218,183,98,1,0,1,1,Specialist referral
+37,34.1,8.0,278,150,75,0,0,1,1,Insulin consideration
+75,40.8,7.9,207,150,103,1,0,1,1,SGLT2 inhibitor
+54,24.8,11.2,326,112,63,1,1,0,1,Insulin consideration
+46,29.9,11.0,286,128,98,0,0,0,0,Insulin consideration
+58,20.5,10.7,304,90,71,0,0,0,0,Insulin consideration
+82,24.4,7.9,224,144,99,0,0,0,0,Metformin
+37,37.4,6.0,183,160,76,1,1,1,0,SGLT2 inhibitor
+44,25.5,8.1,239,103,95,1,0,0,0,SGLT2 inhibitor
+56,35.4,8.7,237,109,97,0,0,1,0,GLP-1 receptor agonist
+75,41.0,9.6,277,131,75,0,0,1,0,Insulin consideration
+79,29.9,8.7,278,135,94,0,0,0,0,Insulin consideration
+81,34.1,6.1,161,121,82,0,0,1,0,Lifestyle and monitoring
+36,35.5,7.1,238,116,64,0,0,1,1,Metformin
+32,23.7,6.9,193,116,88,0,0,0,1,Metformin
+58,27.3,9.1,244,131,70,0,0,0,1,Metformin
+73,25.0,9.2,275,144,74,0,0,0,0,Insulin consideration
+82,27.8,9.4,252,131,71,1,0,0,0,Insulin consideration
+53,35.3,8.7,252,129,87,0,0,1,0,Insulin consideration
+32,27.4,5.0,161,97,70,0,0,0,0,Lifestyle and monitoring
+49,30.8,5.0,97,149,67,0,0,1,0,Lifestyle and monitoring
+75,24.7,7.8,235,131,69,1,1,0,1,SGLT2 inhibitor
+44,38.4,8.3,194,123,73,0,1,1,0,SGLT2 inhibitor or GLP-1 RA
+54,27.7,10.5,248,137,88,0,0,0,0,Insulin consideration
+59,40.1,8.2,243,115,93,0,0,1,0,GLP-1 receptor agonist
+43,31.4,6.2,200,124,93,0,0,1,0,Lifestyle and monitoring
+36,22.6,9.4,293,134,82,0,0,0,1,Insulin consideration
+46,30.0,8.1,198,118,81,0,0,0,1,GLP-1 receptor agonist
+73,24.6,7.3,190,99,80,0,0,0,1,Metformin
+49,34.5,5.0,169,96,87,0,0,1,1,Lifestyle and monitoring
+65,29.4,8.3,268,141,95,0,0,0,1,Insulin consideration
+38,32.0,8.5,245,131,80,0,0,1,1,GLP-1 receptor agonist
+67,28.8,6.2,159,131,88,0,0,0,0,Lifestyle and monitoring
+77,27.7,9.5,306,109,67,0,0,0,1,Insulin consideration
+51,25.2,9.3,252,132,92,0,0,0,1,Insulin consideration
+83,36.0,8.2,225,124,85,1,0,1,0,SGLT2 inhibitor
+82,30.0,8.1,190,120,70,0,0,0,1,GLP-1 receptor agonist
+82,29.1,9.9,293,130,95,0,0,0,0,Insulin consideration
+31,29.8,8.8,270,138,67,0,0,0,1,Insulin consideration
+53,26.9,6.8,178,167,55,1,0,0,0,SGLT2 inhibitor
+37,29.1,7.7,269,143,92,0,0,0,1,Insulin consideration
+40,32.2,9.2,238,149,87,0,1,1,0,SGLT2 inhibitor or GLP-1 RA
+42,24.8,5.0,173,154,67,0,0,0,0,Lifestyle and monitoring
+46,25.7,6.3,193,117,86,0,1,0,0,SGLT2 inhibitor or GLP-1 RA
+37,39.3,9.4,204,126,96,0,0,1,1,GLP-1 receptor agonist
+50,28.8,10.4,300,114,85,0,0,0,0,Insulin consideration
+47,27.7,10.0,289,118,111,0,0,0,1,Insulin consideration
+59,22.9,9.8,221,123,72,0,1,0,0,SGLT2 inhibitor or GLP-1 RA
+47,36.1,8.3,278,118,55,1,1,1,0,Insulin consideration
+75,24.7,6.1,195,136,65,0,1,0,0,SGLT2 inhibitor or GLP-1 RA
+76,30.9,7.7,255,141,55,1,0,1,1,Insulin consideration
+60,20.8,5.0,107,106,108,0,0,0,0,Lifestyle and monitoring
+67,35.9,10.6,277,126,82,0,0,1,0,Insulin consideration
+61,38.1,6.5,225,126,105,0,0,1,1,Metformin
+40,33.9,7.1,161,103,78,0,1,1,0,SGLT2 inhibitor or GLP-1 RA
+74,21.8,10.1,267,117,71,0,0,0,0,Insulin consideration
+54,36.0,5.0,167,149,61,0,0,1,0,Lifestyle and monitoring
+62,26.0,5.8,122,149,77,0,0,0,0,Lifestyle and monitoring
+67,24.0,8.6,205,99,92,1,0,0,0,SGLT2 inhibitor
+70,28.7,9.1,292,141,79,0,0,0,1,Insulin consideration
+37,28.6,8.0,228,103,63,0,0,0,1,Metformin
+40,28.0,8.0,261,124,90,1,0,0,0,Insulin consideration
+51,38.6,10.5,292,130,92,1,0,1,0,Insulin consideration
+80,43.1,9.3,327,147,76,0,1,1,1,Insulin consideration
+53,22.8,9.1,265,129,74,1,0,0,0,Insulin consideration
+70,26.9,9.6,300,112,61,0,0,0,1,Insulin consideration
+46,31.9,7.5,209,108,90,0,0,1,0,GLP-1 receptor agonist
+41,28.7,12.2,334,135,76,0,0,0,1,Specialist referral
+75,33.4,5.0,173,119,55,0,0,1,0,Lifestyle and monitoring
+61,36.5,10.9,318,124,64,0,0,1,0,Insulin consideration
+44,35.5,9.8,269,151,89,0,0,1,0,Insulin consideration
+45,34.7,8.6,241,141,78,0,0,1,1,GLP-1 receptor agonist
+83,41.0,8.3,247,164,68,1,0,1,0,SGLT2 inhibitor
+51,21.5,7.8,236,112,83,1,0,0,0,SGLT2 inhibitor
+57,39.9,10.2,251,118,72,0,1,1,0,Insulin consideration
+49,28.5,8.0,234,136,74,0,0,0,0,Metformin
+62,35.7,6.7,205,168,79,0,0,1,0,Metformin
+39,24.8,9.8,243,116,102,0,0,0,0,Metformin
+69,25.5,11.1,327,133,102,0,1,0,1,Insulin consideration
+61,35.0,5.0,167,158,58,0,0,1,0,Lifestyle and monitoring
+79,19.4,12.6,380,133,81,0,0,0,0,Specialist referral
+62,36.9,6.1,181,152,65,1,0,1,0,SGLT2 inhibitor
+31,38.6,6.3,217,171,69,0,0,1,0,Lifestyle and monitoring
+62,32.1,5.7,188,138,60,0,0,1,0,Lifestyle and monitoring
+62,31.9,8.1,283,141,72,1,0,1,1,Insulin consideration
+70,26.0,5.7,144,147,68,0,1,0,1,SGLT2 inhibitor or GLP-1 RA
+42,35.0,5.9,163,114,94,0,0,1,0,Lifestyle and monitoring
+59,33.1,6.8,172,102,72,0,0,1,1,Metformin
+62,25.5,8.4,234,135,59,1,0,0,1,SGLT2 inhibitor
+42,28.7,8.5,209,119,82,0,0,0,1,Metformin
+81,30.0,10.5,243,153,80,0,0,1,1,Insulin consideration
+55,28.6,10.4,225,138,79,0,0,0,1,Insulin consideration
+51,22.8,10.0,215,153,89,1,1,0,0,Insulin consideration
+68,35.2,7.6,236,108,97,0,1,1,1,SGLT2 inhibitor or GLP-1 RA
+31,29.5,5.0,142,152,79,0,0,0,0,Lifestyle and monitoring
+67,31.1,5.0,120,90,85,0,1,1,0,SGLT2 inhibitor or GLP-1 RA
+68,27.5,10.0,257,110,79,0,0,0,1,Insulin consideration
+55,33.9,9.7,253,145,88,0,0,1,1,Insulin consideration
+75,32.2,6.9,174,122,64,1,0,1,1,SGLT2 inhibitor
+79,38.3,5.4,209,124,89,0,0,1,0,Lifestyle and monitoring
+44,33.9,6.1,221,134,85,0,0,1,1,Lifestyle and monitoring
+63,29.8,8.4,282,160,70,1,0,0,1,Insulin consideration
+71,26.6,8.4,242,94,109,0,1,0,0,SGLT2 inhibitor or GLP-1 RA
+84,36.2,10.1,285,157,66,0,0,1,1,Insulin consideration
+73,29.3,7.2,191,158,86,1,0,0,0,SGLT2 inhibitor
+78,30.0,7.6,195,122,71,0,0,0,1,GLP-1 receptor agonist
+69,30.0,10.2,281,118,89,0,0,0,0,Insulin consideration
+40,28.6,5.0,173,130,106,0,0,0,0,Lifestyle and monitoring
+32,30.1,8.7,277,118,91,0,0,1,0,Insulin consideration
+35,42.6,7.5,199,139,81,0,0,1,0,GLP-1 receptor agonist
+38,24.7,9.5,227,142,93,0,0,0,1,Metformin
+35,26.1,9.1,273,101,75,1,0,0,0,Insulin consideration
+38,39.3,6.8,147,114,88,0,0,1,1,Metformin
+68,28.8,7.1,205,108,83,1,0,0,0,SGLT2 inhibitor
+60,28.3,5.0,158,136,67,0,0,0,1,Lifestyle and monitoring
+61,37.2,9.5,253,149,103,0,0,1,1,Insulin consideration
+70,22.5,8.6,197,111,97,0,0,0,1,Metformin
+79,35.9,10.8,283,149,72,0,0,1,1,Insulin consideration
+41,31.3,7.3,257,114,94,0,0,1,0,Insulin consideration
+37,33.8,9.8,288,146,68,0,0,1,0,Insulin consideration
+37,33.7,6.1,213,126,88,0,0,1,0,Lifestyle and monitoring
+79,27.2,5.0,121,123,83,0,0,0,0,Lifestyle and monitoring
+57,37.3,7.9,232,155,102,1,1,1,0,SGLT2 inhibitor
+49,27.7,7.0,206,168,86,0,0,0,0,Metformin
+76,33.5,6.1,184,93,63,0,1,1,0,SGLT2 inhibitor or GLP-1 RA
+36,38.4,9.8,286,144,94,0,0,1,1,Insulin consideration
+40,39.3,10.4,289,136,77,0,0,1,1,Insulin consideration
+49,29.4,8.3,201,145,76,0,1,0,0,SGLT2 inhibitor or GLP-1 RA
+45,33.8,7.8,238,103,82,0,0,1,1,GLP-1 receptor agonist
+33,28.8,8.2,256,110,75,0,0,0,0,Insulin consideration
+35,46.0,6.9,237,119,104,0,0,1,0,Metformin
+51,35.7,9.2,293,136,92,0,0,1,1,Insulin consideration
+55,31.5,5.2,173,117,68,0,0,1,0,Lifestyle and monitoring
+32,32.9,6.1,148,126,73,0,0,1,0,Lifestyle and monitoring
+70,33.4,6.6,150,149,66,1,0,1,1,SGLT2 inhibitor
+71,33.6,9.1,248,173,94,1,0,1,1,SGLT2 inhibitor
+43,29.6,7.5,241,147,81,0,1,0,0,SGLT2 inhibitor or GLP-1 RA
+40,28.6,10.7,315,149,70,0,0,0,0,Insulin consideration
+47,30.1,9.6,274,128,101,0,0,1,0,Insulin consideration
+83,24.2,6.6,192,114,88,1,0,0,1,SGLT2 inhibitor
+41,35.3,9.3,312,125,84,0,0,1,1,Insulin consideration
+52,26.2,7.3,227,131,84,0,0,0,0,Metformin
+41,24.6,9.0,249,109,66,0,0,0,1,Metformin
+42,30.9,9.7,250,148,89,0,0,1,1,Insulin consideration
+54,30.2,10.2,252,162,77,0,0,1,0,Insulin consideration
+74,32.5,8.5,208,134,92,0,0,1,0,GLP-1 receptor agonist
+80,27.6,11.1,274,154,90,1,0,0,1,Insulin consideration
+48,28.6,8.9,257,156,81,0,0,0,1,Insulin consideration
+84,35.2,8.4,235,111,80,0,0,1,0,GLP-1 receptor agonist
+75,34.8,7.5,206,97,102,0,1,1,1,SGLT2 inhibitor or GLP-1 RA
+65,34.5,6.9,221,122,66,0,0,1,1,Metformin
+74,31.2,8.9,299,134,75,0,0,1,0,Insulin consideration
+37,32.0,8.3,211,108,96,0,0,1,1,GLP-1 receptor agonist
+58,32.4,8.6,222,160,100,0,0,1,0,GLP-1 receptor agonist
+84,27.1,9.0,189,171,80,0,1,0,1,SGLT2 inhibitor or GLP-1 RA
+82,39.8,8.6,240,136,74,1,0,1,0,SGLT2 inhibitor
+84,39.0,11.9,318,112,74,1,1,1,0,Specialist referral
+61,35.8,7.1,230,142,65,1,1,1,1,SGLT2 inhibitor
+80,28.4,8.9,247,112,106,0,1,0,1,SGLT2 inhibitor or GLP-1 RA
+73,34.2,7.7,203,155,80,0,0,1,0,GLP-1 receptor agonist
+47,36.9,5.0,160,127,88,0,0,1,0,Lifestyle and monitoring
+35,23.7,7.7,236,147,88,0,0,0,1,Metformin
+47,41.2,6.3,141,150,100,0,0,1,0,Lifestyle and monitoring
+48,20.6,8.0,255,143,77,0,0,0,1,Insulin consideration
+51,35.2,8.0,265,168,78,1,0,1,1,Insulin consideration
+66,39.7,8.8,262,136,92,1,0,1,1,Insulin consideration
+61,30.3,7.1,179,122,60,0,1,1,1,SGLT2 inhibitor or GLP-1 RA
+85,30.1,7.3,202,90,100,0,0,1,0,Metformin
+70,35.0,9.4,294,90,103,0,0,1,1,Insulin consideration
+32,42.1,6.6,165,145,85,0,0,1,0,Metformin
+57,29.3,5.0,173,128,71,1,0,0,0,SGLT2 inhibitor
+39,26.3,8.4,235,116,92,0,0,0,1,Metformin
+80,28.5,10.1,283,110,80,0,0,0,1,Insulin consideration
+64,21.7,9.4,237,147,84,1,0,0,1,SGLT2 inhibitor
+58,36.4,8.4,247,112,85,0,0,1,0,GLP-1 receptor agonist
+83,27.9,10.5,294,165,74,1,0,0,0,Insulin consideration
+44,29.7,10.2,236,179,86,0,0,0,1,Insulin consideration
+62,36.5,7.5,214,114,64,1,0,1,0,SGLT2 inhibitor
+36,28.7,8.6,258,145,56,0,0,0,1,Insulin consideration
+41,35.6,8.7,232,141,86,0,0,1,0,GLP-1 receptor agonist
+78,24.8,7.9,157,112,95,0,0,0,0,Metformin
+59,36.8,10.3,278,112,76,0,1,1,1,Insulin consideration
+50,33.1,7.8,264,130,75,1,1,1,1,Insulin consideration
+60,30.5,7.1,197,109,90,0,0,1,0,Metformin
+53,31.8,5.0,195,154,82,1,0,1,0,SGLT2 inhibitor
+49,23.3,6.6,170,127,75,0,0,0,0,Metformin
+66,31.6,5.6,137,110,86,0,1,1,0,SGLT2 inhibitor or GLP-1 RA
+33,30.1,8.0,227,130,82,0,0,1,0,GLP-1 receptor agonist
+57,23.4,5.7,149,141,67,0,0,0,0,Lifestyle and monitoring
+73,27.0,9.3,266,118,81,0,1,0,1,Insulin consideration
+49,30.2,10.2,270,92,84,0,0,1,1,Insulin consideration
+53,27.4,8.0,269,135,76,0,0,0,1,Insulin consideration
+79,18.0,6.2,172,108,93,0,0,0,0,Lifestyle and monitoring
+78,37.5,8.6,245,116,88,0,0,1,0,GLP-1 receptor agonist
+80,30.1,11.7,332,141,79,0,1,1,1,Specialist referral
+61,18.0,11.1,328,120,84,1,0,0,0,Insulin consideration
+70,43.8,5.4,207,129,77,0,0,1,0,Lifestyle and monitoring
+65,38.4,5.4,157,161,79,0,0,1,0,Lifestyle and monitoring
+82,28.9,5.0,144,125,80,0,0,0,0,Lifestyle and monitoring
+63,25.9,5.9,124,172,61,0,0,0,0,Lifestyle and monitoring
+65,33.4,8.6,298,147,82,0,0,1,1,Insulin consideration
+31,32.2,7.0,214,113,86,0,0,1,0,Metformin
+44,34.3,6.5,212,122,112,0,0,1,0,Metformin
+63,26.0,10.1,292,107,87,0,0,0,1,Insulin consideration
+65,37.6,9.1,255,145,74,0,0,1,1,Insulin consideration
+35,28.2,5.0,165,158,62,0,0,0,0,Lifestyle and monitoring
+68,35.1,10.0,258,125,69,0,0,1,1,Insulin consideration
+71,26.2,9.1,244,95,76,0,0,0,0,Metformin
+80,46.9,9.1,227,139,76,1,0,1,0,SGLT2 inhibitor
+80,35.2,7.0,247,115,79,1,0,1,0,SGLT2 inhibitor
+83,48.3,7.7,237,118,77,0,0,1,0,GLP-1 receptor agonist
+41,36.0,5.0,210,138,79,0,0,1,0,Lifestyle and monitoring
+32,27.6,9.7,333,157,77,0,0,0,1,Insulin consideration
+74,36.0,6.2,145,147,82,1,0,1,1,SGLT2 inhibitor
+47,36.4,6.4,217,141,71,0,0,1,1,Lifestyle and monitoring
+69,33.2,6.4,151,129,67,0,0,1,0,Lifestyle and monitoring
+50,34.8,11.5,316,106,79,0,0,1,1,Specialist referral
+44,35.6,6.8,208,139,87,0,1,1,1,SGLT2 inhibitor or GLP-1 RA
+62,25.0,9.9,236,146,69,0,1,0,0,SGLT2 inhibitor or GLP-1 RA
+64,24.6,8.1,208,120,75,0,0,0,1,Metformin
+55,26.2,6.5,202,125,80,0,1,0,0,SGLT2 inhibitor or GLP-1 RA
+37,31.8,6.2,188,154,80,0,0,1,0,Lifestyle and monitoring
+65,29.7,6.9,172,124,91,0,0,0,0,Metformin
+77,25.1,8.0,206,127,93,0,0,0,1,Metformin
+59,35.7,9.2,215,130,85,0,1,1,1,SGLT2 inhibitor or GLP-1 RA
+52,32.7,7.2,174,145,97,0,0,1,1,Metformin
+71,32.0,7.1,196,138,78,0,0,1,1,Metformin
+73,29.5,6.4,217,136,92,0,1,0,0,SGLT2 inhibitor or GLP-1 RA
+43,28.7,5.8,206,162,75,0,0,0,0,Lifestyle and monitoring
+43,26.0,5.7,222,124,86,0,0,0,0,Lifestyle and monitoring
+31,36.6,10.0,286,113,90,0,0,1,1,Insulin consideration
+84,26.8,7.1,211,152,83,0,0,0,1,Metformin
+66,32.3,7.3,223,137,70,0,0,1,0,Metformin
+34,41.0,6.8,213,120,62,0,0,1,1,Metformin
+67,29.0,7.5,170,125,89,0,0,0,0,Metformin
+74,36.8,8.8,299,107,79,1,1,1,0,Insulin consideration
+70,34.4,7.2,153,137,80,0,0,1,1,Metformin
+83,32.9,8.4,270,103,100,0,0,1,1,Insulin consideration
+76,33.6,10.8,296,146,71,0,0,1,1,Insulin consideration
+43,30.4,6.5,162,122,91,0,0,1,1,Metformin
+85,31.2,7.3,224,104,73,0,0,1,1,Metformin
+68,27.7,9.3,255,154,80,1,0,0,1,Insulin consideration
+54,31.2,10.9,279,177,69,0,0,1,0,Insulin consideration
+49,27.5,5.7,134,141,73,0,0,0,0,Lifestyle and monitoring
+31,37.0,5.0,114,126,87,0,0,1,0,Lifestyle and monitoring
+68,20.8,8.1,212,113,98,0,0,0,0,Metformin
+35,33.9,7.9,214,137,87,1,0,1,0,SGLT2 inhibitor
+46,33.0,9.4,227,145,86,0,0,1,1,GLP-1 receptor agonist
+54,32.5,9.1,255,132,113,0,0,1,0,Insulin consideration
+57,37.1,8.0,198,150,89,0,0,1,0,GLP-1 receptor agonist
+31,29.3,10.1,287,162,71,0,0,0,0,Insulin consideration
+64,32.5,6.8,233,107,62,0,0,1,1,Metformin
+66,20.7,8.5,247,138,87,0,1,0,0,SGLT2 inhibitor or GLP-1 RA
+34,28.5,5.8,171,94,65,0,0,0,0,Lifestyle and monitoring
+30,36.1,8.0,213,116,70,0,0,1,1,GLP-1 receptor agonist
+69,23.0,5.3,203,146,86,0,0,0,0,Lifestyle and monitoring
+41,32.0,6.0,173,131,94,0,0,1,0,Lifestyle and monitoring
+85,26.9,11.3,377,100,79,0,0,0,0,Insulin consideration
+65,30.3,5.0,122,153,68,0,0,1,0,Lifestyle and monitoring
+74,27.3,7.7,228,121,80,0,0,0,1,Metformin
+52,23.5,9.7,307,149,79,0,0,0,1,Insulin consideration
+76,33.3,12.3,311,142,83,0,0,1,1,Specialist referral
+60,30.7,8.4,231,115,68,0,0,1,1,GLP-1 receptor agonist
+40,34.7,8.5,258,149,72,1,0,1,1,Insulin consideration
+39,35.8,8.2,242,138,94,0,0,1,1,GLP-1 receptor agonist
+32,38.4,10.1,293,136,91,0,0,1,1,Insulin consideration
+83,31.8,8.9,282,123,96,0,0,1,1,Insulin consideration
+43,38.6,7.0,193,110,60,1,0,1,0,SGLT2 inhibitor
+45,25.1,10.2,321,124,71,0,0,0,1,Insulin consideration
+39,36.5,7.2,160,123,94,0,0,1,1,Metformin
+58,33.8,5.1,187,149,89,0,0,1,0,Lifestyle and monitoring
+39,32.4,5.1,189,99,87,1,0,1,0,SGLT2 inhibitor
+41,33.7,7.7,199,161,78,0,0,1,1,GLP-1 receptor agonist
+59,25.2,8.3,193,163,75,0,0,0,0,Metformin
+70,23.8,9.9,266,119,82,0,1,0,0,Insulin consideration
+30,41.3,9.3,270,160,77,1,0,1,0,Insulin consideration
+34,30.0,8.3,224,112,88,0,0,0,1,GLP-1 receptor agonist
+49,29.9,10.0,290,155,82,0,0,0,1,Insulin consideration
+37,24.4,8.1,284,116,70,0,0,0,1,Insulin consideration
+72,22.1,5.6,132,153,90,0,1,0,1,SGLT2 inhibitor or GLP-1 RA
+41,30.5,5.2,106,103,97,0,0,1,1,Lifestyle and monitoring
+30,29.0,10.5,286,154,98,0,0,0,1,Insulin consideration
+83,31.0,5.0,136,158,90,1,1,1,0,SGLT2 inhibitor
+49,31.5,7.7,207,103,90,0,0,1,1,GLP-1 receptor agonist
+57,45.9,13.5,380,167,68,1,0,1,1,Specialist referral
+72,29.0,9.0,247,152,74,0,0,0,0,Metformin
+66,40.5,7.7,219,92,80,0,0,1,1,GLP-1 receptor agonist
+76,40.9,5.0,143,122,89,0,0,1,0,Lifestyle and monitoring
+66,35.5,11.2,302,153,75,0,1,1,0,Insulin consideration
+41,29.6,10.4,292,146,78,0,0,0,1,Insulin consideration
+66,22.8,9.4,339,134,89,0,1,0,1,Insulin consideration
+78,33.9,8.1,237,151,84,1,1,1,1,SGLT2 inhibitor
+78,37.1,9.2,288,115,86,0,1,1,1,Insulin consideration
+85,41.5,7.8,228,133,73,1,1,1,1,SGLT2 inhibitor
+73,25.3,6.3,128,115,78,0,0,0,0,Lifestyle and monitoring
+85,29.5,9.9,257,135,76,0,1,0,0,Insulin consideration
+57,25.3,8.0,235,152,82,0,0,0,0,Metformin
+76,27.2,9.1,273,148,77,0,0,0,1,Insulin consideration
+44,35.0,7.9,230,136,75,0,0,1,0,GLP-1 receptor agonist
+35,26.9,9.0,276,152,84,0,0,0,1,Insulin consideration
+73,26.1,8.1,188,154,107,1,0,0,0,SGLT2 inhibitor
+49,35.8,7.9,227,168,89,0,0,1,1,GLP-1 receptor agonist
+79,33.7,8.2,268,155,61,1,0,1,1,Insulin consideration
+43,33.1,13.5,332,145,86,0,0,1,1,Specialist referral
+31,27.1,9.6,297,151,76,0,0,0,1,Insulin consideration
+38,38.8,13.0,377,137,71,0,0,1,0,Specialist referral
+66,31.1,8.1,194,126,90,0,0,1,1,GLP-1 receptor agonist
+49,45.3,7.5,225,149,83,0,0,1,1,GLP-1 receptor agonist
+55,32.0,6.1,185,147,112,0,0,1,0,Lifestyle and monitoring
+58,18.0,11.1,298,138,81,0,1,0,1,Insulin consideration
+30,18.0,6.4,145,128,79,0,0,0,1,Lifestyle and monitoring
+84,34.7,11.5,305,127,96,0,0,1,0,Specialist referral
+64,38.8,6.2,179,124,82,0,0,1,0,Lifestyle and monitoring
+35,26.3,9.8,222,157,69,0,0,0,1,Metformin
+66,43.6,5.1,120,156,71,0,0,1,0,Lifestyle and monitoring
+82,41.0,7.3,183,155,78,1,0,1,1,SGLT2 inhibitor
+34,32.3,8.1,201,111,90,0,0,1,1,GLP-1 receptor agonist
+62,34.2,7.0,211,125,97,0,1,1,1,SGLT2 inhibitor or GLP-1 RA
+78,36.4,7.8,247,127,92,0,0,1,0,GLP-1 receptor agonist
+80,42.3,7.8,213,120,89,0,0,1,1,GLP-1 receptor agonist
+43,35.1,9.6,288,169,95,0,0,1,1,Insulin consideration
+41,32.1,5.0,182,140,89,0,0,1,0,Lifestyle and monitoring
+71,35.0,7.0,201,139,71,0,0,1,0,Metformin
+49,34.2,10.5,298,123,79,0,0,1,1,Insulin consideration
+82,36.5,9.2,249,149,76,0,0,1,1,GLP-1 receptor agonist
+79,21.6,10.5,256,176,97,1,1,0,1,Insulin consideration
+53,32.9,9.5,243,134,71,0,0,1,1,GLP-1 receptor agonist
+72,33.8,6.0,189,127,71,1,0,1,0,SGLT2 inhibitor
+63,30.6,9.4,256,130,84,0,0,1,0,Insulin consideration
+54,35.7,8.3,255,126,105,1,0,1,0,Insulin consideration
+79,42.5,12.4,280,132,91,0,0,1,0,Specialist referral
+58,31.8,9.6,220,120,95,0,0,1,0,GLP-1 receptor agonist
+68,35.2,9.1,210,114,69,0,0,1,0,GLP-1 receptor agonist
+60,40.6,9.4,265,132,90,0,0,1,0,Insulin consideration
+85,32.0,9.0,212,134,69,1,0,1,1,SGLT2 inhibitor
+76,25.7,8.9,259,127,91,0,0,0,1,Insulin consideration
+72,34.7,7.6,238,161,63,0,0,1,1,GLP-1 receptor agonist
+79,18.0,9.1,296,140,78,0,0,0,1,Insulin consideration
+52,18.0,9.9,312,147,57,0,0,0,1,Insulin consideration
+73,33.0,10.1,258,147,71,0,0,1,0,Insulin consideration
+67,18.0,9.9,225,134,65,0,0,0,1,Metformin
+49,23.1,11.0,280,136,90,0,0,0,0,Insulin consideration
+52,28.7,10.2,308,115,83,1,0,0,0,Insulin consideration
+74,26.7,9.3,247,145,76,1,0,0,1,SGLT2 inhibitor
+81,30.1,5.9,177,125,83,1,0,1,0,SGLT2 inhibitor
+45,37.7,5.9,162,119,72,0,0,1,0,Lifestyle and monitoring
+79,32.4,7.6,262,158,86,0,0,1,1,Insulin consideration
+71,26.0,8.2,203,105,81,0,0,0,1,Metformin
+84,39.1,10.8,295,166,109,1,1,1,0,Insulin consideration
+37,22.4,5.0,186,165,102,1,0,0,0,SGLT2 inhibitor
+79,32.3,6.1,234,128,93,0,0,1,1,Lifestyle and monitoring
+50,21.8,7.7,201,168,86,0,0,0,0,Metformin
+30,32.5,6.2,211,114,87,0,0,1,0,Lifestyle and monitoring
+84,29.1,6.6,175,152,97,0,0,0,0,Metformin
+37,37.5,7.2,245,132,85,0,0,1,1,Metformin
+58,35.3,6.3,235,96,86,1,0,1,0,SGLT2 inhibitor
+61,27.5,6.6,169,119,75,1,0,0,1,SGLT2 inhibitor
+67,26.3,10.7,310,129,74,1,0,0,0,Insulin consideration
+34,29.1,9.3,289,148,81,0,0,0,1,Insulin consideration
+76,42.3,9.6,256,122,55,0,0,1,0,Insulin consideration
+51,40.7,8.0,243,127,82,0,0,1,1,GLP-1 receptor agonist
+76,25.2,10.0,292,143,79,0,1,0,1,Insulin consideration
+63,35.8,9.7,324,142,93,0,1,1,1,Insulin consideration
+30,20.6,9.2,202,130,97,0,0,0,0,Metformin
+84,28.3,6.9,198,126,113,1,0,0,0,SGLT2 inhibitor
+84,25.4,7.3,174,151,89,0,0,0,0,Metformin
+55,37.4,10.1,278,126,84,0,0,1,0,Insulin consideration
+72,23.3,7.1,184,108,75,0,0,0,1,Metformin
+39,33.6,5.7,164,124,69,0,0,1,0,Lifestyle and monitoring
+59,31.0,7.1,180,143,93,0,0,1,1,Metformin
+79,29.9,11.1,305,129,82,0,0,0,0,Insulin consideration
+47,41.0,7.1,235,122,87,0,0,1,0,Metformin
+46,41.6,8.7,234,107,82,1,0,1,1,SGLT2 inhibitor
+55,30.1,6.9,241,129,83,0,0,1,0,Metformin
+37,28.9,9.6,293,137,85,0,0,0,0,Insulin consideration
+76,22.0,9.1,311,112,87,0,1,0,1,Insulin consideration
+69,31.0,5.3,173,128,93,0,0,1,1,Lifestyle and monitoring
+78,42.7,8.6,240,110,67,1,0,1,1,SGLT2 inhibitor
+41,30.2,5.0,111,129,89,0,0,1,1,Lifestyle and monitoring
+56,35.4,7.0,182,167,67,1,0,1,1,SGLT2 inhibitor
+37,22.6,8.1,223,135,90,0,0,0,1,Metformin
+54,28.4,11.6,311,100,86,0,0,0,1,Specialist referral
+75,33.8,8.7,310,139,81,0,0,1,1,Insulin consideration
+33,31.6,6.6,189,158,82,1,1,1,0,SGLT2 inhibitor
+62,35.9,7.5,165,104,84,0,1,1,0,SGLT2 inhibitor or GLP-1 RA
+30,27.4,9.9,290,111,95,0,0,0,1,Insulin consideration
+48,20.5,6.7,212,137,94,0,0,0,0,Metformin
+60,37.7,10.2,267,130,93,0,0,1,1,Insulin consideration
+45,25.4,7.1,265,156,66,0,0,0,0,Insulin consideration
+43,34.0,6.4,135,128,89,1,0,1,0,SGLT2 inhibitor
+82,33.7,7.2,242,149,55,1,0,1,1,SGLT2 inhibitor
+77,21.0,5.0,148,163,56,0,0,0,0,Lifestyle and monitoring
+34,37.3,5.0,128,115,95,0,0,1,0,Lifestyle and monitoring
+70,27.6,7.9,293,147,65,0,0,0,1,Insulin consideration
+55,31.3,8.0,247,124,80,0,0,1,0,GLP-1 receptor agonist
+57,28.9,8.6,233,90,99,0,0,0,1,Metformin
+31,40.7,7.9,216,142,89,0,0,1,1,GLP-1 receptor agonist
+79,39.1,12.5,343,144,86,0,0,1,0,Specialist referral
+35,20.1,8.4,224,101,81,0,0,0,1,Metformin
+38,44.6,5.5,203,123,84,0,0,1,0,Lifestyle and monitoring
+62,26.9,6.0,181,120,74,0,0,0,1,Lifestyle and monitoring
+70,43.6,8.1,258,148,76,0,0,1,0,Insulin consideration
+54,29.5,7.3,215,101,83,0,0,0,1,Metformin
+77,29.0,5.8,198,134,85,0,0,0,0,Lifestyle and monitoring
+42,29.5,8.0,264,90,80,0,0,0,1,Insulin consideration
+38,28.6,8.0,274,140,55,0,0,0,1,Insulin consideration
+82,46.1,11.1,316,135,101,0,0,1,1,Insulin consideration
+42,30.5,6.4,163,122,93,0,0,1,1,Lifestyle and monitoring
+60,29.2,7.3,206,161,80,0,0,0,1,Metformin
+70,31.5,11.1,301,90,94,0,0,1,1,Insulin consideration
+40,25.2,8.7,228,132,78,0,0,0,1,Metformin
+33,40.6,6.3,167,156,86,0,0,1,0,Lifestyle and monitoring
+63,22.2,6.7,202,135,59,0,1,0,1,SGLT2 inhibitor or GLP-1 RA
+67,27.3,5.8,147,159,85,1,0,0,1,SGLT2 inhibitor
+75,36.6,8.2,200,123,79,1,0,1,1,SGLT2 inhibitor
+33,31.3,10.1,229,129,85,0,0,1,0,Insulin consideration
+67,34.3,11.2,317,157,103,0,0,1,0,Insulin consideration
+48,40.2,5.3,171,150,82,0,0,1,1,Lifestyle and monitoring
+35,37.0,9.8,260,180,77,0,0,1,1,Specialist referral
+63,31.8,8.4,265,134,77,0,0,1,1,Insulin consideration
+47,43.5,7.6,189,136,65,0,1,1,1,SGLT2 inhibitor or GLP-1 RA
+42,27.2,7.3,221,123,87,0,0,0,0,Metformin
+70,30.4,5.0,157,128,88,0,0,1,0,Lifestyle and monitoring
+52,30.8,9.3,238,154,83,0,0,1,0,GLP-1 receptor agonist
+48,30.4,5.6,155,132,93,0,0,1,0,Lifestyle and monitoring
+74,24.6,6.7,179,116,93,0,0,0,1,Metformin
+40,21.5,8.9,256,124,83,0,0,0,1,Insulin consideration
+30,33.5,5.0,172,130,89,0,0,1,0,Lifestyle and monitoring
+53,27.2,5.6,157,117,108,0,0,0,0,Lifestyle and monitoring
+83,42.4,10.4,265,123,72,0,0,1,1,Insulin consideration
+36,30.6,8.3,239,112,91,0,0,1,0,GLP-1 receptor agonist
+54,29.5,6.8,153,124,83,0,0,0,0,Metformin
+50,37.6,8.3,236,155,95,0,0,1,0,GLP-1 receptor agonist
+44,33.4,9.4,304,133,72,0,0,1,0,Insulin consideration
+30,29.9,10.2,261,181,84,0,0,0,0,Specialist referral
+41,27.2,6.0,174,117,74,0,0,0,0,Lifestyle and monitoring
+36,52.0,6.2,211,142,61,0,0,1,0,Lifestyle and monitoring
+44,33.2,9.3,278,136,99,0,1,1,0,Insulin consideration
+50,37.5,9.3,260,145,77,0,0,1,1,Insulin consideration
+48,24.9,5.5,166,120,72,0,0,0,0,Lifestyle and monitoring
+58,27.5,6.2,150,125,75,0,0,0,0,Lifestyle and monitoring
+54,43.7,7.7,234,140,104,0,0,1,1,GLP-1 receptor agonist
+62,39.4,8.1,193,122,98,0,0,1,1,GLP-1 receptor agonist
+78,33.7,8.2,174,97,79,0,0,1,1,GLP-1 receptor agonist
+61,28.7,5.5,196,158,92,0,0,0,0,Lifestyle and monitoring
+78,29.6,8.2,242,150,69,0,0,0,1,Metformin
+64,26.9,6.7,221,124,88,0,0,0,0,Metformin
+73,24.1,5.9,156,136,77,0,0,0,1,Lifestyle and monitoring
+67,36.5,8.1,242,152,87,0,0,1,0,GLP-1 receptor agonist
+55,34.2,7.9,212,159,66,0,0,1,0,GLP-1 receptor agonist
+40,35.4,9.6,257,134,75,0,0,1,1,Insulin consideration
+64,29.0,6.5,217,120,84,0,1,0,1,SGLT2 inhibitor or GLP-1 RA
+37,32.5,8.5,236,161,84,0,0,1,1,GLP-1 receptor agonist
+75,28.4,5.1,138,134,64,0,0,0,0,Lifestyle and monitoring
+43,26.6,7.6,179,129,70,0,0,0,1,Metformin
+39,41.0,9.0,261,137,87,0,0,1,0,Insulin consideration
+31,31.7,9.1,284,155,86,0,0,1,1,Insulin consideration
+75,34.0,9.2,233,131,90,1,1,1,1,SGLT2 inhibitor
+38,36.0,9.6,285,152,84,0,0,1,0,Insulin consideration
+32,31.8,7.3,183,128,69,0,0,1,0,Metformin
+50,32.4,9.0,273,144,78,0,0,1,1,Insulin consideration
+55,24.5,11.7,316,113,88,0,0,0,0,Specialist referral
+37,25.6,7.2,216,153,70,0,0,0,1,Metformin
+77,25.3,10.7,273,118,68,0,0,0,0,Insulin consideration
+31,34.6,9.8,279,141,78,0,0,1,1,Insulin consideration
+35,31.4,7.6,201,102,85,0,0,1,0,GLP-1 receptor agonist
+57,25.6,7.8,209,132,60,0,1,0,1,SGLT2 inhibitor or GLP-1 RA
+82,34.5,8.3,192,136,79,0,0,1,0,GLP-1 receptor agonist
+58,34.3,9.7,245,118,88,0,0,1,1,GLP-1 receptor agonist
+55,26.8,8.9,233,130,91,0,0,0,1,Metformin
+54,30.8,7.2,216,137,70,0,0,1,1,Metformin
+41,34.3,5.0,172,143,86,0,0,1,0,Lifestyle and monitoring
+34,25.8,9.4,243,134,94,0,0,0,1,Metformin
+63,34.4,5.0,150,159,89,0,0,1,1,Lifestyle and monitoring
+77,32.8,5.5,214,155,77,0,0,1,0,Lifestyle and monitoring
+66,25.0,7.3,215,131,55,0,1,0,1,SGLT2 inhibitor or GLP-1 RA
+44,32.3,5.8,159,105,85,0,0,1,0,Lifestyle and monitoring
+73,33.2,8.7,197,122,101,0,0,1,1,GLP-1 receptor agonist
+65,27.2,7.5,192,90,92,1,0,0,0,SGLT2 inhibitor
+44,27.7,9.6,240,128,91,0,0,0,0,Metformin
+72,24.9,5.0,211,160,84,0,0,0,0,Lifestyle and monitoring
+77,28.3,6.8,175,148,93,0,0,0,1,Metformin
+52,30.9,8.1,231,134,86,0,0,1,1,GLP-1 receptor agonist
+35,27.7,8.2,242,117,61,0,0,0,0,Metformin
+75,22.1,9.4,292,134,93,1,0,0,0,Insulin consideration
+79,26.9,6.4,188,175,72,0,0,0,1,Lifestyle and monitoring
+73,28.5,7.2,194,162,83,0,0,0,1,Metformin
+72,35.9,9.1,236,129,91,1,0,1,0,SGLT2 inhibitor
+74,34.6,5.0,165,102,73,0,0,1,1,Lifestyle and monitoring
+50,36.0,8.8,228,176,70,0,0,1,0,GLP-1 receptor agonist
+52,26.6,9.6,233,117,88,1,0,0,1,SGLT2 inhibitor
+72,31.8,5.6,154,143,69,0,0,1,0,Lifestyle and monitoring
+84,18.0,7.5,178,101,80,0,0,0,1,Metformin
+45,33.6,10.9,349,126,96,0,0,1,1,Insulin consideration
+76,34.7,9.4,276,101,102,1,0,1,1,Insulin consideration
+82,28.9,8.9,295,109,61,0,0,0,0,Insulin consideration
+44,32.8,10.0,288,114,79,0,0,1,0,Insulin consideration
+54,21.9,11.5,354,142,97,1,0,0,0,Specialist referral
+65,26.2,8.1,241,130,77,1,0,0,0,SGLT2 inhibitor
+40,35.6,7.3,231,186,92,1,0,1,0,Specialist referral
+80,34.1,10.0,215,155,92,0,0,1,0,Insulin consideration
+44,28.5,7.7,195,155,75,0,0,0,1,Metformin
+33,35.9,6.3,188,142,87,0,0,1,0,Lifestyle and monitoring
+50,31.8,7.1,206,138,88,0,0,1,0,Metformin
+42,28.0,8.7,242,156,93,0,0,0,1,Metformin
+51,29.9,7.2,222,90,62,0,0,0,0,Metformin
+48,28.3,7.4,226,120,98,1,0,0,0,SGLT2 inhibitor
+63,23.9,6.1,207,105,90,1,1,0,0,SGLT2 inhibitor
+43,38.5,10.8,314,94,68,0,0,1,0,Insulin consideration
+33,27.6,7.4,247,117,80,0,0,0,1,Metformin
+77,26.0,6.7,231,109,92,0,0,0,1,Metformin
+82,21.8,7.0,207,156,69,1,0,0,1,SGLT2 inhibitor
+81,18.0,9.6,324,134,71,0,0,0,0,Insulin consideration
+75,35.2,9.2,294,92,82,0,0,1,0,Insulin consideration
+56,35.8,7.1,184,138,77,0,0,1,1,Metformin
+58,38.2,8.2,242,112,85,1,0,1,1,SGLT2 inhibitor
+76,30.1,8.6,190,133,92,0,0,1,1,GLP-1 receptor agonist
+57,29.1,6.8,150,140,85,0,0,0,1,Metformin
+64,28.0,5.2,145,117,82,1,1,0,0,SGLT2 inhibitor
+37,28.5,9.1,228,136,92,0,0,0,0,Metformin
+45,37.7,6.9,186,140,81,0,0,1,0,Metformin
+71,30.8,8.9,259,129,73,0,1,1,0,Insulin consideration
+65,33.3,8.7,278,118,96,1,1,1,1,Insulin consideration
+59,28.3,8.2,265,132,55,0,0,0,1,Insulin consideration
+47,38.9,7.3,222,129,83,0,0,1,0,Metformin
+31,19.6,6.9,170,138,78,0,0,0,0,Metformin
+78,23.7,5.9,162,127,71,1,0,0,0,SGLT2 inhibitor
+42,33.3,6.9,219,108,86,0,0,1,1,Metformin
+33,41.5,9.2,232,129,88,0,0,1,0,GLP-1 receptor agonist
+55,29.6,10.8,258,139,72,0,0,0,1,Insulin consideration
+54,25.9,10.5,300,136,65,0,0,0,0,Insulin consideration
+59,37.0,8.4,235,130,66,0,0,1,1,GLP-1 receptor agonist
+40,32.9,10.8,287,122,104,0,0,1,1,Insulin consideration
+36,38.7,7.5,246,121,105,0,0,1,0,GLP-1 receptor agonist
+60,23.3,5.6,201,123,82,0,0,0,0,Lifestyle and monitoring
+73,38.3,11.7,367,154,66,0,0,1,1,Specialist referral
+39,21.7,9.1,235,113,80,0,0,0,1,Metformin
+68,29.3,5.2,171,134,56,0,1,0,0,SGLT2 inhibitor or GLP-1 RA
+42,33.5,11.1,301,107,86,0,0,1,0,Insulin consideration
+60,32.1,6.7,205,147,70,1,1,1,1,SGLT2 inhibitor
+36,37.4,7.1,174,121,67,0,0,1,0,Metformin
+85,20.0,10.0,237,115,94,0,1,0,1,Insulin consideration
+78,31.8,10.7,290,136,80,0,0,1,1,Insulin consideration
+71,38.2,6.2,160,90,92,0,0,1,0,Lifestyle and monitoring
+71,31.4,10.9,323,106,96,1,0,1,0,Insulin consideration
+85,24.1,9.8,227,139,81,0,0,0,1,Metformin
+65,37.0,6.6,153,152,82,0,0,1,1,Metformin
+49,27.1,7.6,207,141,95,0,0,0,1,Metformin
+33,26.1,11.0,255,135,76,0,0,0,1,Insulin consideration
+83,25.3,5.1,205,180,96,1,1,0,1,Specialist referral
+36,29.8,10.7,287,142,58,0,0,0,1,Insulin consideration
+83,32.1,9.7,251,111,78,0,0,1,1,Insulin consideration
+30,23.4,9.1,266,152,84,0,0,0,1,Insulin consideration
+73,24.6,8.4,260,119,68,1,0,0,1,Insulin consideration
+85,26.8,11.8,325,118,86,1,0,0,0,Specialist referral
+74,25.3,12.1,324,104,84,0,1,0,1,Specialist referral
+71,31.2,6.9,174,124,73,0,0,1,1,Metformin
+76,33.2,9.3,275,107,73,0,0,1,0,Insulin consideration
+42,32.3,11.7,355,143,72,0,0,1,1,Specialist referral
+84,32.4,6.6,187,129,63,0,0,1,0,Metformin
+51,41.0,8.6,217,105,101,0,0,1,0,GLP-1 receptor agonist
+83,33.5,10.0,280,130,79,0,0,1,1,Insulin consideration
+50,35.7,5.0,155,152,66,0,0,1,0,Lifestyle and monitoring
+51,28.5,9.7,233,164,81,0,1,0,1,SGLT2 inhibitor or GLP-1 RA
+57,36.7,6.0,166,96,85,1,0,1,0,SGLT2 inhibitor
+38,28.2,8.5,288,116,72,0,0,0,0,Insulin consideration
+55,33.5,10.3,244,106,78,0,0,1,1,Insulin consideration
+38,22.8,5.0,136,139,98,0,0,0,0,Lifestyle and monitoring
+44,32.0,9.6,239,104,68,0,0,1,0,GLP-1 receptor agonist
+39,25.1,12.0,298,153,75,1,0,0,1,Specialist referral
+53,36.6,7.1,193,156,58,0,0,1,1,Metformin
+71,36.3,9.2,268,148,104,0,0,1,1,Insulin consideration
+37,28.2,10.6,327,118,90,0,1,0,0,Insulin consideration
+53,43.3,5.1,162,119,81,0,0,1,0,Lifestyle and monitoring
+45,29.3,9.5,245,123,73,0,0,0,1,Metformin
+78,21.3,10.0,319,154,73,0,0,0,0,Insulin consideration
+55,26.3,9.3,201,98,79,0,0,0,1,Metformin
+56,24.7,8.3,252,140,88,1,0,0,1,Insulin consideration
+66,33.3,6.2,155,113,69,0,0,1,0,Lifestyle and monitoring
+33,23.6,10.7,291,124,76,0,0,0,1,Insulin consideration
+79,27.8,8.2,247,147,92,1,0,0,0,SGLT2 inhibitor
+53,32.9,6.4,143,102,101,0,0,1,0,Lifestyle and monitoring
+48,31.8,7.5,219,126,89,1,0,1,1,SGLT2 inhibitor
+65,30.9,8.8,252,129,74,1,0,1,0,Insulin consideration
+68,31.8,5.1,199,131,80,0,0,1,1,Lifestyle and monitoring
+39,28.8,8.1,306,130,87,0,0,0,0,Insulin consideration
+54,21.4,7.3,167,143,79,0,0,0,1,Metformin
+47,28.6,10.6,330,123,91,0,1,0,1,Insulin consideration
+48,33.8,5.0,154,139,73,0,0,1,0,Lifestyle and monitoring
+65,30.2,9.9,250,139,101,0,0,1,0,Insulin consideration
+39,33.3,10.8,304,138,81,1,0,1,0,Insulin consideration
+62,27.5,5.0,119,143,74,1,0,0,0,SGLT2 inhibitor
+84,37.0,5.0,120,138,89,1,1,1,0,SGLT2 inhibitor
+79,18.0,11.5,262,130,70,0,0,0,1,Specialist referral
+34,31.8,6.4,203,107,84,0,0,1,1,Lifestyle and monitoring
+76,39.1,13.5,368,159,99,0,0,1,1,Specialist referral
+78,40.0,5.0,132,166,67,0,0,1,0,Lifestyle and monitoring
+64,29.6,8.4,280,125,96,0,1,0,1,Insulin consideration
+73,23.0,8.1,210,141,67,0,1,0,1,SGLT2 inhibitor or GLP-1 RA
+63,39.2,7.7,256,121,92,0,0,1,1,Insulin consideration
+62,30.7,9.0,254,118,71,0,0,1,1,Insulin consideration
+84,30.0,9.1,234,133,96,0,1,1,1,SGLT2 inhibitor or GLP-1 RA
+50,25.6,7.8,219,188,75,0,0,0,1,Specialist referral
+46,23.5,6.2,148,164,78,0,0,0,0,Lifestyle and monitoring
+51,34.4,10.1,283,161,71,1,0,1,1,Insulin consideration
+77,35.0,9.3,259,142,55,0,0,1,0,Insulin consideration
+66,32.2,8.3,249,114,68,1,0,1,0,SGLT2 inhibitor
+44,26.4,9.2,281,153,62,0,0,0,0,Insulin consideration
+64,24.6,9.6,268,90,57,0,0,0,1,Insulin consideration
+57,22.4,6.7,153,140,86,0,0,0,0,Metformin
+36,27.6,9.2,281,154,100,0,0,0,1,Insulin consideration
+61,25.0,7.0,205,135,104,0,0,0,1,Metformin
+40,20.7,9.6,213,165,68,0,0,0,1,Metformin
+39,34.9,7.7,229,103,81,0,0,1,1,GLP-1 receptor agonist
+38,23.1,9.3,268,164,96,0,0,0,1,Insulin consideration
+43,36.9,7.3,200,129,66,0,0,1,1,Metformin
+42,33.4,9.4,254,161,96,0,1,1,1,Insulin consideration
+54,32.8,6.2,168,152,97,0,0,1,0,Lifestyle and monitoring
+31,41.0,8.2,243,162,59,0,0,1,0,GLP-1 receptor agonist
+64,23.3,10.0,278,152,55,1,0,0,1,Insulin consideration
+36,36.2,9.0,225,146,77,0,0,1,0,GLP-1 receptor agonist
+50,29.2,8.5,283,159,93,1,0,0,1,Insulin consideration
+47,46.4,11.5,293,133,64,0,0,1,1,Specialist referral
+32,28.7,10.0,200,144,58,0,0,0,0,Insulin consideration
+71,27.7,9.7,255,132,83,0,0,0,1,Insulin consideration
+83,33.6,9.4,288,118,90,1,0,1,0,Insulin consideration
+68,29.7,9.6,259,143,74,0,0,0,1,Insulin consideration
+70,26.4,11.2,259,136,75,0,0,0,1,Insulin consideration
+78,25.2,7.3,182,157,90,0,0,0,1,Metformin
+40,39.7,10.0,245,128,72,0,0,1,0,Insulin consideration
+68,24.0,8.8,230,117,72,0,0,0,1,Metformin
+53,32.3,7.4,205,157,85,0,0,1,1,Metformin
+75,37.3,7.9,239,133,87,0,0,1,0,GLP-1 receptor agonist
+48,37.6,8.5,243,116,79,0,0,1,1,GLP-1 receptor agonist
+33,27.4,6.5,195,160,100,0,0,0,1,Metformin
+55,29.8,9.7,319,151,91,1,0,0,1,Insulin consideration
+67,28.6,7.9,249,169,78,0,1,0,0,SGLT2 inhibitor or GLP-1 RA
+71,21.8,8.3,255,125,67,1,0,0,1,Insulin consideration
+61,34.2,10.7,241,122,94,1,0,1,1,Insulin consideration
+68,31.2,8.3,214,110,94,0,0,1,0,GLP-1 receptor agonist
+74,39.6,11.1,255,121,81,1,1,1,1,Insulin consideration
+75,26.1,7.1,184,124,85,0,0,0,1,Metformin
+65,37.5,6.0,202,146,90,0,0,1,1,Lifestyle and monitoring
+69,38.0,7.5,205,113,101,0,1,1,1,SGLT2 inhibitor or GLP-1 RA
+66,31.3,5.0,185,119,93,0,0,1,1,Lifestyle and monitoring
+62,18.0,9.8,290,166,87,0,0,0,0,Insulin consideration
+65,27.9,6.1,183,90,93,0,0,0,0,Lifestyle and monitoring
+32,41.7,6.9,232,142,96,0,0,1,0,Metformin
+38,32.8,9.5,300,106,85,1,0,1,1,Insulin consideration
+37,35.2,8.3,248,116,93,0,0,1,0,GLP-1 receptor agonist
+62,30.5,7.3,216,160,74,1,0,1,1,SGLT2 inhibitor
+35,29.7,5.0,173,133,94,0,0,0,0,Lifestyle and monitoring
+70,19.8,10.6,249,185,74,0,0,0,1,Specialist referral
+68,35.8,9.5,259,145,70,0,0,1,0,Insulin consideration
+33,37.5,12.0,322,115,80,0,0,1,0,Specialist referral
+42,25.3,7.0,192,143,66,0,0,0,0,Metformin
+78,29.9,5.3,141,155,75,0,0,0,0,Lifestyle and monitoring
+31,29.1,10.0,303,142,87,0,0,0,0,Insulin consideration
+34,33.5,7.7,226,128,85,0,0,1,1,GLP-1 receptor agonist
+73,27.7,9.3,265,98,90,1,0,0,1,Insulin consideration
+56,36.6,11.2,343,126,90,0,1,1,1,Insulin consideration
+61,31.4,8.8,242,165,86,0,0,1,1,GLP-1 receptor agonist
+50,18.0,8.4,226,116,72,0,0,0,1,Metformin
+37,33.7,8.5,278,124,93,0,0,1,1,Insulin consideration
+67,37.0,5.0,113,152,81,0,1,1,0,SGLT2 inhibitor or GLP-1 RA
+37,24.1,10.2,281,144,85,0,0,0,1,Insulin consideration
+79,33.5,10.3,262,106,83,0,1,1,1,Insulin consideration
+32,42.0,9.1,262,130,101,0,0,1,1,Insulin consideration
+83,31.7,5.2,176,160,68,0,1,1,0,SGLT2 inhibitor or GLP-1 RA
+73,37.8,7.9,241,133,78,0,0,1,1,GLP-1 receptor agonist
+32,28.3,10.8,324,161,88,0,0,0,1,Insulin consideration
+51,30.9,7.0,197,162,82,0,0,1,0,Metformin
+35,29.8,10.4,278,113,76,0,0,0,1,Insulin consideration
+31,28.7,8.2,247,126,59,0,0,0,1,Metformin
+52,30.1,9.5,287,145,79,0,0,1,1,Insulin consideration
+73,21.2,7.3,174,101,86,0,0,0,0,Metformin
+31,29.0,8.3,242,128,89,0,0,0,1,Metformin
+67,39.0,8.9,238,143,80,0,0,1,0,GLP-1 receptor agonist
+46,25.2,6.0,182,120,84,1,0,0,0,SGLT2 inhibitor
+64,24.6,8.6,232,144,68,0,0,0,1,Metformin
+63,31.4,5.0,135,120,87,0,1,1,1,SGLT2 inhibitor or GLP-1 RA
+52,31.7,7.0,173,120,82,0,1,1,1,SGLT2 inhibitor or GLP-1 RA
+59,33.3,9.1,250,147,84,1,0,1,0,Insulin consideration
+81,30.3,10.2,291,159,79,0,0,1,0,Insulin consideration
+37,31.4,9.0,234,118,85,0,0,1,0,GLP-1 receptor agonist
+51,28.9,5.5,199,108,90,1,0,0,0,SGLT2 inhibitor
+73,23.3,10.1,345,131,85,0,0,0,1,Insulin consideration
+65,30.6,5.9,189,141,60,0,0,1,0,Lifestyle and monitoring
+34,35.3,9.3,256,118,85,0,0,1,1,Insulin consideration
+42,34.1,6.0,153,165,77,1,0,1,1,SGLT2 inhibitor
+58,20.5,6.6,205,129,74,0,0,0,1,Metformin
+60,32.5,6.3,227,117,98,0,0,1,0,Lifestyle and monitoring
+76,25.6,8.4,290,171,71,0,0,0,0,Insulin consideration
+84,39.4,7.7,260,157,72,0,0,1,1,Insulin consideration
+45,33.0,9.1,276,117,55,0,0,1,0,Insulin consideration
+71,36.4,8.1,240,153,99,1,0,1,0,SGLT2 inhibitor
+59,31.1,5.2,131,119,93,0,0,1,0,Lifestyle and monitoring
+84,30.6,8.6,239,147,78,0,0,1,0,GLP-1 receptor agonist
+45,40.0,5.0,149,168,89,0,0,1,0,Lifestyle and monitoring
+41,36.8,6.4,186,108,55,0,0,1,0,Lifestyle and monitoring
+46,31.7,7.4,193,121,88,0,0,1,1,Metformin
+45,29.8,7.3,231,122,72,0,0,0,1,Metformin
+41,20.8,5.0,147,137,102,0,0,0,0,Lifestyle and monitoring
+37,32.9,10.7,282,141,86,0,0,1,0,Insulin consideration
+49,30.2,11.2,285,130,84,0,0,1,1,Insulin consideration
+32,34.3,12.4,339,98,72,0,0,1,1,Specialist referral
+45,36.1,10.3,324,107,72,0,0,1,1,Insulin consideration
+59,38.4,7.3,211,114,89,0,0,1,1,Metformin
+74,33.0,7.3,218,143,72,1,0,1,1,SGLT2 inhibitor
+52,24.7,7.2,262,104,72,1,0,0,1,Insulin consideration
+57,18.1,11.9,354,114,99,0,0,0,0,Specialist referral
+80,26.1,7.9,241,109,85,0,0,0,0,Metformin
+69,39.0,10.5,303,139,69,0,0,1,1,Insulin consideration
+83,41.9,10.4,267,155,89,0,0,1,0,Insulin consideration
+34,29.6,8.5,218,135,79,0,0,0,1,Metformin
+49,22.2,5.3,167,172,61,0,0,0,1,Lifestyle and monitoring
+69,27.1,7.9,230,135,76,0,0,0,1,Metformin
+85,37.8,8.4,212,130,69,0,0,1,0,GLP-1 receptor agonist
+73,27.5,10.5,307,116,85,0,0,0,1,Insulin consideration
+30,34.5,8.1,223,136,74,0,0,1,1,GLP-1 receptor agonist
+59,32.0,5.8,206,115,83,0,0,1,0,Lifestyle and monitoring
+50,35.3,10.0,273,112,90,0,0,1,1,Insulin consideration
+49,41.9,7.7,215,112,110,0,0,1,0,GLP-1 receptor agonist
+35,34.5,5.0,129,128,106,0,0,1,0,Lifestyle and monitoring
+51,31.9,8.7,221,122,85,0,1,1,1,SGLT2 inhibitor or GLP-1 RA
+47,42.6,9.1,289,185,81,0,0,1,0,Specialist referral
+37,33.1,6.5,198,136,75,0,0,1,0,Metformin
+68,26.2,7.7,232,136,62,0,1,0,1,SGLT2 inhibitor or GLP-1 RA
+61,35.1,9.3,304,121,55,1,0,1,0,Insulin consideration
+62,33.7,8.7,208,193,72,0,0,1,0,Specialist referral
+82,29.2,5.1,177,114,102,1,0,0,0,SGLT2 inhibitor
+45,27.9,10.5,242,123,101,0,0,0,0,Insulin consideration
+41,29.2,11.3,295,152,83,0,0,0,0,Insulin consideration
+67,27.8,7.1,174,136,88,0,0,0,0,Metformin
+81,29.4,5.0,179,107,75,0,1,0,1,SGLT2 inhibitor or GLP-1 RA
+63,25.9,9.6,212,133,82,0,0,0,1,Metformin
+43,33.3,6.8,192,146,73,0,0,1,0,Metformin
+65,32.9,9.1,221,142,73,0,0,1,1,GLP-1 receptor agonist
+62,33.1,12.3,306,145,89,0,0,1,0,Specialist referral
+52,30.6,5.2,139,176,75,1,0,1,1,SGLT2 inhibitor
+79,29.9,6.6,230,137,88,1,1,0,1,SGLT2 inhibitor
+74,39.7,7.7,211,148,80,0,0,1,0,GLP-1 receptor agonist
+31,31.4,10.6,337,90,99,0,0,1,0,Insulin consideration
+70,38.6,13.5,380,169,89,0,0,1,0,Specialist referral
+50,25.0,8.6,300,133,85,0,0,0,1,Insulin consideration
+31,34.5,5.0,153,115,65,0,0,1,1,Lifestyle and monitoring
+56,26.6,7.4,220,128,76,1,0,0,1,SGLT2 inhibitor
+38,27.7,6.6,205,145,81,0,0,0,0,Metformin
+30,28.5,9.5,252,153,83,0,0,0,1,Insulin consideration
+40,28.2,8.8,258,130,90,0,0,0,1,Insulin consideration
+32,28.2,6.1,156,144,84,0,0,0,0,Lifestyle and monitoring
+81,38.3,6.5,139,127,70,1,1,1,1,SGLT2 inhibitor
+52,31.3,7.4,233,142,89,0,0,1,0,Metformin
+55,32.4,7.6,209,136,76,0,0,1,1,GLP-1 receptor agonist
+33,28.3,8.0,200,138,74,1,0,0,0,SGLT2 inhibitor
+47,36.1,8.2,208,126,69,0,0,1,0,GLP-1 receptor agonist
+84,33.1,10.4,328,140,78,0,1,1,0,Insulin consideration
+35,29.1,7.3,224,115,75,0,0,0,1,Metformin
+64,21.5,7.1,162,136,96,0,0,0,1,Metformin
+51,32.3,5.6,135,119,79,0,0,1,0,Lifestyle and monitoring
+72,34.5,7.7,211,112,88,1,0,1,1,SGLT2 inhibitor
+44,25.1,8.6,254,118,60,0,0,0,0,Insulin consideration
+51,29.2,5.0,133,128,91,0,1,0,0,SGLT2 inhibitor or GLP-1 RA
+66,34.2,7.4,209,121,90,0,0,1,0,Metformin
+81,21.6,10.3,286,140,65,1,0,0,1,Insulin consideration
+71,27.1,9.3,263,134,72,0,0,0,1,Insulin consideration
+41,33.3,8.8,179,152,74,0,0,1,1,GLP-1 receptor agonist
+76,37.6,9.3,264,130,80,0,0,1,0,Insulin consideration
+78,44.1,7.0,155,136,74,1,0,1,1,SGLT2 inhibitor
+71,42.8,6.8,189,169,79,0,0,1,1,Metformin
+67,31.9,10.5,273,123,90,1,0,1,0,Insulin consideration
+47,28.1,9.7,237,126,75,0,0,0,0,Metformin
+74,36.5,6.7,219,156,86,0,0,1,1,Metformin
+64,27.7,5.0,124,113,84,0,1,0,0,SGLT2 inhibitor or GLP-1 RA
+59,26.4,6.7,182,158,55,1,0,0,1,SGLT2 inhibitor
+53,29.2,9.1,279,127,72,0,0,0,0,Insulin consideration
+71,28.4,6.8,184,115,94,0,0,0,0,Metformin
+59,33.5,8.7,223,150,71,1,0,1,0,SGLT2 inhibitor
+43,27.4,10.8,287,127,69,0,0,0,1,Insulin consideration
+35,31.5,7.9,240,168,94,0,1,1,1,SGLT2 inhibitor or GLP-1 RA
+32,40.6,8.5,281,134,84,0,0,1,1,Insulin consideration
+45,31.7,9.4,234,133,99,0,0,1,0,GLP-1 receptor agonist
+36,40.1,6.0,156,120,76,0,0,1,0,Lifestyle and monitoring
+81,38.2,6.6,186,129,96,0,1,1,0,SGLT2 inhibitor or GLP-1 RA
+43,34.6,9.5,269,127,71,0,0,1,1,Insulin consideration
+38,28.9,8.2,210,159,55,0,0,0,1,Metformin
+44,37.2,8.3,254,138,90,0,0,1,1,Insulin consideration
+50,29.5,8.2,205,146,89,0,0,0,1,Metformin
+64,31.0,10.0,221,134,90,0,0,1,0,Insulin consideration
+31,33.0,8.9,264,124,80,0,0,1,0,Insulin consideration
+56,31.0,9.0,268,139,100,0,0,1,1,Insulin consideration
+31,26.7,10.4,314,164,92,0,0,0,1,Insulin consideration
+64,21.8,11.2,247,111,92,0,1,0,0,Insulin consideration
+47,36.8,12.4,313,140,83,0,0,1,0,Specialist referral
+43,34.4,7.0,196,162,66,0,1,1,1,SGLT2 inhibitor or GLP-1 RA
+49,20.7,12.8,380,116,83,0,0,0,0,Specialist referral
+47,26.5,6.0,175,150,86,0,0,0,0,Lifestyle and monitoring
+39,32.1,11.8,280,150,106,0,0,1,0,Specialist referral
+54,33.7,6.9,209,106,85,0,0,1,0,Metformin
+31,21.9,8.0,263,154,69,0,0,0,1,Insulin consideration
+54,30.5,8.1,261,120,88,0,0,1,0,Insulin consideration
+83,34.2,6.5,206,139,97,1,0,1,0,SGLT2 inhibitor
+62,28.9,8.3,241,152,103,0,0,0,1,Metformin
+65,32.5,6.6,129,156,81,1,0,1,1,SGLT2 inhibitor
+60,28.1,5.8,174,101,80,0,0,0,0,Lifestyle and monitoring
+43,36.5,8.0,233,168,65,0,0,1,0,GLP-1 receptor agonist
+30,26.2,11.1,297,160,75,0,0,0,1,Insulin consideration
+75,24.1,7.6,238,153,87,0,0,0,0,Metformin
+45,31.2,9.9,267,139,64,1,0,1,1,Insulin consideration
+83,22.4,6.5,181,123,107,0,0,0,0,Metformin
+75,18.4,5.7,200,110,78,0,0,0,0,Lifestyle and monitoring
+81,37.5,9.0,239,100,83,0,1,1,1,SGLT2 inhibitor or GLP-1 RA
+32,25.1,11.4,311,145,86,0,0,0,0,Insulin consideration
+64,23.0,8.5,264,153,96,1,0,0,0,Insulin consideration
+70,26.1,9.7,239,130,85,0,1,0,1,SGLT2 inhibitor or GLP-1 RA
+35,25.9,10.9,266,123,69,0,0,0,0,Insulin consideration
+54,30.1,8.0,266,133,87,0,0,1,1,Insulin consideration
+42,24.4,7.8,206,119,96,0,0,0,1,Metformin
+82,34.0,9.0,270,132,71,0,1,1,1,Insulin consideration
+63,34.9,9.3,209,118,92,1,0,1,0,SGLT2 inhibitor
+37,23.4,5.4,96,144,85,0,0,0,0,Lifestyle and monitoring
+50,27.3,8.7,253,157,83,1,0,0,0,Insulin consideration
+63,27.9,8.1,226,142,74,1,0,0,0,SGLT2 inhibitor
+33,30.0,6.6,204,130,79,0,0,1,0,Metformin
+54,37.5,8.0,279,152,87,0,0,1,0,Insulin consideration
+44,37.8,5.9,142,132,77,0,0,1,0,Lifestyle and monitoring
+33,46.0,5.2,162,151,70,0,0,1,0,Lifestyle and monitoring
+74,18.0,8.2,274,119,70,0,0,0,1,Insulin consideration
+41,25.5,9.8,240,122,85,0,0,0,0,Metformin
+61,41.9,7.4,197,112,88,0,0,1,0,Metformin
+61,20.2,6.3,136,123,81,0,0,0,0,Lifestyle and monitoring
+57,41.7,6.6,255,152,104,0,0,1,1,Insulin consideration
+42,31.9,9.1,193,115,62,0,0,1,1,GLP-1 receptor agonist
+60,32.1,11.3,328,90,87,0,0,1,0,Insulin consideration
+43,23.3,9.6,228,124,60,0,0,0,1,Metformin
+49,28.3,10.6,259,109,81,0,0,0,0,Insulin consideration
+47,41.5,6.1,211,122,85,0,0,1,0,Lifestyle and monitoring
+58,30.7,8.0,205,174,80,0,1,1,0,SGLT2 inhibitor or GLP-1 RA
+35,28.3,10.0,294,114,59,0,0,0,0,Insulin consideration
+61,33.4,5.4,204,145,81,0,0,1,0,Lifestyle and monitoring
+58,29.8,6.8,205,130,82,0,0,0,1,Metformin
+72,33.1,9.9,297,139,93,0,0,1,0,Insulin consideration
+31,25.9,8.6,243,122,65,0,0,0,1,Metformin
+52,30.5,6.3,189,155,99,0,0,1,1,Lifestyle and monitoring
+48,27.2,5.0,137,141,55,0,0,0,0,Lifestyle and monitoring
+60,20.2,10.6,344,141,66,1,1,0,1,Insulin consideration
+80,33.9,5.0,176,134,84,1,0,1,0,SGLT2 inhibitor
+34,23.6,9.3,273,157,86,0,0,0,1,Insulin consideration
+48,30.0,7.1,227,143,100,0,1,1,0,SGLT2 inhibitor or GLP-1 RA
+63,36.6,10.1,258,139,84,0,0,1,1,Insulin consideration
+39,22.0,6.1,208,145,81,0,0,0,0,Lifestyle and monitoring
+54,34.6,13.1,380,97,87,0,0,1,0,Specialist referral
+31,29.2,8.9,209,136,55,0,0,0,0,Metformin
+40,25.2,9.2,270,131,70,1,0,0,1,Insulin consideration
+79,43.1,6.6,196,155,68,0,0,1,1,Metformin
+60,31.0,7.8,209,118,93,0,0,1,1,GLP-1 receptor agonist
+85,27.6,7.9,194,136,98,1,0,0,1,SGLT2 inhibitor
+44,26.3,11.5,341,170,104,1,0,0,1,Specialist referral
+38,36.3,8.9,253,131,89,0,1,1,1,Insulin consideration
+52,27.3,9.1,248,105,93,0,0,0,0,Metformin
+48,35.5,9.1,269,175,83,0,0,1,1,Insulin consideration
